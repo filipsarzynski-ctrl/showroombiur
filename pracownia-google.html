@@ -792,6 +792,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="studio-share">
       <div class="studio-share-btns">
         
+        
         <a class="studio-share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fshowroombiur.pl%2Fpracownia-google.html" target="_blank" rel="noopener" aria-label="Udostępnij na LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8.27 18.5H5.5V9.5h2.77v9zM6.88 8.25c-.89 0-1.61-.72-1.61-1.61s.72-1.61 1.61-1.61 1.61.72 1.61 1.61-.72 1.61-1.61 1.61zm11.62 10.25h-2.77V14c0-1.07-.02-2.45-1.49-2.45-1.49 0-1.72 1.16-1.72 2.37v4.58H9.75V9.5h2.66v1.22h.04c.37-.7 1.28-1.43 2.63-1.43 2.81 0 3.33 1.85 3.33 4.26v4.95z"></path></svg>
           LinkedIn
@@ -877,6 +878,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     </nav>
   </main>
 
+<script id="studios-www">window.SB_WWW = {"trzop-architekci": "https://trzoparchitekci.pl", "massive-design": "https://massivedesign.pl", "massive-design-own-offices-mac-stopa": "https://massivedesign.pl", "the-design-group": "https://thedesigngroup.pl", "mode-lina": "https://modelina-architekci.com", "bit-creative": "https://bitcreative.pl", "fourth": "https://fourth.design", "hukk-studio": "https://hukkstudio.com", "jems-architekci": "https://jems.pl", "forbis-group": "https://forbisgroup.pl", "apa-wojciechowski": "https://apa.com.pl", "brookfield-partners": "https://brookfield.pl", "bidermann-wide": "https://www.bidermannwide.com", "grupa-5-architekci": "https://grupa5.com.pl", "iliard": "https://iliard.com", "beza-projekt": "https://beza-interiors.pl", "saan-architekci": "https://saanarchitekci.pl", "kwk-promes": "https://www.kwkpromes.pl", "kreativa-architects": "https://kreativa.pl", "mxcf-architekci": "https://mxcf.pl", "art-up-interiors": "https://artupinteriors.com", "loskiewicz-studio": "https://loskiewicz.studio", "superpozycja-architekci-dominika-trzcinska": "https://superpozycja.com", "biuro-kreacja": "https://biuro-kreacja.pl", "tengo-design": "https://tengogroup.pl", "stoprocent-architekci": "https://stoprocentarchitekci.pl", "medusa-group-przemo-lukasik-lukasz-zagala": "https://medusagroup.pl", "mixd": "https://mixd.io", "ofisovnia": "https://ofisovnia.pl", "zalewski-architecture-group": "https://zalewskiag.com", "thisispaper-studio": "https://thisispaper.com", "pl-architekci": "https://plarchitekci.pl", "ch-wojtek-chrzanowski-z-mikomax-smart-office": "https://mikomaxsmartoffice.com", "mute-pawel-panek-dominika-niewczas-januszek": "https://mute.design"};</script>
 <script>window.SB_STATIC=1;window.SB_ID="google";</script><script id="studios-db" type="application/json">[]</script>
 <script id="projects-db" type="application/json">[]</script>
 
@@ -1052,6 +1054,7 @@ function buildStudioShare(studio){
   return `
     <div class="studio-share">
       <div class="studio-share-btns">
+        ${(window.SB_WWW || {})[studio.slug] ? `<a class="studio-share-btn studio-www" href="${esc(window.SB_WWW[studio.slug])}" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>Strona pracowni</a>` : ''}
         ${studio.instagram ? `<a class="studio-share-btn studio-ig" href="https://www.instagram.com/${studio.instagram}/" target="_blank" rel="noopener" aria-label="Instagram pracowni"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>@${esc(studio.instagram)}</a>` : ''}
         <a class="studio-share-btn" href="${linkedinUrl}" target="_blank" rel="noopener" aria-label="Udostępnij na LinkedIn">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14C2.24 0 0 2.24 0 5v14c0 2.76 2.24 5 5 5h14c2.76 0 5-2.24 5-5V5c0-2.76-2.24-5-5-5zM8.27 18.5H5.5V9.5h2.77v9zM6.88 8.25c-.89 0-1.61-.72-1.61-1.61s.72-1.61 1.61-1.61 1.61.72 1.61 1.61-.72 1.61-1.61 1.61zm11.62 10.25h-2.77V14c0-1.07-.02-2.45-1.49-2.45-1.49 0-1.72 1.16-1.72 2.37v4.58H9.75V9.5h2.66v1.22h.04c.37-.7 1.28-1.43 2.63-1.43 2.81 0 3.33 1.85 3.33 4.26v4.95z"/></svg>

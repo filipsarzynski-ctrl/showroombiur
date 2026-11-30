@@ -35,6 +35,31 @@
     } catch (e) {}
   }
 
+
+  /* ---------- 1b. kliknięcia do stron partnerów (30.11.2026, dane tylko dla redakcji) ----------
+     Każde kliknięcie w link zewnętrzny zapisujemy jako odsłonę ścieżki /wyjscie/<domena>/<ścieżka>,
+     z informacją, z której naszej strony nastąpiło (p_src) i p_med = 'klik'. Bez cookies, jak licznik. */
+  var SKIP = /(^|\.)(showroombiur\.pl)$/;
+  var OWN = /facebook\.com\/(profile\.php\?id=61595666232694|sharer)|instagram\.com\/showroombiur|linkedin\.com\/(company\/showroombiur|sharing|shareArticle)|tiktok\.com\/@showroombiur|twitter\.com\/intent|x\.com\/intent/i;
+  function out(e) {
+    if (!LIVE || bot) return;
+    try {
+      var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
+      var u = new URL(a.getAttribute('href'), location.href);
+      if (!/^https?:$/.test(u.protocol) || SKIP.test(u.hostname) || OWN.test(u.href)) return;
+      if (a.__sbOut && Date.now() - a.__sbOut < 1500) return; a.__sbOut = Date.now();
+      var w = Math.min(screen.width || 0, window.innerWidth || 9999);
+      var dev = w < 600 ? 'mobile' : (w < 1024 && 'ontouchstart' in window ? 'tablet' : 'desktop');
+      var body = JSON.stringify({ p_path: ('/wyjscie/' + u.hostname.replace(/^www\./, '') + u.pathname).slice(0, 160), p_ref: '',
+        p_src: location.pathname.slice(0, 120), p_med: 'klik', p_camp: '', p_dev: dev, p_entry: false });
+      fetch(SB.url + '/rest/v1/rpc/track_view', { method: 'POST', keepalive: true,
+        headers: { 'apikey': SB.key, 'Authorization': 'Bearer ' + SB.key, 'Content-Type': 'application/json' }, body: body }).catch(function () {});
+      if (window.gtag) gtag('event', 'klik_partner', { partner: u.hostname.replace(/^www\./, ''), strona: location.pathname });
+    } catch (err) {}
+  }
+  document.addEventListener('click', out, true);
+  document.addEventListener('auxclick', function (e) { if (e.button === 1) out(e); }, true);
+
   /* ---------- 2. Google Analytics po zgodzie ---------- */
   var gaOn = false;
   function loadGA() {
