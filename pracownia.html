@@ -681,7 +681,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
 
 <script>
 const params = new URLSearchParams(location.search);
-const slug = params.get('slug') || params.get('id');
+const slug = window.SB_ID || params.get('slug') || params.get('id');
 
 function esc(s) {
   return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -844,7 +844,7 @@ function renderStudio(studio, allProjects) {
 
 
 function buildStudioShare(studio){
-  const u = `https://showroombiur.pl/pracownia.html?id=${studio.slug}`;
+  const u = `https://showroombiur.pl/pracownia-${studio.slug}.html`;
   const title = `${studio.name} - pracownia projektowa biur`;
   const linkedinUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(u)}`;
   const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(u)}`;
@@ -937,7 +937,7 @@ function renderRelatedStudios(studio, allStudios) {
             const hero = s.hero || ((s.projects || []).find(q => q.hero) || {}).hero;
             const img = hero ? `<div class="rs-ph"><img src="${esc(hero)}" alt="${esc(s.name)}" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>` : `<div class="rs-ph rs-noimg"></div>`;
             return `
-              <a class="rs-card" href="pracownia.html?id=${esc(s.slug)}">
+              <a class="rs-card" href="pracownia-${esc(s.slug)}.html">
                 ${img}
                 <h4>${esc(s.name)}</h4>
                 <div class="rs-meta">${esc(sCity)}${sCity ? ' · ' : ''}${sCount} ${biur(sCount)} w bazie${yrs ? ' · ' + yrs : ''}</div>
@@ -1084,6 +1084,7 @@ function notFound() {
   });
 
 function init() {
+  if (window.SB_STATIC) return; // gotowa strona pracownia-<slug>.html: treść jest już w HTML
   let studios = [], projects = [];
   try {
     studios = JSON.parse(document.getElementById('studios-db').textContent || '[]');
@@ -1135,13 +1136,13 @@ function mount(studios, projects) {
     setMeta('meta[property="og:title"]', 'content', `${studio.name} - pracownia projektowa`);
     setMeta('meta[property="og:description"]', 'content', desc);
     setMeta('meta[property="og:image"]', 'content', heroImg);
-    setMeta('meta[property="og:url"]', 'content', `https://showroombiur.pl/pracownia.html?id=${studio.slug}`);
+    setMeta('meta[property="og:url"]', 'content', `https://showroombiur.pl/pracownia-${studio.slug}.html`);
     setMeta('meta[property="og:type"]', 'content', 'profile');
     setMeta('meta[name="twitter:title"]', 'content', `${studio.name} - pracownia`);
     setMeta('meta[name="twitter:description"]', 'content', desc);
     setMeta('meta[name="twitter:image"]', 'content', heroImg);
     setMeta('meta[name="description"]', 'content', desc);
-    setMeta('link[rel="canonical"]', 'href', `https://showroombiur.pl/pracownia.html?id=${studio.slug}`);
+    setMeta('link[rel="canonical"]', 'href', `https://showroombiur.pl/pracownia-${studio.slug}.html`);
 
     const oldLd = document.getElementById('studio-jsonld');
     if (oldLd) oldLd.remove();
@@ -1154,11 +1155,13 @@ function mount(studios, projects) {
       "name": studio.name,
       "description": desc,
       "image": heroImg,
-      "url": `https://showroombiur.pl/pracownia.html?id=${studio.slug}`,
+      "url": `https://showroombiur.pl/pracownia-${studio.slug}.html`,
       "address": undefined
     });
     document.head.appendChild(ld);
   } catch (e) { console.warn('OG update failed', e); }
+  // 30.11.2026: pracownia.html?id= przechodzi na gotową stronę pracownia-<slug>.html
+  if (!window.SB_ID && /pracownia\.html$/.test(location.pathname)) { location.replace('pracownia-' + studio.slug + '.html' + location.hash); return; }
   root.innerHTML = renderStudio(studio, projects);
 
   // === Dynamic SEO/AEO ===
@@ -1167,7 +1170,7 @@ function mount(studios, projects) {
 
 function updateSEO(studio, allProjects) {
   const BASE = 'https://showroombiur.pl';
-  const url = `${BASE}/pracownia.html?id=${studio.slug}`;
+  const url = `${BASE}/pracownia-${studio.slug}.html`;
   const title = `${studio.name} - polska pracownia workplace design. ${studio.count} realizacji w bazie`;
   const cities = (studio.cities || []).join(', ');
   const yr = studio.years ? `${studio.years[0]}-${studio.years[1]}` : '';
