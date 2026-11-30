@@ -881,7 +881,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
 
 const params = new URLSearchParams(location.search);
 const SB_DUP = {"rsted-warszawa-2024": "orsted-warszawa-2024", "private-financial-market-company-gdynia-2023": "private-financial-market-co-gdynia-2023", "ue-agency-eu-agency-2023-warszawa-2023": "ue-agency-2023-warszawa-2023", "raiffeisen-bank-international-rbi-mit-gdc-warszawa-2021": "raiffeisen-bank-international-mit-group-delivery-center-warszawa-2021", "massive-design-hq-warszawa-2019": "massive-design-hq-warsaw-warszawa-2018", "mindspace-warsaw-warszawa-2018": "mindspace-warszawa-2018", "nest-coworking-warszawa-2018": "the-nest-warszawa-2018", "eos-warszawa-2023": "eos-poland-warszawa-2023", "allegro-poznan-2022": "allegro-nowy-rynek-poznan-2022", "gpd-agencja-reklamowa-poznan": "gpd-agency-poznan-2022", "mckinsey-and-company-poznan-2023": "mckinsey-poznan-2024", "gambit-office-gliwice-2024": "gambit-systems-polska-2024", "mute-warsaw-hq-warszawa-2025": "mute-warszawa-2025", "auchan-wilcza-gora-2025": "auchan-polska-piaseczno-2025", "drago-gdansk-2023": "drago-dargo-gdansk-2023"};
-const slug = (function (s) { return SB_DUP[s] || s; })(params.get('slug') || params.get('id'));
+const slug = (function (s) { return SB_DUP[s] || s; })(window.SB_ID || params.get('slug') || params.get('id'));
 
 function esc(s) {
   return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -946,7 +946,7 @@ function buildTags(p){
 }
 
 function buildShareButtons(p){
-  const projectUrl = `https://showroombiur.pl/projekt.html?id=${p.slug}`;
+  const projectUrl = `https://showroombiur.pl/biuro-${p.slug}.html`;
   const title = `${p.company} - ${p.city} ${p.year || ''}`.trim();
   const linkedinUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodeURIComponent(projectUrl)}`;
   const twitterUrl = `https://twitter.com/intent/tweet?text=${encodeURIComponent(title)}&url=${encodeURIComponent(projectUrl)}`;
@@ -1037,7 +1037,7 @@ function renderRelated(p, allProjects) {
         </div>
         <div class="related-grid">
           ${related.map(rp => `
-            <a class="related-card" href="projekt.html?id=${esc(rp.slug)}">
+            <a class="related-card" href="biuro-${esc(rp.slug)}.html">
               <div class="related-photo">
                 ${rp.hero ? `<img src="${esc(rp.hero)}" loading="lazy" alt="${esc(rp.company)} - ${esc(rp.city || '')}">` : ''}
                 <span class="related-tag">${esc(reason(rp))}</span>
@@ -1198,9 +1198,9 @@ function render(p, allProjects, idx) {
       ${renderRelated(p, allProjects)}
 
       <nav class="footer-nav">
-        ${prev ? `<a href="projekt.html?id=${esc(prev.slug)}">← ${esc(prev.company)}</a>` : '<span></span>'}
+        ${prev ? `<a href="biuro-${esc(prev.slug)}.html">← ${esc(prev.company)}</a>` : '<span></span>'}
         <a href="biurofilia.html">Biura</a>
-        ${next ? `<a href="projekt.html?id=${esc(next.slug)}">${esc(next.company)} →</a>` : '<span></span>'}
+        ${next ? `<a href="biuro-${esc(next.slug)}.html">${esc(next.company)} →</a>` : '<span></span>'}
       </nav>
     </article>
   `;
@@ -1277,13 +1277,13 @@ function mount(projects) {
     setMeta('meta[property="og:title"]', 'content', `${p.company} - ${p.city} ${p.year || ''}`);
     setMeta('meta[property="og:description"]', 'content', desc);
     setMeta('meta[property="og:image"]', 'content', heroImg);
-    setMeta('meta[property="og:url"]', 'content', `https://showroombiur.pl/projekt.html?id=${p.slug}`);
+    setMeta('meta[property="og:url"]', 'content', `https://showroombiur.pl/biuro-${p.slug}.html`);
     setMeta('meta[property="og:type"]', 'content', 'article');
     setMeta('meta[name="twitter:title"]', 'content', `${p.company} - ${p.city}`);
     setMeta('meta[name="twitter:description"]', 'content', desc);
     setMeta('meta[name="twitter:image"]', 'content', heroImg);
     setMeta('meta[name="description"]', 'content', desc);
-    setMeta('link[rel="canonical"]', 'href', `https://showroombiur.pl/projekt.html?id=${p.slug}`);
+    setMeta('link[rel="canonical"]', 'href', `https://showroombiur.pl/biuro-${p.slug}.html`);
 
     // Dynamic JSON-LD Article schema
     const oldLd = document.getElementById('proj-jsonld');
@@ -1304,13 +1304,15 @@ function mount(projects) {
         "name": "Showroom Biur",
         "logo": {"@type":"ImageObject","url":"https://showroombiur.pl/og-default.jpg"}
       },
-      "mainEntityOfPage": `https://showroombiur.pl/projekt.html?id=${p.slug}`,
+      "mainEntityOfPage": `https://showroombiur.pl/biuro-${p.slug}.html`,
       "about": p.industry || p._industry_norm,
       "contentLocation": {"@type":"Place","name":p.city,"addressCountry":"PL"}
     });
     document.head.appendChild(ld);
   } catch (e) { console.warn('OG update failed', e); }
-  root.innerHTML = render(p, projects, idx);
+  // 30.11.2026: stare adresy projekt.html?id= przechodzą na gotowe strony biuro-<slug>.html
+  if (!window.SB_ID && /projekt\.html$/.test(location.pathname)) { location.replace('biuro-' + p.slug + '.html' + location.hash); return; }
+  if (!window.SB_STATIC) root.innerHTML = render(p, projects, idx);
   if (window.SBLikes) SBLikes.scan();
 
   // === Update SEO/AEO dynamic meta + JSON-LD ===
@@ -1334,7 +1336,7 @@ function mount(projects) {
 // === Dynamic SEO/AEO injection per project ===
 function updateSEO(p) {
   const BASE = 'https://showroombiur.pl';
-  const url = `${BASE}/projekt.html?id=${p.slug}`;
+  const url = `${BASE}/biuro-${p.slug}.html`;
   const title = `${p.company} - ${p.city} ${p.year || ''} | Polski projekt biurowy`;
   const descParts = [];
   if (p.designer) descParts.push(`Projekt pracowni ${p.designer}`);
@@ -1403,8 +1405,7 @@ function updateSEO(p) {
       "@type":"ImageObject", "url":u, "contentUrl":u,
       "creditText": p.photographer || `Materiały ${p.designer || 'pracowni'}`,
       "creator": p.photographer ? {"@type":"Person","name":p.photographer} : (studio || undefined),
-      "copyrightHolder": p.photographer ? {"@type":"Person","name":p.photographer} : (studio || undefined),
-      "license":"https://creativecommons.org/licenses/by-nc/4.0/"
+      "copyrightHolder": p.photographer ? {"@type":"Person","name":p.photographer} : (studio || undefined)
     })),
     "datePublished": p.year ? `${p.year}-01-01` : "2026-01-01",
     "dateCreated": p.year ? `${p.year}-01-01` : null,
@@ -1642,6 +1643,6 @@ document.addEventListener('error', function (e) {
 })();
 </script>
 <script src="site-config.js?v=1"></script>
-<script src="likes.js?v=3" defer></script>
+<script src="likes.js?v=4" defer></script>
 </body>
 </html>

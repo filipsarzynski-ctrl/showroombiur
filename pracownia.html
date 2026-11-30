@@ -1046,7 +1046,7 @@ function projCard(p, i) {
   const noHero = !p.hero ? ' no-hero' : '';
   const dataAttrs = !p.hero ? ` data-city="${esc(p.city)}" data-year="${p.year || ''}"` : '';
 
-  return `<a class="proj ${size}${noHero}" href="projekt.html?id=${esc(p.slug)}">
+  return `<a class="proj ${size}${noHero}" href="biuro-${esc(p.slug)}.html">
     <div class="proj-img"${dataAttrs}>
       ${p.hero ? `<span class="proj-tag">Nr ${n}</span>${img}` : ''}
     </div>
@@ -1233,7 +1233,7 @@ function updateSEO(studio, allProjects) {
     "numberOfItems":studio.count,
     "itemListElement": (studio.projects || []).slice(0, 50).map((p, i) => ({
       "@type":"ListItem","position":i+1,
-      "url":`${BASE}/projekt.html?id=${p.slug}`,
+      "url":`${BASE}/biuro-${p.slug}.html`,
       "name":`${p.company} - ${p.city}${p.year ? ', ' + p.year : ''}`,
       "image": p.hero || undefined
     }))

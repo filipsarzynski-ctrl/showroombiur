@@ -125,14 +125,16 @@
     return b;
   }
 
+  function slugOf(h) { var m = /biuro-([a-z0-9-]+)\.html/.exec(h || '') || /[?&]id=([^&#]+)/.exec(h || ''); return m ? m[1] : ''; }
+  var PSEL = 'a[href*="projekt.html?id="], a[href^="biuro-"], a[href*="/biuro-"]';
   function scan() {
     if (!ON) return;
     css();
     // karty na stronie Biura
     document.querySelectorAll('article.project').forEach(function (art) {
       if (art.querySelector('[data-like-slug]')) return;
-      var a = art.querySelector('a[href*="projekt.html?id="]'); if (!a) return;
-      var slug = a.getAttribute('href').split('id=')[1];
+      var a = art.querySelector(PSEL); if (!a) return;
+      var slug = slugOf(a.getAttribute('href')); if (!slug) return;
       if (getComputedStyle(art).position === 'static') art.style.position = 'relative';
       var sp = document.createElement('span'); sp.className = 'like-ovl-slot'; sp.setAttribute('data-like-slug', slug);
       art.appendChild(sp);
@@ -174,13 +176,13 @@
     counts().then(function (c) {
       var names = {};
       document.querySelectorAll('article.project').forEach(function (a) {
-        var l = a.querySelector('a[href*="projekt.html?id="]'), t = a.querySelector('.project-title');
-        if (l && t) names[l.getAttribute('href').split('id=')[1]] = t.textContent.trim();
+        var l = a.querySelector(PSEL), t = a.querySelector('.project-title');
+        if (l && t) names[slugOf(l.getAttribute('href'))] = t.textContent.trim();
       });
       var top = Object.keys(c).filter(function (k) { return names[k] && c[k].total > 0; }).sort(function (a, b) { return c[b].total - c[a].total; }).slice(0, 3);
       var all = Object.keys(c).reduce(function (a, k) { return a + (c[k].total || 0); }, 0);
       if (all) d.querySelector('div span').textContent = 'Klikajcie serduszko na zdjęciu. Oddaliście już ' + all + ' ' + (all === 1 ? 'głos' : (all % 10 >= 2 && all % 10 <= 4 && (all % 100 < 12 || all % 100 > 14) ? 'głosy' : 'głosów')) + '.';
-      if (top.length) document.getElementById('sbTop').innerHTML = '<span>Teraz prowadzą:</span>' + top.map(function (k, i) { return '<a href="projekt.html?id=' + k + '">' + (i + 1) + '. ' + names[k].replace(/[<>&]/g, '') + '</a>'; }).join('');
+      if (top.length) document.getElementById('sbTop').innerHTML = '<span>Teraz prowadzą:</span>' + top.map(function (k, i) { return '<a href="biuro-' + k + '.html">' + (i + 1) + '. ' + names[k].replace(/[<>&]/g, '') + '</a>'; }).join('');
     });
   }
 
