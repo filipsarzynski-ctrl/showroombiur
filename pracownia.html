@@ -13,6 +13,7 @@
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#0F0F0E">
 <link rel="canonical" id="seoCanonical" />
+<script>/* 30.11.2026: stare adresy ?slug= przekierowujemy na ?id= (jeden adres na stronę dla Google) */(function(){try{var q=new URLSearchParams(location.search),s=q.get("slug");if(s&&!q.get("id")){q.delete("slug");q.set("id",s);location.replace(location.pathname+"?"+q.toString()+location.hash);}}catch(e){}})();</script>
 <meta name="author" content="Filip Sarzyński, Showroom Biur" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
 <meta name="generator" content="Showroom Biur Editorial System" />
