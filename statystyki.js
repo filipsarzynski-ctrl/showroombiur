@@ -9,7 +9,7 @@
   var GA_ID = 'G-BQQFCXYSDD';
   var SB = { url: 'https://plomfudejyisiqucavqg.supabase.co',
     key: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InBsb21mdWRlanlpc2lxdWNhdnFnIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTMxNjQ4OTUsImV4cCI6MjEwODc0MDg5NX0.2LOaPFSsbYELSTpCtlRyzl2iQlwMSoOsQLkpheShCJw' };
-  var KEY = 'sb_zgoda_v1';
+  var KEY = 'sb_zgoda_v2'; // v2 od 1.12.2026: zgoda obejmuje też Leadfeeder, więc pytamy ponownie
   if (window.__sbStats) return; window.__sbStats = true;
 
   var host = location.hostname;
@@ -71,6 +71,13 @@
     gtag('config', GA_ID);
     var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + GA_ID;
     document.head.appendChild(s);
+    loadLF();
+  }
+  /* Leadfeeder (konto Showroom Biur, osobne od Brookfield): rozpoznaje firmy po sieci, tylko po zgodzie, bez śledzenia formularzy */
+  var lfOn = false;
+  function loadLF() {
+    if (lfOn || !LIVE) return; lfOn = true;
+    (function(ss,ex){ window.ldfdr=window.ldfdr||function(){(ldfdr._q=ldfdr._q||[]).push([].slice.call(arguments));}; (function(d,s){ var fs=d.getElementsByTagName(s)[0]; function ce(src){ var cs=d.createElement(s); cs.src=src; cs.async=1; fs.parentNode.insertBefore(cs,fs); } ce('https://sc.lfeeder.com/lftracker_v1_'+ss+(ex?'_'+ex:'')+'.js'); })(document,'script'); })('JMvZ8gvA6yda2pOd');
   }
   function get() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
@@ -86,8 +93,8 @@
     if (document.getElementById('sbz')) return;
     var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
     var d = document.createElement('div'); d.className = 'sbz'; d.id = 'sbz'; d.setAttribute('role', 'dialog'); d.setAttribute('aria-label', 'Zgoda na statystyki');
-    d.innerHTML = '<p>Liczymy odsłony bez cookies. Jeśli się zgodzisz, użyjemy też Google Analytics, który zapisuje cookies i pomaga nam zrozumieć, '
-      + 'które teksty i biura czytacie najchętniej. <a href="polityka-prywatnosci.html#cookies">Szczegóły</a></p>'
+    d.innerHTML = '<p>Liczymy odsłony bez cookies. Jeśli się zgodzisz, użyjemy też Google Analytics i Leadfeedera, które zapisują cookies i pomagają nam zrozumieć, '
+      + 'które teksty i biura czytacie najchętniej i z jakich firm do nas trafiacie. <a href="polityka-prywatnosci.html#cookies">Szczegóły</a></p>'
       + '<div class="b"><button type="button" class="n">Nie, dziękuję</button><button type="button" class="t">Zgadzam się</button></div>';
     d.querySelector('.t').onclick = function () { set('tak'); d.remove(); loadGA(); };
     d.querySelector('.n').onclick = function () { set('nie'); d.remove(); };

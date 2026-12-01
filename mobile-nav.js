@@ -90,7 +90,7 @@ document.addEventListener('error', function (e) {
 
 /* statystyki ruchu (licznik bez cookies + Google Analytics po zgodzie), 17.11.2026 */
 (function(){ if (window.__sbStatsLoader) return; window.__sbStatsLoader = true;
-  var s = document.createElement('script'); s.src = 'statystyki.js?v=3011'; s.defer = true; document.head.appendChild(s); })();
+  var s = document.createElement('script'); s.src = 'statystyki.js?v=0112'; s.defer = true; document.head.appendChild(s); })();
 
 /* Showroom Biur - ikony Facebooka i Instagrama w menu i w stopce każdej strony (19.11.2026) */
 (function () {
