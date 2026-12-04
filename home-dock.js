@@ -11,7 +11,7 @@
   ].filter(function (s) { return document.getElementById(s[0]); });
   var PAGES = [
     ['ranking.html', 'Ranking czytelników'],
-    ['rynek-biurowy.html', 'Rynek biurowy'],
+    ['nowosci.html', 'Nowości'],
     ['trendy.html', 'Trendy'],
     ['wyposazenie.html', 'Wyposażenie'],
     ['workplace.html', 'Workplace'],
