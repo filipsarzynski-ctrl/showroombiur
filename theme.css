@@ -237,4 +237,20 @@ h1 em, h2 em, h3 em, h4 em, h5 em, .sb-film .tx em{ font-style:normal !important
 .sb-wiecej span{ font-size:13px; color:var(--muted); }
 .index-wrap:not(.all) .index-row:nth-of-type(n+21){ display:none !important; }
 .index-wrap .sb-wiecej{ padding-top:32px; }
+
+/* ---------- duże monitory: jedna kolumna treści 1600 px, tła zostają na całą szerokość ---------- */
+@media (min-width:1700px){
+  :root{ --edge:calc((100vw - var(--sb-max)) / 2 + 32px); }
+  .nav{ padding-left:var(--edge) !important; padding-right:var(--edge) !important; }
+  .sb-hero-tx{ left:var(--edge); right:var(--edge); max-width:none; margin:0; }
+  .sb-intro{ max-width:none; padding-left:var(--edge); padding-right:var(--edge); }
+  .sb-mf, .sb-ws, .sb-so{ padding-left:var(--edge) !important; padding-right:var(--edge) !important; column-gap:96px !important; }
+  .sb-mf{ grid-template-columns:460px 1fr !important; }
+  .sb-vote-band{ margin-left:var(--edge) !important; margin-right:var(--edge) !important; }
+  .footer, .colophon{ padding-left:var(--edge) !important; padding-right:var(--edge) !important; }
+  .sb-band{ max-width:none !important; padding-left:var(--edge) !important; padding-right:var(--edge) !important; }
+  /* film: kadry liczone od szerokości filmu (cqw), nie ekranu; tło zostaje na całą szerokość */
+  .sb-film{ max-width:var(--sb-max); margin-left:auto; margin-right:auto; box-shadow:0 0 0 100vmax #F3EFE6; clip-path:inset(0 -100vmax); }
+}
+.sb-film{ container-type:inline-size; }
 /* ODSWIEZENIE-2026-12:END */
