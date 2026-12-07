@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dodaj biuro - zgłoś realizację · Showroom Biur</title>
-<meta name="description" content="Zrealizowaliście biuro w Polsce? Zgłoście je do bazy Showroom Biur. Publikacja jest bezpłatna, potrzebujemy znanego najemcy i dobrych zdjęć.">
+<meta name="description" content="Zaprojektowaliście biuro albo w nim pracujecie? Zgłoście je do bazy Showroom Biur. Biuro może dodać pracownia albo najemca, publikacja jest bezpłatna.">
 <link rel="canonical" href="https://showroombiur.pl/dodaj-biuro.html">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website"><meta property="og:title" content="Dodaj biuro · Showroom Biur">
-<meta property="og:description" content="Zrealizowaliście biuro w Polsce? Zgłoście je do bazy Showroom Biur. Publikacja jest bezpłatna, potrzebujemy znanego najemcy i dobrych zdjęć."><meta property="og:url" content="https://showroombiur.pl/dodaj-biuro.html">
+<meta property="og:description" content="Zaprojektowaliście biuro albo w nim pracujecie? Zgłoście je do bazy Showroom Biur. Biuro może dodać pracownia albo najemca, publikacja jest bezpłatna."><meta property="og:url" content="https://showroombiur.pl/dodaj-biuro.html">
 <meta property="og:image" content="https://showroombiur.pl/foto/dodaj/dolby-poland-wroclaw-2026-1200.jpg"><meta property="og:locale" content="pl_PL"><meta property="og:site_name" content="Showroom Biur">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -180,6 +180,21 @@ a{color:inherit;text-decoration:none} img{display:block;max-width:100%;height:au
 .db-faq details[open] summary::after{transform:rotate(45deg)}
 .db-faq details p{font-size:16px;line-height:1.65;color:var(--ink2);margin-top:12px;max-width:720px}
 
+.db-who{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.db-whocard{display:flex;flex-direction:column;background:var(--paper);border:1px solid var(--line);padding:34px 34px 30px;transition:border-color .2s, transform .2s}
+.db-whocard:hover{border-color:var(--accent);transform:translateY(-2px)}
+.db-whocard h3{font-family:'Bona Nova',Georgia,serif;font-weight:400;font-size:30px;line-height:1.1;margin:0 0 12px}
+.db-whocard p{font-size:16px;line-height:1.6;color:var(--ink2);flex:1}
+.db-whocard span{margin-top:22px;font-size:15px;font-weight:500;color:var(--accent-text,#5E1A26);align-self:flex-start;border-bottom:1px solid currentColor;padding-bottom:2px}
+.sbf .db-role{grid-template-columns:repeat(3,1fr);gap:12px}
+.sbf .role{display:flex;gap:12px;align-items:flex-start;border:1px solid #CFC6BC;background:#fff;padding:14px 16px;cursor:pointer;font-weight:400;margin:0;transition:border-color .15s, background .15s}
+.sbf .role input{width:18px;height:18px;margin-top:2px;flex:none;accent-color:var(--accent)}
+.sbf .role b{display:block;font-size:15px;color:var(--ink)}
+.sbf .role span{font-size:13px;line-height:1.4;color:var(--muted)}
+.sbf .role:has(input:checked){border-color:var(--accent);background:#FBF3F4}
+@media(max-width:980px){.db-who{grid-template-columns:1fr}}
+@media(max-width:640px){.sbf .db-role{grid-template-columns:1fr}}
+
 @media(max-width:980px){
   .db-hero,.db-need,.db-form{grid-template-columns:1fr;gap:36px}
   .db-ph{order:-1}.db-ph img{aspect-ratio:4/3}
@@ -240,7 +255,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
   <section class="db-hero">
     <div>
       <h1>Pokażcie nam swoje biuro.</h1>
-      <p class="lead">Publikujemy polskie biura z nazwą najemcy, pracowni i fotografa. Wystarczy kilka faktów i link do zdjęć, resztą zajmie się redakcja. Zgłoszenie zajmuje około pięciu minut.</p>
+      <p class="lead">Publikujemy polskie biura z nazwą najemcy, pracowni i fotografa. Biuro może zgłosić pracownia, która je zaprojektowała, albo firma, która w nim pracuje. Zgłoszenie zajmuje około pięciu minut.</p>
       <div class="db-cta">
         <a class="db-btn" href="#formularz">Wypełnij zgłoszenie</a>
         <a class="db-link" href="#przyklady">Zobacz opublikowane biura</a>
@@ -251,6 +266,23 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
       <a href="biuro-dolby-poland-wroclaw-2026.html"><img src="foto/dodaj/dolby-poland-wroclaw-2026-1200.jpg" alt="Biuro Dolby Poland, Wrocław" fetchpriority="high" decoding="async"></a>
       <figcaption>Dolby Poland, Wrocław. Projekt: CUDO Studio. Fot. Migdał Studio</figcaption>
     </figure>
+  </section>
+
+  <section class="db-sec">
+    <h2>Kto może zgłosić biuro</h2>
+    <p class="sub">Dwie drogi, ten sam formularz. Wybierzcie swoją, a pola dopasują się do Was.</p>
+    <div class="db-who">
+      <a class="db-whocard" href="?jako=pracownia#formularz" data-jako="pracownia">
+        <h3>Pracownia projektowa</h3>
+        <p>Pokażcie realizację z pełnym podpisem: pracownia, wykonawca, fotograf. Biuro trafi też na stronę Waszej pracowni w bazie, obok innych projektów.</p>
+        <span>Zgłaszam jako pracownia</span>
+      </a>
+      <a class="db-whocard" href="?jako=najemca#formularz" data-jako="najemca">
+        <h3>Najemca</h3>
+        <p>Pracujecie w biurze, z którego jesteście dumni? Pokażcie je. To dobra wizytówka dla kandydatów do pracy i klientów. Jeśli nie macie wszystkich danych o projekcie, pomożemy je zebrać.</p>
+        <span>Zgłaszam jako najemca</span>
+      </a>
+    </div>
   </section>
 
   <section class="db-sec">
@@ -280,9 +312,9 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     </div>
     <div>
       <ul class="db-check">
-        <li><b>Nazwę najemcy</b> i jego zgodę na publikację. Nie publikujemy biur „dla firmy z branży IT”.</li>
+        <li><b>Nazwę najemcy</b> i jego zgodę na publikację. Jeśli zgłaszacie własne biuro, ta zgoda już jest. Nie publikujemy biur „dla firmy z branży IT”.</li>
         <li><b>Co najmniej 5 zdjęć</b> profesjonalnych, dłuższy bok od 2000 px, bez znaków wodnych.</li>
-        <li><b>Imię i nazwisko fotografa</b> i zgodę na publikację zdjęć z podpisem.</li>
+        <li><b>Imię i nazwisko fotografa</b> i zgodę na publikację zdjęć z podpisem. Zdjęcia z sesji zamówionej przez firmę też się nadają.</li>
         <li><b>Podstawowe fakty:</b> miasto, budynek, rok oddania i pracownię. Metraż, jeśli możecie go podać.</li>
         <li><b>Kilka zdań opisu,</b> od 300 do 1500 znaków. Jakie było zadanie i co się udało.</li>
       </ul>
@@ -299,34 +331,35 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     </aside>
     <div data-sb-submit>
       <form class="sbf">
+        <fieldset class="db-role">
+          <legend>Kto zgłasza?</legend>
+          <label class="role"><input type="radio" name="rola" value="Pracownia projektowa" required><span><b>Pracownia</b>Projektowaliśmy to biuro</span></label>
+          <label class="role"><input type="radio" name="rola" value="Najemca"><span><b>Najemca</b>Pracujemy w tym biurze</span></label>
+          <label class="role"><input type="radio" name="rola" value="Inna osoba z projektu"><span><b>Ktoś inny</b>Fotograf, wykonawca, dostawca, doradca</span></label>
+        </fieldset>
         <fieldset>
           <legend>Biuro</legend>
-          <div><label for="f-najemca">Najemca</label><input id="f-najemca" name="najemca" required placeholder="np. Allegro"></div>
+          <div><label for="f-najemca" data-n="Nazwa Waszej firmy" data-d="Najemca">Najemca</label><input id="f-najemca" name="najemca" required placeholder="np. Allegro"></div>
           <div><label for="f-miasto">Miasto i budynek</label><input id="f-miasto" name="miasto" required placeholder="np. Warszawa, Varso"></div>
           <div><label for="f-rok">Rok oddania</label><input id="f-rok" name="rok" required inputmode="numeric" maxlength="4" placeholder="2026"></div>
           <div><label for="f-m2">Powierzchnia w m² <span class="opt">(jeśli znacie)</span></label><input id="f-m2" name="m2" inputmode="numeric" placeholder="np. 2400"></div>
         </fieldset>
         <fieldset>
           <legend>Autorzy i zdjęcia</legend>
-          <div><label for="f-pracownia">Pracownia projektowa</label><input id="f-pracownia" name="pracownia" required></div>
+          <div><label for="f-pracownia" data-n="Pracownia, która projektowała biuro" data-d="Pracownia projektowa">Pracownia projektowa</label><input id="f-pracownia" name="pracownia" required></div>
           <div><label for="f-wykonawca">Wykonawca <span class="opt">(jeśli znacie)</span></label><input id="f-wykonawca" name="wykonawca"></div>
           <div><label for="f-fotograf">Fotograf</label><input id="f-fotograf" name="fotograf" required placeholder="imię i nazwisko lub studio"></div>
           <div><label for="f-zdjecia">Link do zdjęć</label><input id="f-zdjecia" name="zdjecia" type="url" required placeholder="https://"></div>
         </fieldset>
         <fieldset>
-          <legend>Opis<small>Jakie było zadanie, co się udało, jakie materiały i meble wybraliście.</small></legend>
+          <legend>Opis<small data-n="Jak się w nim pracuje, co lubicie najbardziej, co zmieniło się po przeprowadzce." data-d="Jakie było zadanie, co się udało, jakie materiały i meble wybraliście.">Jakie było zadanie, co się udało, jakie materiały i meble wybraliście.</small></legend>
           <div class="full"><label for="f-opis" class="sr-only" style="position:absolute;left:-9999px">Opis projektu</label><textarea id="f-opis" name="opis" required placeholder="Kilka zdań o biurze..."></textarea>
           <div class="count"><span>Od 300 do 1500 znaków</span><span><b id="f-opis-n">0</b> znaków</span></div></div>
         </fieldset>
         <fieldset>
           <legend>Kontakt</legend>
           <div><label for="f-imie">Imię i nazwisko</label><input id="f-imie" name="imie" required autocomplete="name"></div>
-          <div><label for="f-rola">Kim jesteście w projekcie?</label>
-            <select id="f-rola" name="rola" required>
-              <option value="">Wybierz</option><option>Pracownia projektowa</option><option>Najemca</option>
-              <option>Fotograf</option><option>Wykonawca</option><option>Producent lub dostawca</option><option>Doradca najemcy</option><option>Inne</option>
-            </select></div>
-          <div class="full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+          <div><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
           <label class="opt-card"><input type="checkbox" name="konkurs"><span><b>Zgłaszam też do konkursu Biuro Roku.</b> Dla biur oddanych w 2026 roku, zgłoszenia do 10 stycznia 2027.</span></label>
           <label class="check"><input type="checkbox" name="zgoda" required><span>Mam prawo przekazać zdjęcia do publikacji z podpisem autora, a najemca zgodził się na publikację. Więcej w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
         </fieldset>
@@ -350,7 +383,8 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
   <section class="db-sec db-faq">
     <h2>Pytania</h2>
     <details><summary>Czy publikacja jest płatna?</summary><p>Nie. Nie sprzedajemy miejsc w bazie ani wyróżnień. O tym, które biura pokazujemy, decyduje redakcja.</p></details>
-    <details><summary>Kto może zgłosić biuro?</summary><p>Pracownia, najemca, fotograf, wykonawca, producent mebli albo doradca najemcy. Każdy, kto brał udział w projekcie i ma zgodę na publikację zdjęć.</p></details>
+    <details><summary>Kto może zgłosić biuro?</summary><p>Najczęściej pracownia, która je zaprojektowała, albo najemca, który w nim pracuje. Może to zrobić też fotograf, wykonawca, producent mebli albo doradca najemcy, jeśli ma zgodę na publikację zdjęć.</p></details>
+    <details><summary>Jesteśmy najemcą i nie znamy wszystkich szczegółów projektu. Co wtedy?</summary><p>Wystarczy nazwa pracowni i zdjęcia. Metraż, wykonawcę i resztę danych możemy uzupełnić razem z Wami albo z pracownią, zanim opublikujemy biuro.</p></details>
     <details><summary>Nasze biuro już jest w bazie. Możemy coś poprawić?</summary><p>Tak. Wyślijcie zgłoszenie z dopiskiem „korekta”. Uzupełnimy dane, podmienimy zdjęcia albo dopiszemy brakujących autorów.</p></details>
     <details><summary>A jeśli nie możemy podać nazwy najemcy?</summary><p>Wtedy niestety nie opublikujemy projektu. Baza ma sens tylko wtedy, gdy wiadomo, czyje to biuro.</p></details>
     <details><summary>Co z prawami do zdjęć?</summary><p>Prawa zostają przy fotografie. Zdjęcia publikujemy zawsze z podpisem autora, w Showroom Biur i w postach o projekcie. Na prośbę autora usuwamy je w ciągu 7 dni.</p></details>
@@ -367,6 +401,19 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
 <script src="site-config.js" defer></script>
 <script src="forms.js" defer></script>
 <script>
+(function(){
+  var form=document.querySelector('form.sbf');
+  function jako(v){ var naj=(v==='Najemca');
+    document.querySelectorAll('.sbf [data-n]').forEach(function(el){ el.textContent = naj ? el.getAttribute('data-n') : el.getAttribute('data-d'); }); }
+  if(form){ form.addEventListener('change',function(ev){ if(ev.target.name==='rola') jako(ev.target.value); });
+    var q=(location.search.match(/[?&]jako=(\w+)/)||[])[1];
+    var map={pracownia:'Pracownia projektowa',najemca:'Najemca'};
+    function ustaw(k){ var r=form.querySelector('input[name="rola"][value="'+map[k]+'"]'); if(r){ r.checked=true; jako(r.value); } }
+    if(map[q]) ustaw(q);
+    document.querySelectorAll('.db-whocard').forEach(function(a){ a.addEventListener('click',function(ev){ ev.preventDefault(); ustaw(a.getAttribute('data-jako'));
+      document.getElementById('formularz').scrollIntoView({behavior:'smooth'}); setTimeout(function(){ var i=document.getElementById('f-najemca'); if(i) i.focus({preventScroll:true}); },500); }); });
+  }
+})();
 (function(){
   var t=document.getElementById('f-opis'), c=document.getElementById('f-opis-n'), box=c&&c.parentNode;
   function upd(){ var n=t.value.trim().length; c.textContent=n; box.classList.toggle('ok', n>=300 && n<=1500); }
