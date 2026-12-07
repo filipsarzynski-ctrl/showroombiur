@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0F0F0E">
+<meta name="theme-color" content="#5E1A26">
 <link rel="canonical" id="seoCanonical" href="https://showroombiur.pl/pracownia-brookfield-partners.html">
 <script>/* 30.11.2026: stare adresy ?slug= przekierowujemy na ?id= (jeden adres na stronę dla Google) */(function(){try{var q=new URLSearchParams(location.search),s=q.get("slug");if(s&&!q.get("id")){q.delete("slug");q.set("id",s);location.replace(location.pathname+"?"+q.toString()+location.hash);}}catch(e){}})();</script>
 <meta name="author" content="Filip Sarzyński, Showroom Biur">
@@ -267,7 +267,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&amp;family=Brygada+1918:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #EFEAE2; --bg-deep: #E5DFD3; --bone: #F3EFE6;
@@ -281,7 +281,7 @@
 html { background: var(--bg); scroll-behavior: smooth; }
 body {
   background: var(--bg); color: var(--ink);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;font-size-adjust:none;
   font-size: 16px; line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -302,14 +302,14 @@ a { color: inherit; text-decoration: none; }
 }
 .nav.scrolled { border-bottom-color: var(--line); }
 .nav-brand {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; font-weight: 500;
   letter-spacing: -0.01em;
 }
 .nav-brand em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .nav-back {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--ink-soft);
   display: flex; align-items: center; gap: 8px;
   padding: 10px 18px;
@@ -351,8 +351,8 @@ a { color: inherit; text-decoration: none; }
 .hero-visual-label {
   position: absolute;
   bottom: 32px; left: 32px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: rgba(251,248,242,0.7);
   z-index: 2;
 }
@@ -368,24 +368,24 @@ a { color: inherit; text-decoration: none; }
   background: var(--accent);
 }
 .hero-eyebrow {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-top: 28px;
 }
 .hero-eyebrow .accent { color:var(--accent-text,#5E1A26); }
 .hero-name {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: clamp(40px, 5.5vw, 72px);
   line-height: 0.9;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.03em;
   margin: 32px 0 28px;
   
 }
 .hero-name em { font-style: italic; font-weight: 300; color:var(--accent-text,#5E1A26); }
 .hero-lede {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; line-height: 1.45;
   font-weight:500; font-style: italic;
   color: var(--ink-soft);
@@ -405,17 +405,17 @@ a { color: inherit; text-decoration: none; }
   display: flex; flex-direction: column;
 }
 .stat-num {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: 52px; line-height: 1;
-  font-weight:500;
+  font-weight:400;
   
   margin-bottom: 8px;
 }
 .stat-num em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .stat-num.italic { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .stat-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
 }
 
@@ -439,7 +439,7 @@ a { color: inherit; text-decoration: none; }
 }
 .marquee-track {
   display: inline-block;
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; font-style: italic;
   letter-spacing: -0.01em;
   font-weight:500;
@@ -472,21 +472,21 @@ a { color: inherit; text-decoration: none; }
   align-items: end;
 }
 .section-head-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 16px;
 }
 .section-head h2 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: clamp(40px, 5vw, 72px);
   line-height: 0.95;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.02em;
 }
 .section-head h2 em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .section-head .right {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; line-height: 1.5;
   color: var(--ink-soft);
   max-width: 460px;
@@ -534,21 +534,21 @@ a { color: inherit; text-decoration: none; }
   position: absolute; top: 14px; left: 14px;
   background: rgba(251,248,242,0.95);
   padding: 6px 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--ink);
   z-index: 2;
 }
 .proj-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 8px;
 }
 .proj-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: 32px; line-height: 1.05;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.01em;
   margin-bottom: 8px;
   
@@ -573,16 +573,16 @@ a { color: inherit; text-decoration: none; }
 }
 .proj.no-hero .proj-img::before {
   content: attr(data-city);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 36px; font-style: italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
+  font-size: 36px; font-style: italic; font-weight:400;
   color: var(--ink); margin-bottom: 10px;
 }
 .proj.no-hero .proj-img::after {
   content: attr(data-year);
   background: none;
   position: static; width: auto; height: auto;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 13px; color:var(--accent-text,#5E1A26); letter-spacing: 0.25em;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size: 13px; color:var(--accent-text,#5E1A26); letter-spacing:.01em;
 }
 
 @media (max-width: 900px) {
@@ -609,7 +609,7 @@ a { color: inherit; text-decoration: none; }
   margin-top: 28px;
 }
 .city-pill {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; font-style: italic; font-weight:500;
   padding: 12px 24px;
   background: var(--paper);
@@ -618,9 +618,9 @@ a { color: inherit; text-decoration: none; }
   color: var(--ink);
 }
 .city-pill .count {
-  font-family: 'JetBrains Mono', monospace;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
   font-style: normal;
-  font-size: 11px; letter-spacing: 0.15em;
+  font-size: 11px; letter-spacing:.01em;
   color:var(--accent-text,#5E1A26);
   margin-left: 8px;
 }
@@ -639,14 +639,14 @@ a { color: inherit; text-decoration: none; }
   padding: 24px;
   background: var(--bg-deep);
   border: 1px solid var(--line);
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; line-height: 1.3;
   color: var(--ink);
 }
 .building-card .small {
   display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 8px;
 }
@@ -656,8 +656,8 @@ a { color: inherit; text-decoration: none; }
   padding: 50px 32px;
   display: flex; justify-content: space-between;
   border-top: 1px solid var(--line);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   gap: 16px;
   flex-wrap: wrap;
@@ -673,8 +673,8 @@ a { color: inherit; text-decoration: none; }
   text-align: center; padding: 40px;
 }
 .notfound h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 72px; font-style: italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
+  font-size: 72px; font-style: italic; font-weight:400;
   margin-bottom: 20px;
 }
 .notfound p { color: var(--muted); margin-bottom: 32px; }
@@ -682,15 +682,15 @@ a { color: inherit; text-decoration: none; }
 .related-studios{padding:72px 32px 96px;border-top:1px solid var(--line, #D9D2C2);}
 .rs-wrap{max-width:1280px;margin:0 auto;}
 .rs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid var(--line, #D9D2C2);}
-.rs-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;line-height:1;margin:0;}
-.rs-all{font-family:'Inter',sans-serif;font-size:13px;color:var(--accent-text,#5E1A26);border-bottom:1px solid currentColor;text-decoration:none;white-space:nowrap;}
+.rs-head h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:40px;line-height:1;margin:0;}
+.rs-all{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;color:var(--accent-text,#5E1A26);border-bottom:1px solid currentColor;text-decoration:none;white-space:nowrap;}
 .rs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 24px;}
 .rs-card{text-decoration:none;color:inherit;display:flex;flex-direction:column;}
 .rs-ph{aspect-ratio:4/3;overflow:hidden;background:var(--line, #D9D2C2);margin-bottom:14px;}
 .rs-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;}
 .rs-card:hover .rs-ph img{transform:scale(1.03);}
-.rs-card h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.1;margin:0 0 4px;}
-.rs-meta{font-family:'Inter',sans-serif;font-size:13px;color:var(--muted, #8B7E6A);line-height:1.5;}
+.rs-card h4{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:26px;line-height:1.1;margin:0 0 4px;}
+.rs-meta{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;color:var(--muted, #8B7E6A);line-height:1.5;}
 @media (max-width:1000px){.rs-grid{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:600px){.rs-grid{grid-template-columns:1fr;}.rs-head{flex-direction:column;align-items:flex-start;}}
 
@@ -735,10 +735,10 @@ a { color: inherit; text-decoration: none; }
   color: var(--paper, #FBF8F2);
   padding: 12px 20px;
   z-index: 9999;
-  font-family: 'JetBrains Mono', monospace;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
   font-size: 12px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing:.01em;
+  
   border: 2px solid var(--accent, #5E1A26);
   transition: top 0.2s;
 }
@@ -768,8 +768,8 @@ a { color: inherit; text-decoration: none; }
   display:flex; align-items:center; flex-wrap:wrap; gap:14px 18px;
 }
 .studio-share-label{
-  font-family:'JetBrains Mono', monospace;
-  font-size:11px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); font-weight:600;
 }
 .studio-share-btns{display:flex; gap:10px; flex-wrap:wrap;}
@@ -779,7 +779,7 @@ a { color: inherit; text-decoration: none; }
   background:var(--paper, #FBF8F2);
   border:1px solid var(--line, #D9D2C2);
   color:var(--ink, #0F0F0E);
-  font-family:'JetBrains Mono', monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none; font-size:12px; letter-spacing:.01em; 
   cursor:pointer; transition: all 0.3s;
   text-decoration:none;
 }
@@ -799,8 +799,8 @@ a { color: inherit; text-decoration: none; }
   border:1px solid var(--line, #D9D2C2);
 }
 .studio-stats-head{
-  font-family:'JetBrains Mono', monospace;
-  font-size:10px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); margin-bottom:28px;
 }
 .studio-stats-grid{
@@ -810,16 +810,16 @@ a { color: inherit; text-decoration: none; }
   padding:0 12px 0 0;
 }
 .studio-stat-cell .label{
-  font-family:'JetBrains Mono', monospace;
-  font-size:9px; letter-spacing:0.18em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--muted, #8B7E6A); margin-bottom:8px;
 }
 .studio-stat-cell .value{
-  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4; font-style:italic; font-weight:400;
   font-size:32px; color:var(--accent-text,#5E1A26); letter-spacing:-0.015em; line-height:1;
 }
 .studio-stat-cell .sub{
-  font-family:'Inter', sans-serif; font-size:11px; color:var(--ink-soft, #2A2A28);
+  font-family:'Inter', sans-serif;font-size-adjust:none; font-size:11px; color:var(--ink-soft, #2A2A28);
   margin-top:6px;
 }
 @media (max-width:700px){
@@ -847,17 +847,17 @@ a { color: inherit; text-decoration: none; }
 .building-card-link .bld-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .building-card-link:hover .bld-thumb img{transform:scale(1.04)}
 .building-card-link .bld-card-ext{
-  font-family:'JetBrains Mono', monospace;
-  font-size:9px;
-  letter-spacing:0.12em;
-  text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px;
+  letter-spacing:.01em;
+  
   color:var(--accent-text,#5E1A26);
   margin-top:8px;
   opacity:0.8;
 }
 
 </style>
-<link rel="stylesheet" href="theme.css?v=20261027b">
+<link rel="stylesheet" href="theme.css?v=20261207">
 <script id="ol-thumbs">window.OFFICELIST_THUMBS = {};</script>
 <script id="ol-buildings-map">window.OFFICELIST_MAP = {};</script>
 <script type="application/ld+json" id="studio-jsonld">{"@context":"https://schema.org","@type":"Organization","name":"Brookfield Partners","description":"Brookfield Partners - pracownia projektowa. 17 realizacji w bazie Showroom Biur.","image":"foto/bonprix-lodz-2026/02.jpg","url":"https://showroombiur.pl/pracownia-brookfield-partners.html"}</script><meta name="keywords" content="Brookfield Partners, pracownia Brookfield Partners, Brookfield Partners portfolio, Brookfield Partners realizacje, Brookfield Partners Warszawa, Brookfield Partners Kraków, Brookfield Partners Łódź, Brookfield Partners Bonprix, Brookfield Partners TPA Poland, Brookfield Partners Bureau Veritas, Brookfield Partners Coface, Brookfield Partners EWL, polska pracownia workplace, projektowanie biur Polska"><style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
@@ -904,7 +904,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
       </div>
       <div class="hero-content">
         <div class="hero-eyebrow">
-          PRACOWNIA <span class="accent">·</span> REALIZACJE OD 2020
+          Pracownia <span class="accent">·</span> realizacje od 2020
         </div>
         <h1 class="hero-name">Brookfield <em>Partners</em></h1>
         <p class="hero-lede">Warszawska firma doradcza, która prowadzi najemców przez całą zmianę biura: od wyboru budynku i negocjacji najmu po projekt wnętrz i nadzór nad budową.</p>
@@ -958,7 +958,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 001</span><img src="foto/bonprix-lodz-2026/02.jpg" loading="eager" decoding="async" alt="Bonprix Łódź">
     </div>
-    <div class="proj-num">Nr 001 / 2026 / Łódź</div>
+    <div class="proj-num">Łódź, 2026</div>
     <h3 class="proj-title">Bonprix</h3>
     <div class="proj-meta">
       E-commerce / Technology · 2392 m²
@@ -969,7 +969,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 002</span><img src="foto/tpa-poland-warszawa-2026/02.jpg" loading="eager" decoding="async" alt="TPA Poland Warszawa">
     </div>
-    <div class="proj-num">Nr 002 / 2026 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2026</div>
     <h3 class="proj-title">TPA <em>Poland</em></h3>
     <div class="proj-meta">
       Konsulting · 2079 m²
@@ -980,7 +980,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 003</span><img src="foto/bureau-veritas-warszawa-2026/01.jpg" loading="eager" decoding="async" alt="Bureau Veritas Warszawa">
     </div>
-    <div class="proj-num">Nr 003 / 2025 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2025</div>
     <h3 class="proj-title">Bureau <em>Veritas</em></h3>
     <div class="proj-meta">
       Konsulting · 1000 m²
@@ -991,7 +991,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 004</span><img src="foto/coface-warszawa-2024/01.jpg" loading="eager" decoding="async" alt="Coface Warszawa">
     </div>
-    <div class="proj-num">Nr 004 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">Coface</h3>
     <div class="proj-meta">
       Finanse · 1377 m²
@@ -1002,7 +1002,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 005</span><img src="foto/ewl-warszawa-2024/02.jpg" loading="eager" decoding="async" alt="EWL Warszawa">
     </div>
-    <div class="proj-num">Nr 005 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">EWL</h3>
     <div class="proj-meta">
       HR · 835 m²
@@ -1013,7 +1013,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 006</span><img src="foto/mediterranean-shipping-co-warszawa-2024/01.jpg" loading="eager" decoding="async" alt="MSC Poland Warszawa">
     </div>
-    <div class="proj-num">Nr 006 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">MSC <em>Poland</em></h3>
     <div class="proj-meta">
       Logistyka · 840 m²
@@ -1024,7 +1024,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 007</span><img src="foto/abakus-logistics-warszawa-2024/02.jpg" loading="lazy" decoding="async" alt="Abakus Logistics Warszawa">
     </div>
-    <div class="proj-num">Nr 007 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">Abakus <em>Logistics</em></h3>
     <div class="proj-meta">
       Logistyka · 1700 m²
@@ -1035,7 +1035,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 008</span><img src="foto/natek-warszawa-2024/01.jpg" loading="lazy" decoding="async" alt="Natek Warszawa">
     </div>
-    <div class="proj-num">Nr 008 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">Natek</h3>
     <div class="proj-meta">
       Tech / IT · 524 m²
@@ -1046,7 +1046,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 009</span><img src="foto/alorica-lodz-2023/04.jpg" loading="lazy" decoding="async" alt="Alorica Łódź">
     </div>
-    <div class="proj-num">Nr 009 / 2023 / Łódź</div>
+    <div class="proj-num">Łódź, 2023</div>
     <h3 class="proj-title">Alorica</h3>
     <div class="proj-meta">
       Konsulting · 4950 m²
@@ -1057,7 +1057,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 010</span><img src="foto/blik-warszawa-2023/02.jpg" loading="lazy" decoding="async" alt="BLIK Warszawa">
     </div>
-    <div class="proj-num">Nr 010 / 2023 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2023</div>
     <h3 class="proj-title">BLIK</h3>
     <div class="proj-meta">
       Finanse · 1450 m²
@@ -1068,7 +1068,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 011</span><img src="foto/energix-polska-warszawa-2023/05.jpg" loading="lazy" decoding="async" alt="Energix Polska Warszawa">
     </div>
-    <div class="proj-num">Nr 011 / 2023 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2023</div>
     <h3 class="proj-title">Energix <em>Polska</em></h3>
     <div class="proj-meta">
       Energia odnawialna · 478 m²
@@ -1079,7 +1079,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 012</span><img src="foto/four-suits-technology-krakow-2023/02.jpg" loading="lazy" decoding="async" alt="Four Suits Technology Kraków">
     </div>
-    <div class="proj-num">Nr 012 / 2023 / Kraków</div>
+    <div class="proj-num">Kraków, 2023</div>
     <h3 class="proj-title">Four <em>Suits Technology</em></h3>
     <div class="proj-meta">
       Gaming / Tech · 922 m²
@@ -1090,7 +1090,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 013</span><img src="foto/grand-parade-krakow-2023/03.jpg" loading="lazy" decoding="async" alt="Grand Parade Kraków">
     </div>
-    <div class="proj-num">Nr 013 / 2023 / Kraków</div>
+    <div class="proj-num">Kraków, 2023</div>
     <h3 class="proj-title">Grand <em>Parade</em></h3>
     <div class="proj-meta">
       Tech / IT · 4824 m²
@@ -1101,7 +1101,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 014</span><img src="foto/sni-warszawa-2023/01.jpg" loading="lazy" decoding="async" alt="SNI Warszawa">
     </div>
-    <div class="proj-num">Nr 014 / 2023 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2023</div>
     <h3 class="proj-title">SNI</h3>
     <div class="proj-meta">
       Tech / IT · 720 m²
@@ -1112,7 +1112,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 015</span><img src="foto/travelist-warszawa-2023/10.jpg" loading="lazy" decoding="async" alt="Travelist Warszawa">
     </div>
-    <div class="proj-num">Nr 015 / 2023 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2023</div>
     <h3 class="proj-title">Travelist</h3>
     <div class="proj-meta">
       E-commerce / Technology · 838 m²
@@ -1123,7 +1123,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 016</span><img src="foto/notus-finanse-warszawa-2021/04.jpg" loading="lazy" decoding="async" alt="Notus Finanse Warszawa">
     </div>
-    <div class="proj-num">Nr 016 / 2021 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2021</div>
     <h3 class="proj-title">Notus <em>Finanse</em></h3>
     <div class="proj-meta">
       Finanse · 1019 m²
@@ -1134,7 +1134,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 017</span><img src="foto/revolut-krakow-2020/04.jpg" loading="lazy" decoding="async" alt="Revolut Kraków">
     </div>
-    <div class="proj-num">Nr 017 / 2020 / Kraków</div>
+    <div class="proj-num">Kraków, 2020</div>
     <h3 class="proj-title">Revolut</h3>
     <div class="proj-meta">
       Finanse · 5320 m²
@@ -1149,7 +1149,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <section class="buildings-section">
       <div style="max-width:1280px;margin:0 auto;">
         <div class="section-head-num">02. Biurowce</div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
+        <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
           W jakich biurowcach<br><em style="font-style:italic;color:var(--accent-text,#5E1A26);font-weight:300;">projektowali</em>
         </h2>
         <div class="buildings-list"><a class="building-card building-card-link has-thumb" href="https://www.officelist.pl/oferta/nowa-fabryczna" target="_blank" rel="noopener" title="Zobacz biurowiec Nowa Fabryczna na officelist.pl"><span class="bld-thumb"><img src="https://cdn.officelist.pl/property_photo/nowa_fabryczna.jpg?w=640&amp;h=366&amp;q=75&amp;cs=origin&amp;s=1da0fe7d34fad64b1ab68dd8db040ee7" alt="Nowa Fabryczna" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span><span class="small">Łódź</span>Nowa Fabryczna<span class="bld-card-ext">officelist.pl ↗</span></a>
@@ -1183,7 +1183,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
               <a class="rs-card" href="pracownia-massive-design.html">
                 <div class="rs-ph"><img src="foto/takeda-warszawa-2026/01.jpg" alt="Massive Design" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
                 <h4>Massive Design</h4>
-                <div class="rs-meta">Warszawa · 29 biur w bazie · 2016-2026</div>
+                <div class="rs-meta">Warszawa · 30 biur w bazie · 2016-2026</div>
               </a>
             
               <a class="rs-card" href="pracownia-mode-lina.html">
@@ -1198,10 +1198,10 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
                 <div class="rs-meta">Warszawa · 30 biur w bazie · 2018-2025</div>
               </a>
             
-              <a class="rs-card" href="pracownia-hukk-studio.html">
-                <div class="rs-ph"><img src="https://media.officesnapshots.com/wp-content/uploads/2026/05/1v2-1200x800-compact.jpg" alt="HUKK.studio" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
-                <h4>HUKK.studio</h4>
-                <div class="rs-meta">Warszawa · 12 biur w bazie · 2023-2026</div>
+              <a class="rs-card" href="pracownia-fourth.html">
+                <div class="rs-ph"><img src="foto/lipton-teas-and-infusions-katowice-2026/01.jpg" alt="FOURTH" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
+                <h4>FOURTH</h4>
+                <div class="rs-meta">Warszawa · 34 biura w bazie · 2016-2026</div>
               </a>
             
         </div>
@@ -1290,7 +1290,7 @@ function renderStudio(studio, allProjects) {
   // Hero visual
   const heroVisual = heroImage ?
     `<img src="${esc(heroImage)}" alt="${esc(studio.name)}">` :
-    `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--paper);font-family:'Cormorant Garamond',serif;font-size:80px;font-style:italic;font-weight:300;opacity:0.4;">${esc(studio.name)}</div>`;
+    `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--paper);font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:80px;font-style:italic;font-weight:300;opacity:0.4;">${esc(studio.name)}</div>`;
   const heroLabel = heroImage && heroP.company ? `Realizacja: ${esc(heroP.company)} · ${esc(heroP.city)} · ${heroP.year || ''}` : 'Pracownia projektowa';
 
   // Projects grid HTML
@@ -1365,7 +1365,7 @@ function renderStudio(studio, allProjects) {
     <section class="buildings-section">
       <div style="max-width:1280px;margin:0 auto;">
         <div class="section-head-num">02. Biurowce</div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
+        <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
           W jakich biurowcach<br><em style="font-style:italic;color:var(--accent-text,#5E1A26);font-weight:300;">projektowali</em>
         </h2>
         <div class="buildings-list">${bldgsHtml}</div>
@@ -1822,7 +1822,7 @@ init();
 
   <script src="mobile-nav.js?v=20261027b" defer=""></script>
   <script src="search-index.js" defer=""></script>
-  <script src="search.js" defer=""></script>
+  <script src="search.js?v=20261207" defer=""></script>
 
 
 </body></html>

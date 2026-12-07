@@ -9,7 +9,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0F0F0E">
+<meta name="theme-color" content="#5E1A26">
 <link rel="canonical" href="https://showroombiur.pl/press.html" />
 <meta name="author" content="Showroom Biur" />
 <meta name="robots" content="index, follow" />
@@ -25,7 +25,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Brygada+1918:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
@@ -38,22 +38,22 @@
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 html{background:var(--bg);scroll-behavior:smooth;}
-body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;}
+body{background:var(--bg);color:var(--ink);font-family:'Inter',sans-serif;font-size-adjust:none;font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;}
 a{color:inherit;text-decoration:none;}
 ::selection{background:var(--accent);color:var(--paper);}
 img{display:block;max-width:100%;height:auto;}
 
-.skip-link{position:absolute;top:-100px;left:16px;background:var(--ink);color:var(--paper);padding:12px 20px;z-index:9999;font-family:'JetBrains Mono',monospace;font-size:12px;letter-spacing:0.12em;text-transform:uppercase;border:2px solid var(--accent);transition:top 0.2s;}
+.skip-link{position:absolute;top:-100px;left:16px;background:var(--ink);color:var(--paper);padding:12px 20px;z-index:9999;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;border:2px solid var(--accent);transition:top 0.2s;}
 .skip-link:focus,.skip-link:focus-visible{top:16px;outline-offset:0 !important;}
 :focus{outline:none;}
 :focus-visible{outline:2px solid var(--accent) !important;outline-offset:3px !important;}
 
 .nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:20px 32px;background:rgba(239,234,226,0.92);backdrop-filter:blur(12px);border-bottom:1px solid transparent;transition:border-color .3s;}
 .nav.scrolled{border-bottom-color:var(--line);}
-.nav-brand{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:500;letter-spacing:-0.01em;}
+.nav-brand{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-size:22px;font-weight:500;letter-spacing:-0.01em;}
 .nav-brand em{font-style:italic;color:var(--accent-text,#5E1A26);font-weight:350;}
 .nav-links{display:flex;gap:28px;}
-.nav-links a{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.2em;text-transform:uppercase;color:var(--ink-soft);}
+.nav-links a{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--ink-soft);}
 .nav-links a:hover{color:var(--accent-text,#5E1A26);}
 .nav-links a.active{color:var(--accent-text,#5E1A26);}
 
@@ -61,11 +61,11 @@ img{display:block;max-width:100%;height:auto;}
 .hero{margin-top:64px;padding:140px 32px 100px;background:var(--ink);color:var(--paper);overflow:hidden;position:relative;}
 .hero::before{content:'';position:absolute;inset:0;pointer-events:none;background:none;}
 .hero-wrap{max-width:1200px;margin:0 auto;position:relative;z-index:1;}
-.hero-eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.4em;text-transform:uppercase;color:var(--accent-text,#5E1A26);margin-bottom:36px;display:flex;align-items:center;gap:18px;}
+.hero-eyebrow{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--accent-text,#5E1A26);margin-bottom:36px;display:flex;align-items:center;gap:18px;}
 .hero-eyebrow .rule{flex:0 0 60px;height:1px;background:var(--accent);}
-.hero h1{font-family:'Cormorant Garamond',serif;font-size: clamp(40px, 5.5vw, 72px);line-height:0.88;font-weight:500;letter-spacing:-0.035em;margin-bottom:36px;}
+.hero h1{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size: clamp(40px, 5.5vw, 72px);line-height:0.88;font-weight:400;letter-spacing:-0.035em;margin-bottom:36px;}
 .hero h1 em{font-style:italic;color:var(--accent-text,#5E1A26);font-weight:200;}
-.hero-lede{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(20px,2vw,28px);line-height:1.45;color:var(--muted-soft);max-width:780px;}
+.hero-lede{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-style:italic;font-weight:400;font-size:clamp(20px,2vw,28px);line-height:1.45;color:var(--muted-soft);max-width:780px;}
 
 /* SECTIONS */
 section.chapter{padding:120px 32px;}
@@ -73,24 +73,24 @@ section.chapter{padding:120px 32px;}
 .chapter-deep{background:var(--bg-deep, #E5DFD3);border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
 .ch-wrap{max-width:1200px;margin:0 auto;}
 .ch-head{margin-bottom:60px;display:grid;grid-template-columns:1.2fr 1fr;gap:60px;align-items:end;}
-.ch-eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.3em;text-transform:uppercase;color:var(--accent-text,#5E1A26);margin-bottom:20px;}
-.ch-h{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5vw,72px);line-height:0.95;font-weight:500;letter-spacing:-0.025em;}
+.ch-eyebrow{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--accent-text,#5E1A26);margin-bottom:20px;}
+.ch-h{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:clamp(40px,5vw,72px);line-height:0.95;font-weight:400;letter-spacing:-0.025em;}
 .ch-h em{font-style:italic;color:var(--accent-text,#5E1A26);font-weight:200;}
-.ch-right{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;line-height:1.55;color:var(--ink-soft);max-width:440px;}
+.ch-right{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-style:italic;font-size:18px;line-height:1.55;color:var(--ink-soft);max-width:440px;}
 @media (max-width:900px){.ch-head{grid-template-columns:1fr;gap:30px;}}
 
 /* PRESS RELEASE BLOCK */
-.press-release{max-width:920px;margin:0 auto;background:var(--paper);border:1px solid var(--line);padding:60px 56px;font-family:'Cormorant Garamond',serif;font-size:17px;line-height:1.65;color:var(--ink);position:relative;}
-.press-release::before{content:'PRESS RELEASE';position:absolute;top:-12px;left:32px;background:var(--accent);color:var(--paper);padding:6px 14px;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.22em;font-weight:600;}
-.pr-date{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-bottom:24px;}
-.press-release h2{font-family:'Cormorant Garamond',serif;font-size:32px;line-height:1.15;font-weight:500;letter-spacing:-0.015em;margin-bottom:24px;}
+.press-release{max-width:920px;margin:0 auto;background:var(--paper);border:1px solid var(--line);padding:60px 56px;font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-size:17px;line-height:1.65;color:var(--ink);position:relative;}
+.press-release::before{content:'PRESS RELEASE';position:absolute;top:-12px;left:32px;background:var(--accent);color:var(--paper);padding:6px 14px;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:10px;letter-spacing:.01em;font-weight:600;}
+.pr-date{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--muted);margin-bottom:24px;}
+.press-release h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:32px;line-height:1.15;font-weight:400;letter-spacing:-0.015em;margin-bottom:24px;}
 .press-release h2 em{font-style:italic;color:var(--accent-text,#5E1A26);}
 .press-release p{margin-bottom:18px;}
 .press-release p:last-child{margin-bottom:0;}
 .press-release strong{font-weight:500;}
 .press-release .lede{font-style:italic;font-size:19px;color:var(--ink-soft);margin-bottom:30px;padding-left:18px;border-left:3px solid var(--accent);padding-top:6px;padding-bottom:6px;}
 .pr-actions{margin-top:36px;padding-top:24px;border-top:1px solid var(--line);display:flex;gap:12px;flex-wrap:wrap;}
-.pr-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;background:var(--ink);color:var(--paper);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;cursor:pointer;border:none;transition:transform 0.3s, background 0.3s;}
+.pr-btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;background:var(--ink);color:var(--paper);font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;cursor:pointer;border:none;transition:transform 0.3s, background 0.3s;}
 .pr-btn:hover{background:var(--accent);transform:translateY(-2px);}
 .pr-btn.copy.done{background:#2A6F4D;}
 .pr-btn.ghost{background:transparent;color:var(--ink);border:1px solid var(--line);}
@@ -99,9 +99,9 @@ section.chapter{padding:120px 32px;}
 /* STATS GRID */
 .press-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);max-width:1200px;margin:0 auto;}
 .press-stat{background:var(--paper);padding:32px 28px;}
-.press-stat .num{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:clamp(36px,3.6vw,52px);color:var(--accent-text,#5E1A26);line-height:0.95;letter-spacing:-0.02em;}
-.press-stat .lab{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted);margin-top:14px;}
-.press-stat .ctx{font-family:'Inter',sans-serif;font-size:13px;line-height:1.5;color:var(--ink-soft);margin-top:10px;}
+.press-stat .num{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-style:italic;font-weight:400;font-size:clamp(36px,3.6vw,52px);color:var(--accent-text,#5E1A26);line-height:0.95;letter-spacing:-0.02em;}
+.press-stat .lab{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--muted);margin-top:14px;}
+.press-stat .ctx{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;line-height:1.5;color:var(--ink-soft);margin-top:10px;}
 @media (max-width:900px){.press-stats{grid-template-columns:repeat(2,1fr);}}
 
 /* ASSETS */
@@ -110,20 +110,20 @@ section.chapter{padding:120px 32px;}
 .asset-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 12px 32px rgba(15,15,14,0.06);}
 .asset-card .a-preview{aspect-ratio:16/9;background:var(--ink);margin-bottom:18px;display:flex;align-items:center;justify-content:center;overflow:hidden;}
 .asset-card .a-preview img{width:100%;height:100%;object-fit:cover;}
-.asset-card .a-preview .placeholder{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;color:var(--accent-text,#5E1A26);}
-.asset-card .a-name{font-family:'Cormorant Garamond',serif;font-weight:500;font-style:italic;font-size:20px;line-height:1.1;margin-bottom:8px;letter-spacing:-0.01em;}
-.asset-card .a-meta{font-family:'JetBrains Mono',monospace;font-size:9px;letter-spacing:0.16em;text-transform:uppercase;color:var(--muted);}
-.asset-card .a-cta{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-text,#5E1A26);}
+.asset-card .a-preview .placeholder{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:11px;letter-spacing:.01em;color:var(--accent-text,#5E1A26);}
+.asset-card .a-name{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-weight:500;font-style:italic;font-size:20px;line-height:1.1;margin-bottom:8px;letter-spacing:-0.01em;}
+.asset-card .a-meta{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--muted);}
+.asset-card .a-cta{margin-top:14px;padding-top:14px;border-top:1px solid var(--line);font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--accent-text,#5E1A26);}
 @media (max-width:900px){.assets-grid{grid-template-columns:1fr 1fr;}}
 @media (max-width:560px){.assets-grid{grid-template-columns:1fr;}}
 
 /* TEAM CONTACTS */
 .contacts{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:30px;}
 .contact-card{background:var(--paper);border:1px solid var(--line);border-left:3px solid var(--accent);padding:32px 28px;}
-.contact-card .role{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--accent-text,#5E1A26);margin-bottom:14px;}
-.contact-card h3{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:24px;line-height:1.1;margin-bottom:6px;letter-spacing:-0.01em;}
-.contact-card .title{font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.14em;color:var(--ink-soft);margin-bottom:18px;}
-.contact-card a{display:block;font-family:'Inter',sans-serif;font-size:14px;color:var(--ink);padding:6px 0;border-bottom:1px solid var(--line);transition:color 0.2s;}
+.contact-card .role{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--accent-text,#5E1A26);margin-bottom:14px;}
+.contact-card h3{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-style:italic;font-weight:500;font-size:24px;line-height:1.1;margin-bottom:6px;letter-spacing:-0.01em;}
+.contact-card .title{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:11px;letter-spacing:.01em;color:var(--ink-soft);margin-bottom:18px;}
+.contact-card a{display:block;font-family:'Inter',sans-serif;font-size-adjust:none;font-size:14px;color:var(--ink);padding:6px 0;border-bottom:1px solid var(--line);transition:color 0.2s;}
 .contact-card a:hover{color:var(--accent-text,#5E1A26);}
 .contact-card a:last-child{border-bottom:none;}
 @media (max-width:900px){.contacts{grid-template-columns:1fr;}}
@@ -132,15 +132,15 @@ section.chapter{padding:120px 32px;}
 .quotes{padding:120px 32px;background:var(--ink);color:var(--paper);}
 .quotes-wrap{max-width:1200px;margin:0 auto;}
 .quote{margin:0 auto 32px;max-width:760px;padding:32px 36px;background:rgba(251,248,242,0.04);border-left:3px solid var(--accent);position:relative;}
-.quote .q-text{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:500;font-size:22px;line-height:1.5;color:var(--paper);margin-bottom:18px;}
-.quote .q-attr{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;color:var(--muted-soft);}
+.quote .q-text{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-style:italic;font-weight:500;font-size:22px;line-height:1.5;color:var(--paper);margin-bottom:18px;}
+.quote .q-attr{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--muted-soft);}
 .quote .q-attr strong{color:var(--accent-text,#5E1A26);font-weight:500;}
 
 /* FOOTER */
 footer{background:var(--ink);color:var(--muted-soft);padding:60px 32px;text-align:center;}
-.footer-brand{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500;color:var(--paper);margin-bottom:12px;}
+.footer-brand{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-size:24px;font-weight:500;color:var(--paper);margin-bottom:12px;}
 .footer-brand em{font-style:italic;color:var(--accent-text,#5E1A26);font-weight:350;}
-.footer-meta{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.18em;text-transform:uppercase;}
+.footer-meta{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;}
 
 @media (max-width:700px){
   .press-release{padding:36px 28px;}
@@ -148,7 +148,7 @@ footer{background:var(--ink);color:var(--muted-soft);padding:60px 32px;text-alig
   section.chapter{padding:70px 24px;}
 }
 </style>
-<link rel="stylesheet" href="theme.css?v=20261027b">
+<link rel="stylesheet" href="theme.css?v=20261207">
 <style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
 .asset-card .a-preview,
 .pr-btn,
@@ -223,7 +223,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
       <div class="pr-date">Warszawa · 5 czerwca 2026 · Do natychmiastowej publikacji</div>
       <h2>Rusza <em>Showroom Biur</em> - magazyn o polskich biurach.</h2>
       <p class="lede">
-        338 udokumentowanych realizacji biurowe, 61 pracowni, kompletna metodologia Marioli Bitner, katalog 33 marek wyposażenia i pierwszy w Polsce konkurs Biuro Roku - wszystko na jednej domenie. Bez paywalla, bez reklam, bez AI-generated content.
+        338 udokumentowanych realizacji biurowe, 62 pracowni, kompletna metodologia Marioli Bitner, katalog 33 marek wyposażenia i pierwszy w Polsce konkurs Biuro Roku - wszystko na jednej domenie. Bez paywalla, bez reklam, bez AI-generated content.
       </p>
       <p>
         Startuje <strong>Showroom Biur</strong> (showroombiur.pl) - magazyn poświęcony projektowaniu biur w Polsce. Założył go Filip Sarzyński, partner w Brookfield Partners, firmie doradzającej najemcom biur. Brookfield jest partnerem merytorycznym magazynu; profile pracowni i marek nie są sponsorowane.
@@ -232,7 +232,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
         Baza obejmuje dziś <strong>338 realizacji</strong> z lat 2012-2026 - łącznie 1 092 363 m² zaprojektowanej powierzchni biurowej w 14 polskich miastach. Każdy projekt ma swoją dedykowaną podstronę z pełnym opisem, galerią zdjęć i metadanymi (pracownia, fotograf, deweloper, sektor najemcy).
       </p>
       <p>
-        Sekcję <strong>Workplace</strong> - kompletną metodologię projektowania biur klasy A - prowadzi Mariola Bitner, Partner | Strategic Advisory Lead w Brookfield Partners. Z 20+ latami doświadczenia w workplace strategy w regionie EMEA (339 000+ m² zaprojektowanej powierzchni) Bitner zebrała w jednym miejscu trzy dyscypliny: Workplace Strategy, Project Management & Technical Advisory oraz Change Management. 25 deliverables, interaktywny spaceplan 1500 m², 7-etapowy proces change managementu.
+        Sekcję <strong>Workplace</strong> - kompletną metodologię projektowania biur klasy A - prowadzi Mariola Bitner, Partner | Strategic Advisory Lead w Brookfield Partners. Z 20+ latami doświadczenia w workplace strategy w regionie EMEA (300 000+ m² zaprojektowanej powierzchni) Bitner zebrała w jednym miejscu trzy dyscypliny: Workplace Strategy, Project Management & Technical Advisory oraz Change Management. 25 deliverables, interaktywny spaceplan 1500 m², 7-etapowy proces change managementu.
       </p>
       <p>
         Magazyn ogłasza także pierwszą edycję konkursu <strong>Biuro Roku 2026</strong> - niezależnej nagrody redakcyjnej dla najlepiej zaprojektowanego polskiego biura. 6 kategorii, 7-osobowe jury, zgłoszenia bezpłatne do 30 września 2026. Gala finałowa zaplanowana na 15 grudnia 2026.
@@ -290,7 +290,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="assets-grid">
       <a class="asset-card" href="favicon.svg" download>
         <div class="a-preview" style="background:#0F0F0E;">
-          <span class="placeholder" style="font-size:80px;color:var(--accent-text,#5E1A26);font-family:'Cormorant Garamond',serif;font-style:italic;">S</span>
+          <span class="placeholder" style="font-size:80px;color:var(--accent-text,#5E1A26);font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-style:italic;">S</span>
         </div>
         <div class="a-name">Logo / Favicon (SVG)</div>
         <div class="a-meta">SVG · vector · 64×64</div>
@@ -359,10 +359,10 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
   <div class="quotes-wrap">
     <div style="margin-bottom:50px;">
       <div class="ch-eyebrow" style="color:var(--accent-text,#5E1A26);">04 · Cytaty na artykuł</div>
-      <h2 style="font-family:'Cormorant Garamond',serif;font-size:clamp(40px,5vw,72px);line-height:0.95;font-weight:350;letter-spacing:-0.025em;color:var(--paper);">Słowa <em style="color:var(--accent-text,#5E1A26);font-style:italic;font-weight:200;">do użycia</em>.</h2>
+      <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:clamp(40px,5vw,72px);line-height:0.95;font-weight:350;letter-spacing:-0.025em;color:var(--paper);">Słowa <em style="color:var(--accent-text,#5E1A26);font-style:italic;font-weight:200;">do użycia</em>.</h2>
     </div>
     <div class="quote">
-      <p class="q-text">Magazyn o projektowaniu biur w Polsce. 338 realizacji, 61 pracowni, kompletna metodologia workplace - wszystko w jednej redakcji, bez paywalla.</p>
+      <p class="q-text">Magazyn o projektowaniu biur w Polsce. 338 realizacji, 62 pracowni, kompletna metodologia workplace - wszystko w jednej redakcji, bez paywalla.</p>
       <div class="q-attr"><strong>Filip Sarzyński</strong> · Patron magazynu, Partner Brookfield Partners</div>
     </div>
     <div class="quote">
@@ -440,6 +440,6 @@ window.addEventListener('scroll', () => {
 </script>
 <script src="mobile-nav.js?v=20261027b" defer></script>
 <script src="search-index.js" defer></script>
-<script src="search.js" defer></script>
+<script src="search.js?v=20261207" defer></script>
 </body>
 </html>

@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0F0F0E">
+<meta name="theme-color" content="#5E1A26">
 <link rel="canonical" id="seoCanonical" href="https://showroombiur.pl/pracownia-the-design-group.html">
 <script>/* 30.11.2026: stare adresy ?slug= przekierowujemy na ?id= (jeden adres na stronę dla Google) */(function(){try{var q=new URLSearchParams(location.search),s=q.get("slug");if(s&&!q.get("id")){q.delete("slug");q.set("id",s);location.replace(location.pathname+"?"+q.toString()+location.hash);}}catch(e){}})();</script>
 <meta name="author" content="Filip Sarzyński, Showroom Biur">
@@ -119,7 +119,31 @@
         "chemia / cleantech",
         "IT / SaaS",
         "FMCG / tobacco services",
-        "real estate / showroom"
+        "real estate / showroom",
+        "Real estate",
+        "Food / Beverage",
+        "Healthcare / Pharma",
+        "Finanse",
+        "FMCG / Tobacco",
+        "Imaging / Tech",
+        "Healthcare",
+        "Technology",
+        "Consulting / Business Services",
+        "e-commerce / marketplace",
+        "E-commerce / Technology",
+        "muzyka / media",
+        "energetyka / offshore",
+        "Insurance / Financial Services",
+        "chemia",
+        "Logistyka",
+        "Konsulting",
+        "bankowosc",
+        "telekomunikacja",
+        "Coworking",
+        "Przemysł",
+        "Hotelarstwo",
+        "Technology / Software",
+        "Cosmetics / FMCG"
       ],
       "logo": {
         "@type": "ImageObject",
@@ -518,7 +542,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&amp;family=Brygada+1918:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #EFEAE2; --bg-deep: #E5DFD3; --bone: #F3EFE6;
@@ -532,7 +556,7 @@
 html { background: var(--bg); scroll-behavior: smooth; }
 body {
   background: var(--bg); color: var(--ink);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;font-size-adjust:none;
   font-size: 16px; line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -553,14 +577,14 @@ a { color: inherit; text-decoration: none; }
 }
 .nav.scrolled { border-bottom-color: var(--line); }
 .nav-brand {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; font-weight: 500;
   letter-spacing: -0.01em;
 }
 .nav-brand em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .nav-back {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--ink-soft);
   display: flex; align-items: center; gap: 8px;
   padding: 10px 18px;
@@ -602,8 +626,8 @@ a { color: inherit; text-decoration: none; }
 .hero-visual-label {
   position: absolute;
   bottom: 32px; left: 32px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: rgba(251,248,242,0.7);
   z-index: 2;
 }
@@ -619,24 +643,24 @@ a { color: inherit; text-decoration: none; }
   background: var(--accent);
 }
 .hero-eyebrow {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-top: 28px;
 }
 .hero-eyebrow .accent { color:var(--accent-text,#5E1A26); }
 .hero-name {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: clamp(40px, 5.5vw, 72px);
   line-height: 0.9;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.03em;
   margin: 32px 0 28px;
   
 }
 .hero-name em { font-style: italic; font-weight: 300; color:var(--accent-text,#5E1A26); }
 .hero-lede {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; line-height: 1.45;
   font-weight:500; font-style: italic;
   color: var(--ink-soft);
@@ -656,17 +680,17 @@ a { color: inherit; text-decoration: none; }
   display: flex; flex-direction: column;
 }
 .stat-num {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: 52px; line-height: 1;
-  font-weight:500;
+  font-weight:400;
   
   margin-bottom: 8px;
 }
 .stat-num em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .stat-num.italic { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .stat-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
 }
 
@@ -690,7 +714,7 @@ a { color: inherit; text-decoration: none; }
 }
 .marquee-track {
   display: inline-block;
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; font-style: italic;
   letter-spacing: -0.01em;
   font-weight:500;
@@ -723,21 +747,21 @@ a { color: inherit; text-decoration: none; }
   align-items: end;
 }
 .section-head-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 16px;
 }
 .section-head h2 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: clamp(40px, 5vw, 72px);
   line-height: 0.95;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.02em;
 }
 .section-head h2 em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .section-head .right {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; line-height: 1.5;
   color: var(--ink-soft);
   max-width: 460px;
@@ -785,21 +809,21 @@ a { color: inherit; text-decoration: none; }
   position: absolute; top: 14px; left: 14px;
   background: rgba(251,248,242,0.95);
   padding: 6px 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--ink);
   z-index: 2;
 }
 .proj-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 8px;
 }
 .proj-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: 32px; line-height: 1.05;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.01em;
   margin-bottom: 8px;
   
@@ -824,16 +848,16 @@ a { color: inherit; text-decoration: none; }
 }
 .proj.no-hero .proj-img::before {
   content: attr(data-city);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 36px; font-style: italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
+  font-size: 36px; font-style: italic; font-weight:400;
   color: var(--ink); margin-bottom: 10px;
 }
 .proj.no-hero .proj-img::after {
   content: attr(data-year);
   background: none;
   position: static; width: auto; height: auto;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 13px; color:var(--accent-text,#5E1A26); letter-spacing: 0.25em;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size: 13px; color:var(--accent-text,#5E1A26); letter-spacing:.01em;
 }
 
 @media (max-width: 900px) {
@@ -860,7 +884,7 @@ a { color: inherit; text-decoration: none; }
   margin-top: 28px;
 }
 .city-pill {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; font-style: italic; font-weight:500;
   padding: 12px 24px;
   background: var(--paper);
@@ -869,9 +893,9 @@ a { color: inherit; text-decoration: none; }
   color: var(--ink);
 }
 .city-pill .count {
-  font-family: 'JetBrains Mono', monospace;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
   font-style: normal;
-  font-size: 11px; letter-spacing: 0.15em;
+  font-size: 11px; letter-spacing:.01em;
   color:var(--accent-text,#5E1A26);
   margin-left: 8px;
 }
@@ -890,14 +914,14 @@ a { color: inherit; text-decoration: none; }
   padding: 24px;
   background: var(--bg-deep);
   border: 1px solid var(--line);
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; line-height: 1.3;
   color: var(--ink);
 }
 .building-card .small {
   display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 8px;
 }
@@ -907,8 +931,8 @@ a { color: inherit; text-decoration: none; }
   padding: 50px 32px;
   display: flex; justify-content: space-between;
   border-top: 1px solid var(--line);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   gap: 16px;
   flex-wrap: wrap;
@@ -924,8 +948,8 @@ a { color: inherit; text-decoration: none; }
   text-align: center; padding: 40px;
 }
 .notfound h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 72px; font-style: italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
+  font-size: 72px; font-style: italic; font-weight:400;
   margin-bottom: 20px;
 }
 .notfound p { color: var(--muted); margin-bottom: 32px; }
@@ -933,15 +957,15 @@ a { color: inherit; text-decoration: none; }
 .related-studios{padding:72px 32px 96px;border-top:1px solid var(--line, #D9D2C2);}
 .rs-wrap{max-width:1280px;margin:0 auto;}
 .rs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid var(--line, #D9D2C2);}
-.rs-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;line-height:1;margin:0;}
-.rs-all{font-family:'Inter',sans-serif;font-size:13px;color:var(--accent-text,#5E1A26);border-bottom:1px solid currentColor;text-decoration:none;white-space:nowrap;}
+.rs-head h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:40px;line-height:1;margin:0;}
+.rs-all{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;color:var(--accent-text,#5E1A26);border-bottom:1px solid currentColor;text-decoration:none;white-space:nowrap;}
 .rs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 24px;}
 .rs-card{text-decoration:none;color:inherit;display:flex;flex-direction:column;}
 .rs-ph{aspect-ratio:4/3;overflow:hidden;background:var(--line, #D9D2C2);margin-bottom:14px;}
 .rs-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;}
 .rs-card:hover .rs-ph img{transform:scale(1.03);}
-.rs-card h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.1;margin:0 0 4px;}
-.rs-meta{font-family:'Inter',sans-serif;font-size:13px;color:var(--muted, #8B7E6A);line-height:1.5;}
+.rs-card h4{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:26px;line-height:1.1;margin:0 0 4px;}
+.rs-meta{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;color:var(--muted, #8B7E6A);line-height:1.5;}
 @media (max-width:1000px){.rs-grid{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:600px){.rs-grid{grid-template-columns:1fr;}.rs-head{flex-direction:column;align-items:flex-start;}}
 
@@ -986,10 +1010,10 @@ a { color: inherit; text-decoration: none; }
   color: var(--paper, #FBF8F2);
   padding: 12px 20px;
   z-index: 9999;
-  font-family: 'JetBrains Mono', monospace;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
   font-size: 12px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing:.01em;
+  
   border: 2px solid var(--accent, #5E1A26);
   transition: top 0.2s;
 }
@@ -1019,8 +1043,8 @@ a { color: inherit; text-decoration: none; }
   display:flex; align-items:center; flex-wrap:wrap; gap:14px 18px;
 }
 .studio-share-label{
-  font-family:'JetBrains Mono', monospace;
-  font-size:11px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); font-weight:600;
 }
 .studio-share-btns{display:flex; gap:10px; flex-wrap:wrap;}
@@ -1030,7 +1054,7 @@ a { color: inherit; text-decoration: none; }
   background:var(--paper, #FBF8F2);
   border:1px solid var(--line, #D9D2C2);
   color:var(--ink, #0F0F0E);
-  font-family:'JetBrains Mono', monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none; font-size:12px; letter-spacing:.01em; 
   cursor:pointer; transition: all 0.3s;
   text-decoration:none;
 }
@@ -1050,8 +1074,8 @@ a { color: inherit; text-decoration: none; }
   border:1px solid var(--line, #D9D2C2);
 }
 .studio-stats-head{
-  font-family:'JetBrains Mono', monospace;
-  font-size:10px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); margin-bottom:28px;
 }
 .studio-stats-grid{
@@ -1061,16 +1085,16 @@ a { color: inherit; text-decoration: none; }
   padding:0 12px 0 0;
 }
 .studio-stat-cell .label{
-  font-family:'JetBrains Mono', monospace;
-  font-size:9px; letter-spacing:0.18em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--muted, #8B7E6A); margin-bottom:8px;
 }
 .studio-stat-cell .value{
-  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4; font-style:italic; font-weight:400;
   font-size:32px; color:var(--accent-text,#5E1A26); letter-spacing:-0.015em; line-height:1;
 }
 .studio-stat-cell .sub{
-  font-family:'Inter', sans-serif; font-size:11px; color:var(--ink-soft, #2A2A28);
+  font-family:'Inter', sans-serif;font-size-adjust:none; font-size:11px; color:var(--ink-soft, #2A2A28);
   margin-top:6px;
 }
 @media (max-width:700px){
@@ -1098,17 +1122,17 @@ a { color: inherit; text-decoration: none; }
 .building-card-link .bld-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .building-card-link:hover .bld-thumb img{transform:scale(1.04)}
 .building-card-link .bld-card-ext{
-  font-family:'JetBrains Mono', monospace;
-  font-size:9px;
-  letter-spacing:0.12em;
-  text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px;
+  letter-spacing:.01em;
+  
   color:var(--accent-text,#5E1A26);
   margin-top:8px;
   opacity:0.8;
 }
 
 </style>
-<link rel="stylesheet" href="theme.css?v=20261027b">
+<link rel="stylesheet" href="theme.css?v=20261207">
 <script id="ol-thumbs">window.OFFICELIST_THUMBS = {};</script>
 <script id="ol-buildings-map">window.OFFICELIST_MAP = {};</script>
 <script type="application/ld+json" id="studio-jsonld">{"@context":"https://schema.org","@type":"Organization","name":"The Design Group","description":"The Design Group - pracownia projektowa. 54 realizacji w bazie Showroom Biur.","image":"foto/kemira-gdansk-2026/01.jpg","url":"https://showroombiur.pl/pracownia-the-design-group.html"}</script><meta name="keywords" content="The Design Group, pracownia The Design Group, The Design Group portfolio, The Design Group realizacje, The Design Group Gdańsk, The Design Group Warszawa, The Design Group Kraków, The Design Group Katowice, The Design Group Poznań, The Design Group Łódź, The Design Group Wrocław, The Design Group Lublin, The Design Group Gdynia, The Design Group Kemira, The Design Group Asana, The Design Group Yareal Polska, The Design Group The Magnum Ice Cream Company, The Design Group BAT DBS Poland - faza II (WOW!Hub), polska pracownia workplace, projektowanie biur Polska"><style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
@@ -1155,7 +1179,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
       </div>
       <div class="hero-content">
         <div class="hero-eyebrow">
-          PRACOWNIA <span class="accent">·</span> REALIZACJE OD 2015
+          Pracownia <span class="accent">·</span> realizacje od 2015
         </div>
         <h1 class="hero-name">The <em>Design Group</em></h1>
         <p class="hero-lede">Warszawska pracownia Konrada Krusiewicza, działa od 2015 roku. Ponad 50 biur w Polsce i za granicą, w czterech krajach, m.in. dla Allegro, Sanofi, BAT, Zendeska, Kemiry i Magnum.</p>
@@ -1209,7 +1233,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 001</span><img src="foto/kemira-gdansk-2026/01.jpg" loading="eager" decoding="async" alt="Kemira Gdańsk">
     </div>
-    <div class="proj-num">Nr 001 / 2026 / Gdańsk</div>
+    <div class="proj-num">Gdańsk, 2026</div>
     <h3 class="proj-title">Kemira</h3>
     <div class="proj-meta">
       chemia / cleantech · 2100 m²
@@ -1220,7 +1244,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 002</span><img src="foto/asana-warszawa-2026/01.jpg" loading="eager" decoding="async" alt="Asana Warszawa">
     </div>
-    <div class="proj-num">Nr 002 / 2026 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2026</div>
     <h3 class="proj-title">Asana</h3>
     <div class="proj-meta">
       IT / SaaS · 2700 m²
@@ -1231,7 +1255,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 003</span><img src="foto/yareal-polska-warszawa-2026/01.jpg" loading="eager" decoding="async" alt="Yareal Polska Warszawa">
     </div>
-    <div class="proj-num">Nr 003 / 2026 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2026</div>
     <h3 class="proj-title">Yareal <em>Polska</em></h3>
     <div class="proj-meta">
       Real estate · 750 m²
@@ -1242,7 +1266,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 004</span><img src="foto/the-magnum-ice-cream-company-warszawa-2026/07.jpg" loading="eager" decoding="async" alt="The Magnum Ice Cream Company Warszawa">
     </div>
-    <div class="proj-num">Nr 004 / 2026 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2026</div>
     <h3 class="proj-title">The <em>Magnum Ice Cream Company</em></h3>
     <div class="proj-meta">
       Food / Beverage · 550 m²
@@ -1253,7 +1277,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 005</span><img src="foto/bat-dbs-poland-faza-ii-wow-hub-warszawa-2025/01.jpg" loading="eager" decoding="async" alt="BAT DBS Poland - faza II (WOW!Hub) Warszawa">
     </div>
-    <div class="proj-num">Nr 005 / 2025 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2025</div>
     <h3 class="proj-title">BAT <em>DBS Poland - faza II (WOW!Hub)</em></h3>
     <div class="proj-meta">
       FMCG / tobacco services · 4000 m²
@@ -1264,7 +1288,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 006</span><img src="foto/exact-sciences-warszawa-2025/02.jpg" loading="eager" decoding="async" alt="Exact Sciences Warszawa">
     </div>
-    <div class="proj-num">Nr 006 / 2025 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2025</div>
     <h3 class="proj-title">Exact <em>Sciences</em></h3>
     <div class="proj-meta">
       Healthcare / Pharma · 1600 m²
@@ -1275,7 +1299,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 007</span><img src="foto/ayvens-warszawa-2025/01.jpg" loading="lazy" decoding="async" alt="Ayvens Warszawa">
     </div>
-    <div class="proj-num">Nr 007 / 2025 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2025</div>
     <h3 class="proj-title">Ayvens</h3>
     <div class="proj-meta">
       Finanse · 2000 m²
@@ -1286,7 +1310,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 008</span><img src="foto/skanska-showroom-studio-warszawa-2025/06.jpg" loading="lazy" decoding="async" alt="Skanska (showroom Studio) Warszawa">
     </div>
-    <div class="proj-num">Nr 008 / 2025 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2025</div>
     <h3 class="proj-title">Skanska <em>(showroom Studio)</em></h3>
     <div class="proj-meta">
       Real estate · 100 m²
@@ -1297,7 +1321,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 009</span><img src="foto/bat-dbs-poland-wow-hub-warszawa-2024/03.jpg" loading="lazy" decoding="async" alt="BAT DBS Poland (WOW!Hub) Warszawa">
     </div>
-    <div class="proj-num">Nr 009 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">BAT <em>DBS Poland (WOW!Hub)</em></h3>
     <div class="proj-meta">
       FMCG / Tobacco · 4000 m²
@@ -1308,7 +1332,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 010</span><img src="foto/fujifilm-warszawa-2024/01.jpg" loading="lazy" decoding="async" alt="Fujifilm Warszawa">
     </div>
-    <div class="proj-num">Nr 010 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">Fujifilm</h3>
     <div class="proj-meta">
       Imaging / Tech · 1000 m²
@@ -1319,7 +1343,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 011</span><img src="foto/sanofi-warszawa-2024/01.jpg" loading="lazy" decoding="async" alt="Sanofi Warszawa">
     </div>
-    <div class="proj-num">Nr 011 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">Sanofi</h3>
     <div class="proj-meta">
       Healthcare · 3400 m²
@@ -1330,7 +1354,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 012</span><img src="foto/europejski-dostawca-uslug-finansowych-warszawa-2024/03.jpg" loading="lazy" decoding="async" alt="Europejski dostawca usług finansowych Warszawa">
     </div>
-    <div class="proj-num">Nr 012 / 2024 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2024</div>
     <h3 class="proj-title">Europejski <em>dostawca usług finansowych</em></h3>
     <div class="proj-meta">
       Finanse · 4000 m²
@@ -1341,7 +1365,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 013</span><img src="foto/zendesk-krakow-2022/01.jpg" loading="lazy" decoding="async" alt="Zendesk Kraków">
     </div>
-    <div class="proj-num">Nr 013 / 2023 / Kraków</div>
+    <div class="proj-num">Kraków, 2023</div>
     <h3 class="proj-title">Zendesk</h3>
     <div class="proj-meta">
       Technology · 3400 m²
@@ -1352,7 +1376,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 014</span><img src="foto/pwc-service-delivery-center-katowice-2022/01.jpg" loading="lazy" decoding="async" alt="PwC Service Delivery Center Katowice">
     </div>
-    <div class="proj-num">Nr 014 / 2023 / Katowice</div>
+    <div class="proj-num">Katowice, 2023</div>
     <h3 class="proj-title">PwC <em>Service Delivery Center</em></h3>
     <div class="proj-meta">
       Consulting / Business Services · 13&nbsp;000 m²
@@ -1363,7 +1387,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 015</span><img src="foto/project44-krakow-2023/01.jpg" loading="lazy" decoding="async" alt="project44 Kraków">
     </div>
-    <div class="proj-num">Nr 015 / 2023 / Kraków</div>
+    <div class="proj-num">Kraków, 2023</div>
     <h3 class="proj-title">project44</h3>
     <div class="proj-meta">
       Technology · 2800 m²
@@ -1374,7 +1398,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 016</span><img src="foto/olx-poznan-2021/01.jpg" loading="lazy" decoding="async" alt="OLX Poznań">
     </div>
-    <div class="proj-num">Nr 016 / 2022 / Poznań</div>
+    <div class="proj-num">Poznań, 2022</div>
     <h3 class="proj-title">OLX</h3>
     <div class="proj-meta">
       e-commerce / marketplace · 4500 m²
@@ -1385,7 +1409,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 017</span><img src="foto/provident-polska-warszawa-2022/01.jpg" loading="lazy" decoding="async" alt="Provident Polska Warszawa">
     </div>
-    <div class="proj-num">Nr 017 / 2022 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2022</div>
     <h3 class="proj-title">Provident <em>Polska</em></h3>
     <div class="proj-meta">
       Finanse · 3500 m²
@@ -1396,7 +1420,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 018</span><img src="foto/allegro-fabryka-norblina-warszawa-2022/01.jpg" loading="lazy" decoding="async" alt="Allegro (Fabryka Norblina) Warszawa">
     </div>
-    <div class="proj-num">Nr 018 / 2022 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2022</div>
     <h3 class="proj-title">Allegro <em>(Fabryka Norblina)</em></h3>
     <div class="proj-meta">
       E-commerce / Technology · 24&nbsp;000 m²
@@ -1407,7 +1431,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 019</span><img src="foto/allegro-nowy-rynek-poznan-2022/01.jpg" loading="lazy" decoding="async" alt="Allegro (Nowy Rynek) Poznań">
     </div>
-    <div class="proj-num">Nr 019 / 2022 / Poznań</div>
+    <div class="proj-num">Poznań, 2022</div>
     <h3 class="proj-title">Allegro <em>(Nowy Rynek)</em></h3>
     <div class="proj-meta">
       E-commerce / Technology · 24&nbsp;700 m²
@@ -1418,7 +1442,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 020</span><img src="foto/bacardi-martini-warszawa-2022/01.jpg" loading="lazy" decoding="async" alt="Bacardi-Martini Warszawa">
     </div>
-    <div class="proj-num">Nr 020 / 2022 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2022</div>
     <h3 class="proj-title">Bacardi-Martini</h3>
     <div class="proj-meta">
       Food / Beverage · 1000 m²
@@ -1429,7 +1453,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 021</span><img src="foto/universal-music-polska-warszawa-2022/02.jpg" loading="lazy" decoding="async" alt="Universal Music Polska Warszawa">
     </div>
-    <div class="proj-num">Nr 021 / 2021 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2021</div>
     <h3 class="proj-title">Universal <em>Music Polska</em></h3>
     <div class="proj-meta">
       muzyka / media · 1500 m²
@@ -1440,7 +1464,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 022</span><img src="foto/technipfmc-krakow-2021/01.jpg" loading="lazy" decoding="async" alt="TechnipFMC Kraków">
     </div>
-    <div class="proj-num">Nr 022 / 2021 / Kraków</div>
+    <div class="proj-num">Kraków, 2021</div>
     <h3 class="proj-title">TechnipFMC</h3>
     <div class="proj-meta">
       energetyka / offshore · 6120 m²
@@ -1451,7 +1475,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 023</span><img src="foto/stada-warszawa-2021/01.jpg" loading="lazy" decoding="async" alt="STADA Warszawa">
     </div>
-    <div class="proj-num">Nr 023 / 2021 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2021</div>
     <h3 class="proj-title">STADA</h3>
     <div class="proj-meta">
       Healthcare / Pharma · 700 m²
@@ -1462,7 +1486,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 024</span><img src="foto/autodesk-krakow-2020/01.jpg" loading="lazy" decoding="async" alt="Autodesk Kraków">
     </div>
-    <div class="proj-num">Nr 024 / 2020 / Kraków</div>
+    <div class="proj-num">Kraków, 2020</div>
     <h3 class="proj-title">Autodesk</h3>
     <div class="proj-meta">
       - · 1700 m²
@@ -1473,7 +1497,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 025</span><img src="foto/xceedance-krakow-2020/01.jpg" loading="lazy" decoding="async" alt="Xceedance Kraków">
     </div>
-    <div class="proj-num">Nr 025 / 2020 / Kraków</div>
+    <div class="proj-num">Kraków, 2020</div>
     <h3 class="proj-title">Xceedance</h3>
     <div class="proj-meta">
       Insurance / Financial Services · 1600 m²
@@ -1484,7 +1508,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 026</span><img src="foto/clariant-lodz-2020/05.jpg" loading="lazy" decoding="async" alt="Clariant Łódź">
     </div>
-    <div class="proj-num">Nr 026 / 2020 / Łódź</div>
+    <div class="proj-num">Łódź, 2020</div>
     <h3 class="proj-title">Clariant</h3>
     <div class="proj-meta">
       chemia · 4317 m²
@@ -1495,7 +1519,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 027</span><img src="foto/chep-polska-warszawa-2020/02.jpg" loading="lazy" decoding="async" alt="CHEP Polska Warszawa">
     </div>
-    <div class="proj-num">Nr 027 / 2020 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2020</div>
     <h3 class="proj-title">CHEP <em>Polska</em></h3>
     <div class="proj-meta">
       Logistyka · 1396 m²
@@ -1506,7 +1530,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 028</span><img src="foto/visma-krakow-2020/05.jpg" loading="lazy" decoding="async" alt="Visma Kraków">
     </div>
-    <div class="proj-num">Nr 028 / 2020 / Kraków</div>
+    <div class="proj-num">Kraków, 2020</div>
     <h3 class="proj-title">Visma</h3>
     <div class="proj-meta">
       Technology · 1500 m²
@@ -1517,7 +1541,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 029</span><img src="foto/miedzynarodowa-firma-doradcza-wroclaw-2020/05.jpg" loading="lazy" decoding="async" alt="Międzynarodowa firma doradcza Wrocław">
     </div>
-    <div class="proj-num">Nr 029 / 2020 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2020</div>
     <h3 class="proj-title">Międzynarodowa <em>firma doradcza</em></h3>
     <div class="proj-meta">
       Konsulting · 3700 m²
@@ -1528,7 +1552,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 030</span><img src="foto/santander-bank-polska-lublin-2022/03.jpg" loading="lazy" decoding="async" alt="Santander Bank Polska Lublin">
     </div>
-    <div class="proj-num">Nr 030 / 2019 / Lublin</div>
+    <div class="proj-num">Lublin, 2019</div>
     <h3 class="proj-title">Santander <em>Bank Polska</em></h3>
     <div class="proj-meta">
       bankowosc · 4700 m²
@@ -1539,7 +1563,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 031</span><img src="foto/upc-polska-warszawa-2021/05.jpg" loading="lazy" decoding="async" alt="UPC Polska Warszawa">
     </div>
-    <div class="proj-num">Nr 031 / 2019 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2019</div>
     <h3 class="proj-title">UPC <em>Polska</em></h3>
     <div class="proj-meta">
       telekomunikacja · 3300 m²
@@ -1550,7 +1574,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 032</span><img src="foto/solutions-rent-ethos-warszawa-2019/08.jpg" loading="lazy" decoding="async" alt="Solutions Rent (Ethos) Warszawa">
     </div>
-    <div class="proj-num">Nr 032 / 2019 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2019</div>
     <h3 class="proj-title">Solutions <em>Rent (Ethos)</em></h3>
     <div class="proj-meta">
       Coworking · 3600 m²
@@ -1561,7 +1585,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 033</span><img src="foto/wienerberger-warszawa-2019/03.jpg" loading="lazy" decoding="async" alt="Wienerberger Warszawa">
     </div>
-    <div class="proj-num">Nr 033 / 2019 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2019</div>
     <h3 class="proj-title">Wienerberger</h3>
     <div class="proj-meta">
       Przemysł · 1800 m²
@@ -1572,7 +1596,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 034</span><img src="foto/orbis-i-accor-warszawa-2019/04.jpg" loading="lazy" decoding="async" alt="Orbis i Accor Warszawa">
     </div>
-    <div class="proj-num">Nr 034 / 2019 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2019</div>
     <h3 class="proj-title">Orbis <em>i Accor</em></h3>
     <div class="proj-meta">
       Hotelarstwo · 2800 m²
@@ -1583,7 +1607,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 035</span><img src="foto/miedzynarodowa-firma-konsultingowa-warszawa-2019/07.jpg" loading="lazy" decoding="async" alt="Międzynarodowa firma konsultingowa Warszawa">
     </div>
-    <div class="proj-num">Nr 035 / 2019 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2019</div>
     <h3 class="proj-title">Międzynarodowa <em>firma konsultingowa</em></h3>
     <div class="proj-meta">
       Konsulting · 640 m²
@@ -1594,7 +1618,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 036</span><img src="foto/infor-wroclaw-2018/06.jpg" loading="lazy" decoding="async" alt="Infor Wrocław">
     </div>
-    <div class="proj-num">Nr 036 / 2018 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2018</div>
     <h3 class="proj-title">Infor</h3>
     <div class="proj-meta">
       Technology / Software · 3700 m²
@@ -1605,7 +1629,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 037</span><img src="foto/solutions-rent-warszawa-2018/01.jpg" loading="lazy" decoding="async" alt="Solutions Rent (Plac Małachowskiego) Warszawa">
     </div>
-    <div class="proj-num">Nr 037 / 2018 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2018</div>
     <h3 class="proj-title">Solutions <em>Rent (Plac Małachowskiego)</em></h3>
     <div class="proj-meta">
       Coworking · 2400 m²
@@ -1616,7 +1640,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 038</span><img src="foto/thyssenkrupp-gdansk-2018/01.jpg" loading="lazy" decoding="async" alt="thyssenkrupp Gdańsk">
     </div>
-    <div class="proj-num">Nr 038 / 2018 / Gdańsk</div>
+    <div class="proj-num">Gdańsk, 2018</div>
     <h3 class="proj-title">thyssenkrupp</h3>
     <div class="proj-meta">
       Przemysł · 4800 m²
@@ -1627,7 +1651,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 039</span><img src="foto/eset-krakow-2018/03.jpg" loading="lazy" decoding="async" alt="ESET Kraków">
     </div>
-    <div class="proj-num">Nr 039 / 2018 / Kraków</div>
+    <div class="proj-num">Kraków, 2018</div>
     <h3 class="proj-title">ESET</h3>
     <div class="proj-meta">
       Technology · 1640 m²
@@ -1638,7 +1662,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 040</span><img src="foto/euronet-warszawa-2017/01.jpg" loading="lazy" decoding="async" alt="Euronet Warszawa">
     </div>
-    <div class="proj-num">Nr 040 / 2017 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2017</div>
     <h3 class="proj-title">Euronet</h3>
     <div class="proj-meta">
       Finanse · 3100 m²
@@ -1649,7 +1673,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 041</span><img src="foto/dhl-warszawa-2017/10.jpg" loading="lazy" decoding="async" alt="DHL Warszawa">
     </div>
-    <div class="proj-num">Nr 041 / 2017 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2017</div>
     <h3 class="proj-title">DHL</h3>
     <div class="proj-meta">
       Logistyka
@@ -1660,7 +1684,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 042</span><img src="foto/peoplescout-krakow-2017/08.jpg" loading="lazy" decoding="async" alt="PeopleScout (TrueBlue) Kraków">
     </div>
-    <div class="proj-num">Nr 042 / 2017 / Kraków</div>
+    <div class="proj-num">Kraków, 2017</div>
     <h3 class="proj-title">PeopleScout <em>(TrueBlue)</em></h3>
     <div class="proj-meta">
       Konsulting · 655 m²
@@ -1671,7 +1695,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 043</span><img src="foto/takeda-lodz-2017/05.jpg" loading="lazy" decoding="async" alt="Takeda Łódź">
     </div>
-    <div class="proj-num">Nr 043 / 2017 / Łódź</div>
+    <div class="proj-num">Łódź, 2017</div>
     <h3 class="proj-title">Takeda</h3>
     <div class="proj-meta">
       Healthcare / Pharma · 1000 m²
@@ -1682,7 +1706,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 044</span><img src="foto/takeda-warszawa-2017/09.jpg" loading="lazy" decoding="async" alt="Takeda Warszawa">
     </div>
-    <div class="proj-num">Nr 044 / 2017 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2017</div>
     <h3 class="proj-title">Takeda</h3>
     <div class="proj-meta">
       Healthcare / Pharma · 1750 m²
@@ -1693,7 +1717,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 045</span><img src="foto/synexus-gdynia-2017/01.jpg" loading="lazy" decoding="async" alt="Synexus Gdynia">
     </div>
-    <div class="proj-num">Nr 045 / 2017 / Gdynia</div>
+    <div class="proj-num">Gdynia, 2017</div>
     <h3 class="proj-title">Synexus</h3>
     <div class="proj-meta">
       Healthcare / Pharma · 770 m²
@@ -1704,7 +1728,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 046</span><img src="foto/synexus-wroclaw-2017/02.jpg" loading="lazy" decoding="async" alt="Synexus Wrocław">
     </div>
-    <div class="proj-num">Nr 046 / 2017 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2017</div>
     <h3 class="proj-title">Synexus</h3>
     <div class="proj-meta">
       Healthcare / Pharma · 1500 m²
@@ -1715,7 +1739,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 047</span><img src="foto/xl-catlin-wroclaw-2016/01.jpg" loading="lazy" decoding="async" alt="XL Catlin Wrocław">
     </div>
-    <div class="proj-num">Nr 047 / 2016 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2016</div>
     <h3 class="proj-title">XL <em>Catlin</em></h3>
     <div class="proj-meta">
       Finanse · 5060 m²
@@ -1726,7 +1750,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 048</span><img src="foto/sappi-krakow-2016/01.jpg" loading="lazy" decoding="async" alt="Sappi Kraków">
     </div>
-    <div class="proj-num">Nr 048 / 2016 / Kraków</div>
+    <div class="proj-num">Kraków, 2016</div>
     <h3 class="proj-title">Sappi</h3>
     <div class="proj-meta">
       Przemysł · 2500 m²
@@ -1737,7 +1761,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 049</span><img src="foto/brown-forman-warszawa-2015/02.jpg" loading="lazy" decoding="async" alt="Brown-Forman Warszawa">
     </div>
-    <div class="proj-num">Nr 049 / 2015 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2015</div>
     <h3 class="proj-title">Brown-Forman</h3>
     <div class="proj-meta">
       Food / Beverage · 1400 m²
@@ -1748,7 +1772,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 050</span><img src="foto/parker-hannifin-wroclaw-2015/01.jpg" loading="lazy" decoding="async" alt="Parker Hannifin Wrocław">
     </div>
-    <div class="proj-num">Nr 050 / 2015 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2015</div>
     <h3 class="proj-title">Parker <em>Hannifin</em></h3>
     <div class="proj-meta">
       Przemysł · 2800 m²
@@ -1759,7 +1783,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 051</span><img src="foto/avon-warszawa-2015/01.jpg" loading="lazy" decoding="async" alt="AVON Warszawa">
     </div>
-    <div class="proj-num">Nr 051 / 2015 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2015</div>
     <h3 class="proj-title">AVON</h3>
     <div class="proj-meta">
       Cosmetics / FMCG
@@ -1770,7 +1794,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 052</span><img src="foto/kemira-gdansk-2015/02.jpg" loading="lazy" decoding="async" alt="Kemira Gdańsk">
     </div>
-    <div class="proj-num">Nr 052 / 2015 / Gdańsk</div>
+    <div class="proj-num">Gdańsk, 2015</div>
     <h3 class="proj-title">Kemira</h3>
     <div class="proj-meta">
       chemia / cleantech · 3400 m²
@@ -1781,7 +1805,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 053</span><img src="foto/infosys-lodz-2015/07.jpg" loading="lazy" decoding="async" alt="Infosys Łódź">
     </div>
-    <div class="proj-num">Nr 053 / 2015 / Łódź</div>
+    <div class="proj-num">Łódź, 2015</div>
     <h3 class="proj-title">Infosys</h3>
     <div class="proj-meta">
       Technology · 10&nbsp;000 m²
@@ -1792,7 +1816,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 054</span><img src="foto/prudential-gdansk-2015/02.jpg" loading="lazy" decoding="async" alt="Prudential Gdańsk">
     </div>
-    <div class="proj-num">Nr 054 / 2015 / Gdańsk</div>
+    <div class="proj-num">Gdańsk, 2015</div>
     <h3 class="proj-title">Prudential</h3>
     <div class="proj-meta">
       Finanse
@@ -1807,7 +1831,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <section class="buildings-section">
       <div style="max-width:1280px;margin:0 auto;">
         <div class="section-head-num">02. Biurowce</div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
+        <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
           W jakich biurowcach<br><em style="font-style:italic;color:var(--accent-text,#5E1A26);font-weight:300;">projektowali</em>
         </h2>
         <div class="buildings-list"><a class="building-card building-card-link has-thumb" href="https://www.officelist.pl/oferta/alchemia-i-aurum-i-platinium" target="_blank" rel="noopener" title="Zobacz biurowiec Alchemia na officelist.pl"><span class="bld-thumb"><img src="https://cdn.officelist.pl/property_photo/screen-shot-2012-07-02-at-124438.png?w=640&amp;h=366&amp;q=75&amp;cs=origin&amp;s=36b160507170ab92ebe83f1fe27372b0" alt="Alchemia" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span><span class="small">Gdańsk</span>Alchemia<span class="bld-card-ext">officelist.pl ↗</span></a>
@@ -1875,7 +1899,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
               <a class="rs-card" href="pracownia-massive-design.html">
                 <div class="rs-ph"><img src="foto/takeda-warszawa-2026/01.jpg" alt="Massive Design" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
                 <h4>Massive Design</h4>
-                <div class="rs-meta">Warszawa · 29 biur w bazie · 2016-2026</div>
+                <div class="rs-meta">Warszawa · 30 biur w bazie · 2016-2026</div>
               </a>
             
               <a class="rs-card" href="pracownia-bit-creative.html">
@@ -1887,7 +1911,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
               <a class="rs-card" href="pracownia-fourth.html">
                 <div class="rs-ph"><img src="foto/lipton-teas-and-infusions-katowice-2026/01.jpg" alt="FOURTH" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
                 <h4>FOURTH</h4>
-                <div class="rs-meta">Warszawa · 35 biur w bazie · 2016-2026</div>
+                <div class="rs-meta">Warszawa · 34 biura w bazie · 2016-2026</div>
               </a>
             
         </div>
@@ -1976,7 +2000,7 @@ function renderStudio(studio, allProjects) {
   // Hero visual
   const heroVisual = heroImage ?
     `<img src="${esc(heroImage)}" alt="${esc(studio.name)}">` :
-    `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--paper);font-family:'Cormorant Garamond',serif;font-size:80px;font-style:italic;font-weight:300;opacity:0.4;">${esc(studio.name)}</div>`;
+    `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--paper);font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:80px;font-style:italic;font-weight:300;opacity:0.4;">${esc(studio.name)}</div>`;
   const heroLabel = heroImage && heroP.company ? `Realizacja: ${esc(heroP.company)} · ${esc(heroP.city)} · ${heroP.year || ''}` : 'Pracownia projektowa';
 
   // Projects grid HTML
@@ -2051,7 +2075,7 @@ function renderStudio(studio, allProjects) {
     <section class="buildings-section">
       <div style="max-width:1280px;margin:0 auto;">
         <div class="section-head-num">02. Biurowce</div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
+        <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
           W jakich biurowcach<br><em style="font-style:italic;color:var(--accent-text,#5E1A26);font-weight:300;">projektowali</em>
         </h2>
         <div class="buildings-list">${bldgsHtml}</div>
@@ -2508,7 +2532,7 @@ init();
 
   <script src="mobile-nav.js?v=20261027b" defer=""></script>
   <script src="search-index.js" defer=""></script>
-  <script src="search.js" defer=""></script>
+  <script src="search.js?v=20261207" defer=""></script>
 
 
 </body></html>

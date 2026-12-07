@@ -10,7 +10,7 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0F0F0E">
+<meta name="theme-color" content="#5E1A26">
 <link rel="canonical" id="seoCanonical" href="https://showroombiur.pl/pracownia-mode-lina.html">
 <script>/* 30.11.2026: stare adresy ?slug= przekierowujemy na ?id= (jeden adres na stronę dla Google) */(function(){try{var q=new URLSearchParams(location.search),s=q.get("slug");if(s&&!q.get("id")){q.delete("slug");q.set("id",s);location.replace(location.pathname+"?"+q.toString()+location.hash);}}catch(e){}})();</script>
 <meta name="author" content="Filip Sarzyński, Showroom Biur">
@@ -102,7 +102,20 @@
         "Polski rynek biurowy",
         "Coworking",
         "Technology",
-        "Architecture / Design"
+        "Architecture / Design",
+        "Usługi biznesowe",
+        "Alkohole / FMCG",
+        "Architecture",
+        "Digital Agencies / Software",
+        "Architektura / Design",
+        "coworking",
+        "Architektura",
+        "fintech",
+        "Banking / Fintech",
+        "Przemysł",
+        "Transportation",
+        "Tech / IT",
+        "Technology / Software"
       ],
       "logo": {
         "@type": "ImageObject",
@@ -298,7 +311,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Inter:wght@300;400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&amp;family=Brygada+1918:ital,wght@0,400..700;1,400..700&amp;family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet">
 <style>
 :root {
   --bg: #EFEAE2; --bg-deep: #E5DFD3; --bone: #F3EFE6;
@@ -312,7 +325,7 @@
 html { background: var(--bg); scroll-behavior: smooth; }
 body {
   background: var(--bg); color: var(--ink);
-  font-family: 'Inter', sans-serif;
+  font-family: 'Inter', sans-serif;font-size-adjust:none;
   font-size: 16px; line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
@@ -333,14 +346,14 @@ a { color: inherit; text-decoration: none; }
 }
 .nav.scrolled { border-bottom-color: var(--line); }
 .nav-brand {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; font-weight: 500;
   letter-spacing: -0.01em;
 }
 .nav-brand em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .nav-back {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--ink-soft);
   display: flex; align-items: center; gap: 8px;
   padding: 10px 18px;
@@ -382,8 +395,8 @@ a { color: inherit; text-decoration: none; }
 .hero-visual-label {
   position: absolute;
   bottom: 32px; left: 32px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: rgba(251,248,242,0.7);
   z-index: 2;
 }
@@ -399,24 +412,24 @@ a { color: inherit; text-decoration: none; }
   background: var(--accent);
 }
 .hero-eyebrow {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-top: 28px;
 }
 .hero-eyebrow .accent { color:var(--accent-text,#5E1A26); }
 .hero-name {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: clamp(40px, 5.5vw, 72px);
   line-height: 0.9;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.03em;
   margin: 32px 0 28px;
   
 }
 .hero-name em { font-style: italic; font-weight: 300; color:var(--accent-text,#5E1A26); }
 .hero-lede {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; line-height: 1.45;
   font-weight:500; font-style: italic;
   color: var(--ink-soft);
@@ -436,17 +449,17 @@ a { color: inherit; text-decoration: none; }
   display: flex; flex-direction: column;
 }
 .stat-num {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: 52px; line-height: 1;
-  font-weight:500;
+  font-weight:400;
   
   margin-bottom: 8px;
 }
 .stat-num em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .stat-num.italic { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .stat-label {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
 }
 
@@ -470,7 +483,7 @@ a { color: inherit; text-decoration: none; }
 }
 .marquee-track {
   display: inline-block;
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 22px; font-style: italic;
   letter-spacing: -0.01em;
   font-weight:500;
@@ -503,21 +516,21 @@ a { color: inherit; text-decoration: none; }
   align-items: end;
 }
 .section-head-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.3em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 16px;
 }
 .section-head h2 {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: clamp(40px, 5vw, 72px);
   line-height: 0.95;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.02em;
 }
 .section-head h2 em { font-style: italic; color:var(--accent-text,#5E1A26); font-weight: 300; }
 .section-head .right {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; line-height: 1.5;
   color: var(--ink-soft);
   max-width: 460px;
@@ -565,21 +578,21 @@ a { color: inherit; text-decoration: none; }
   position: absolute; top: 14px; left: 14px;
   background: rgba(251,248,242,0.95);
   padding: 6px 12px;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--ink);
   z-index: 2;
 }
 .proj-num {
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 8px;
 }
 .proj-title {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   font-size: 32px; line-height: 1.05;
-  font-weight:500;
+  font-weight:400;
   letter-spacing: -0.01em;
   margin-bottom: 8px;
   
@@ -604,16 +617,16 @@ a { color: inherit; text-decoration: none; }
 }
 .proj.no-hero .proj-img::before {
   content: attr(data-city);
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 36px; font-style: italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
+  font-size: 36px; font-style: italic; font-weight:400;
   color: var(--ink); margin-bottom: 10px;
 }
 .proj.no-hero .proj-img::after {
   content: attr(data-year);
   background: none;
   position: static; width: auto; height: auto;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 13px; color:var(--accent-text,#5E1A26); letter-spacing: 0.25em;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size: 13px; color:var(--accent-text,#5E1A26); letter-spacing:.01em;
 }
 
 @media (max-width: 900px) {
@@ -640,7 +653,7 @@ a { color: inherit; text-decoration: none; }
   margin-top: 28px;
 }
 .city-pill {
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; font-style: italic; font-weight:500;
   padding: 12px 24px;
   background: var(--paper);
@@ -649,9 +662,9 @@ a { color: inherit; text-decoration: none; }
   color: var(--ink);
 }
 .city-pill .count {
-  font-family: 'JetBrains Mono', monospace;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
   font-style: normal;
-  font-size: 11px; letter-spacing: 0.15em;
+  font-size: 11px; letter-spacing:.01em;
   color:var(--accent-text,#5E1A26);
   margin-left: 8px;
 }
@@ -670,14 +683,14 @@ a { color: inherit; text-decoration: none; }
   padding: 24px;
   background: var(--bg-deep);
   border: 1px solid var(--line);
-  font-family: 'Cormorant Garamond', serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size: 18px; line-height: 1.3;
   color: var(--ink);
 }
 .building-card .small {
   display: block;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 10px; letter-spacing: 0.25em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   margin-bottom: 8px;
 }
@@ -687,8 +700,8 @@ a { color: inherit; text-decoration: none; }
   padding: 50px 32px;
   display: flex; justify-content: space-between;
   border-top: 1px solid var(--line);
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color: var(--muted);
   gap: 16px;
   flex-wrap: wrap;
@@ -704,8 +717,8 @@ a { color: inherit; text-decoration: none; }
   text-align: center; padding: 40px;
 }
 .notfound h1 {
-  font-family: 'Cormorant Garamond', serif;
-  font-size: 72px; font-style: italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
+  font-size: 72px; font-style: italic; font-weight:400;
   margin-bottom: 20px;
 }
 .notfound p { color: var(--muted); margin-bottom: 32px; }
@@ -713,15 +726,15 @@ a { color: inherit; text-decoration: none; }
 .related-studios{padding:72px 32px 96px;border-top:1px solid var(--line, #D9D2C2);}
 .rs-wrap{max-width:1280px;margin:0 auto;}
 .rs-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:28px;padding-bottom:16px;border-bottom:1px solid var(--line, #D9D2C2);}
-.rs-head h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:40px;line-height:1;margin:0;}
-.rs-all{font-family:'Inter',sans-serif;font-size:13px;color:var(--accent-text,#5E1A26);border-bottom:1px solid currentColor;text-decoration:none;white-space:nowrap;}
+.rs-head h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:40px;line-height:1;margin:0;}
+.rs-all{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;color:var(--accent-text,#5E1A26);border-bottom:1px solid currentColor;text-decoration:none;white-space:nowrap;}
 .rs-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:28px 24px;}
 .rs-card{text-decoration:none;color:inherit;display:flex;flex-direction:column;}
 .rs-ph{aspect-ratio:4/3;overflow:hidden;background:var(--line, #D9D2C2);margin-bottom:14px;}
 .rs-ph img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s;}
 .rs-card:hover .rs-ph img{transform:scale(1.03);}
-.rs-card h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:26px;line-height:1.1;margin:0 0 4px;}
-.rs-meta{font-family:'Inter',sans-serif;font-size:13px;color:var(--muted, #8B7E6A);line-height:1.5;}
+.rs-card h4{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:26px;line-height:1.1;margin:0 0 4px;}
+.rs-meta{font-family:'Inter',sans-serif;font-size-adjust:none;font-size:13px;color:var(--muted, #8B7E6A);line-height:1.5;}
 @media (max-width:1000px){.rs-grid{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:600px){.rs-grid{grid-template-columns:1fr;}.rs-head{flex-direction:column;align-items:flex-start;}}
 
@@ -766,10 +779,10 @@ a { color: inherit; text-decoration: none; }
   color: var(--paper, #FBF8F2);
   padding: 12px 20px;
   z-index: 9999;
-  font-family: 'JetBrains Mono', monospace;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
   font-size: 12px;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  letter-spacing:.01em;
+  
   border: 2px solid var(--accent, #5E1A26);
   transition: top 0.2s;
 }
@@ -799,8 +812,8 @@ a { color: inherit; text-decoration: none; }
   display:flex; align-items:center; flex-wrap:wrap; gap:14px 18px;
 }
 .studio-share-label{
-  font-family:'JetBrains Mono', monospace;
-  font-size:11px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); font-weight:600;
 }
 .studio-share-btns{display:flex; gap:10px; flex-wrap:wrap;}
@@ -810,7 +823,7 @@ a { color: inherit; text-decoration: none; }
   background:var(--paper, #FBF8F2);
   border:1px solid var(--line, #D9D2C2);
   color:var(--ink, #0F0F0E);
-  font-family:'JetBrains Mono', monospace; font-size:10px; letter-spacing:0.14em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none; font-size:12px; letter-spacing:.01em; 
   cursor:pointer; transition: all 0.3s;
   text-decoration:none;
 }
@@ -830,8 +843,8 @@ a { color: inherit; text-decoration: none; }
   border:1px solid var(--line, #D9D2C2);
 }
 .studio-stats-head{
-  font-family:'JetBrains Mono', monospace;
-  font-size:10px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); margin-bottom:28px;
 }
 .studio-stats-grid{
@@ -841,16 +854,16 @@ a { color: inherit; text-decoration: none; }
   padding:0 12px 0 0;
 }
 .studio-stat-cell .label{
-  font-family:'JetBrains Mono', monospace;
-  font-size:9px; letter-spacing:0.18em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--muted, #8B7E6A); margin-bottom:8px;
 }
 .studio-stat-cell .value{
-  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4; font-style:italic; font-weight:400;
   font-size:32px; color:var(--accent-text,#5E1A26); letter-spacing:-0.015em; line-height:1;
 }
 .studio-stat-cell .sub{
-  font-family:'Inter', sans-serif; font-size:11px; color:var(--ink-soft, #2A2A28);
+  font-family:'Inter', sans-serif;font-size-adjust:none; font-size:11px; color:var(--ink-soft, #2A2A28);
   margin-top:6px;
 }
 @media (max-width:700px){
@@ -878,17 +891,17 @@ a { color: inherit; text-decoration: none; }
 .building-card-link .bld-thumb img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
 .building-card-link:hover .bld-thumb img{transform:scale(1.04)}
 .building-card-link .bld-card-ext{
-  font-family:'JetBrains Mono', monospace;
-  font-size:9px;
-  letter-spacing:0.12em;
-  text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px;
+  letter-spacing:.01em;
+  
   color:var(--accent-text,#5E1A26);
   margin-top:8px;
   opacity:0.8;
 }
 
 </style>
-<link rel="stylesheet" href="theme.css?v=20261027b">
+<link rel="stylesheet" href="theme.css?v=20261207">
 <script id="ol-thumbs">window.OFFICELIST_THUMBS = {};</script>
 <script id="ol-buildings-map">window.OFFICELIST_MAP = {};</script>
 <script type="application/ld+json" id="studio-jsonld">{"@context":"https://schema.org","@type":"Organization","name":"mode:lina","description":"mode:lina - pracownia projektowa. 21 realizacji w bazie Showroom Biur.","image":"foto/rekeep-lodz-2026/10.jpg","url":"https://showroombiur.pl/pracownia-mode-lina.html"}</script><meta name="keywords" content="mode:lina, pracownia mode:lina, mode:lina portfolio, mode:lina realizacje, mode:lina Poznań, mode:lina Wrocław, mode:lina Warszawa, mode:lina Łódź, mode:lina Cieplewo, mode:lina Rekeep, mode:lina MJG, mode:lina Wyborowa Pernod Ricard, mode:lina Demiurg, mode:lina Codelab, polska pracownia workplace, projektowanie biur Polska"><style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
@@ -935,7 +948,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
       </div>
       <div class="hero-content">
         <div class="hero-eyebrow">
-          PRACOWNIA <span class="accent">·</span> REALIZACJE OD 2016
+          Pracownia <span class="accent">·</span> realizacje od 2016
         </div>
         <h1 class="hero-name">mode<em>:lina</em></h1>
         <p class="hero-lede">Poznańska pracownia znana z tematycznych, narracyjnych biur dla firm technologicznych i agencji. Założyciele: Paweł Garus i Jerzy Woźniak.</p>
@@ -989,7 +1002,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 001</span><img src="foto/rekeep-lodz-2026/10.jpg" loading="eager" decoding="async" alt="Rekeep Łódź">
     </div>
-    <div class="proj-num">Nr 001 / 2026 / Łódź</div>
+    <div class="proj-num">Łódź, 2026</div>
     <h3 class="proj-title">Rekeep</h3>
     <div class="proj-meta">
       Usługi biznesowe · 1500 m²
@@ -1000,7 +1013,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 002</span><img src="foto/mjg-poznan-2025/03.jpg" loading="eager" decoding="async" alt="MJG Poznań">
     </div>
-    <div class="proj-num">Nr 002 / 2025 / Poznań</div>
+    <div class="proj-num">Poznań, 2025</div>
     <h3 class="proj-title">MJG</h3>
     <div class="proj-meta">
       - · 620 m²
@@ -1011,7 +1024,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 003</span><img src="foto/wyborowa-pernod-ricard-warszawa-2025/01.jpg" loading="eager" decoding="async" alt="Wyborowa Pernod Ricard Warszawa">
     </div>
-    <div class="proj-num">Nr 003 / 2025 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2025</div>
     <h3 class="proj-title">Wyborowa <em>Pernod Ricard</em></h3>
     <div class="proj-meta">
       Alkohole / FMCG · 2400 m²
@@ -1022,7 +1035,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 004</span><img src="foto/demiurg-poznan-2024/04.jpg" loading="eager" decoding="async" alt="Demiurg Poznań">
     </div>
-    <div class="proj-num">Nr 004 / 2024 / Poznań</div>
+    <div class="proj-num">Poznań, 2024</div>
     <h3 class="proj-title">Demiurg</h3>
     <div class="proj-meta">
       Architecture · 400 m²
@@ -1033,7 +1046,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 005</span><img src="foto/codelab-wroclaw-2024/13.jpg" loading="eager" decoding="async" alt="Codelab Wrocław">
     </div>
-    <div class="proj-num">Nr 005 / 2024 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2024</div>
     <h3 class="proj-title">Codelab</h3>
     <div class="proj-meta">
       Technology · 1486 m²
@@ -1044,7 +1057,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 006</span><img src="foto/sennheiser-poznan-2024/01.jpg" loading="eager" decoding="async" alt="Sennheiser Poznań">
     </div>
-    <div class="proj-num">Nr 006 / 2023 / Poznań</div>
+    <div class="proj-num">Poznań, 2023</div>
     <h3 class="proj-title">Sennheiser</h3>
     <div class="proj-meta">
       Technology · 3900 m²
@@ -1055,7 +1068,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 007</span><img src="foto/crafton-poznan-2022/02.jpg" loading="lazy" decoding="async" alt="Crafton Poznań">
     </div>
-    <div class="proj-num">Nr 007 / 2022 / Poznań</div>
+    <div class="proj-num">Poznań, 2022</div>
     <h3 class="proj-title">Crafton</h3>
     <div class="proj-meta">
       Digital Agencies / Software · 400 m²
@@ -1066,7 +1079,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 008</span><img src="foto/demiurg-budynek-g2-poznan-2022/02.jpg" loading="lazy" decoding="async" alt="Demiurg (budynek G2) Poznań">
     </div>
-    <div class="proj-num">Nr 008 / 2022 / Poznań</div>
+    <div class="proj-num">Poznań, 2022</div>
     <h3 class="proj-title">Demiurg <em>(budynek G2)</em></h3>
     <div class="proj-meta">
       Architektura / Design
@@ -1077,7 +1090,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 009</span><img src="foto/brain-embassy-czackiego-warszawa-2022/01.jpg" loading="lazy" decoding="async" alt="Brain Embassy Czackiego Warszawa">
     </div>
-    <div class="proj-num">Nr 009 / 2022 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2022</div>
     <h3 class="proj-title">Brain <em>Embassy Czackiego</em></h3>
     <div class="proj-meta">
       Coworking
@@ -1088,7 +1101,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 010</span><img src="foto/venture-cafe-warsaw-district-hall-trendhouse-warszawa-2024/03.jpg" loading="lazy" decoding="async" alt="Venture Cafe Warsaw (District Hall / TrendHouse) Warszawa">
     </div>
-    <div class="proj-num">Nr 010 / 2021 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2021</div>
     <h3 class="proj-title">Venture <em>Cafe Warsaw (District Hall / TrendHouse)</em></h3>
     <div class="proj-meta">
       Coworking · 1300 m²
@@ -1099,7 +1112,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 011</span><img src="foto/cowork-aleja-bielany-wroclaw-2021/05.jpg" loading="lazy" decoding="async" alt="CoWork Aleja Bielany Wrocław">
     </div>
-    <div class="proj-num">Nr 011 / 2021 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2021</div>
     <h3 class="proj-title">CoWork <em>Aleja Bielany</em></h3>
     <div class="proj-meta">
       coworking · 300 m²
@@ -1110,7 +1123,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 012</span><img src="foto/mode-lina-poznan-2021/08.jpg" loading="lazy" decoding="async" alt="mode:lina Poznań">
     </div>
-    <div class="proj-num">Nr 012 / 2020 / Poznań</div>
+    <div class="proj-num">Poznań, 2020</div>
     <h3 class="proj-title">mode:lina</h3>
     <div class="proj-meta">
       Architektura · 85 m²
@@ -1121,7 +1134,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 013</span><img src="foto/totalmoney-pl-wroclaw-2020/05.jpg" loading="lazy" decoding="async" alt="Totalmoney.pl Wrocław">
     </div>
-    <div class="proj-num">Nr 013 / 2020 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2020</div>
     <h3 class="proj-title">Totalmoney.pl</h3>
     <div class="proj-meta">
       fintech
@@ -1132,7 +1145,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 014</span><img src="foto/ing-tech-poland-riskhub-warszawa-2019/01.jpg" loading="lazy" decoding="async" alt="ING Tech Poland (RiskHub) Warszawa">
     </div>
-    <div class="proj-num">Nr 014 / 2019 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2019</div>
     <h3 class="proj-title">ING <em>Tech Poland (RiskHub)</em></h3>
     <div class="proj-meta">
       Banking / Fintech · 1300 m²
@@ -1143,7 +1156,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 015</span><img src="foto/kohlman-cieplewo-2019/01.jpg" loading="lazy" decoding="async" alt="Kohlman Cieplewo">
     </div>
-    <div class="proj-num">Nr 015 / 2019 / Cieplewo</div>
+    <div class="proj-num">Cieplewo, 2019</div>
     <h3 class="proj-title">Kohlman</h3>
     <div class="proj-meta">
       Przemysł
@@ -1154,7 +1167,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 016</span><img src="foto/volkswagen-poznan-2024/10.jpg" loading="lazy" decoding="async" alt="Volkswagen Poznań">
     </div>
-    <div class="proj-num">Nr 016 / 2018 / Poznań</div>
+    <div class="proj-num">Poznań, 2018</div>
     <h3 class="proj-title">Volkswagen</h3>
     <div class="proj-meta">
       Transportation · 500 m²
@@ -1165,7 +1178,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 017</span><img src="foto/brain-embassy-konstruktorska-warszawa-2018/01.jpg" loading="lazy" decoding="async" alt="Brain Embassy Konstruktorska Warszawa">
     </div>
-    <div class="proj-num">Nr 017 / 2018 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2018</div>
     <h3 class="proj-title">Brain <em>Embassy Konstruktorska</em></h3>
     <div class="proj-meta">
       Coworking
@@ -1176,7 +1189,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 018</span><img src="foto/mode-lina-hq-2017-poznan-2017/10.jpg" loading="lazy" decoding="async" alt="mode:lina HQ 2017 Poznań">
     </div>
-    <div class="proj-num">Nr 018 / 2017 / Poznań</div>
+    <div class="proj-num">Poznań, 2017</div>
     <h3 class="proj-title">mode:lina <em>HQ 2017</em></h3>
     <div class="proj-meta">
       Architecture / Design · 90 m²
@@ -1187,7 +1200,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 019</span><img src="foto/brain-embassy-postepu-warszawa-2017/01.jpg" loading="lazy" decoding="async" alt="Brain Embassy Postępu Warszawa">
     </div>
-    <div class="proj-num">Nr 019 / 2017 / Warszawa</div>
+    <div class="proj-num">Warszawa, 2017</div>
     <h3 class="proj-title">Brain <em>Embassy Postępu</em></h3>
     <div class="proj-meta">
       Coworking
@@ -1198,7 +1211,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 020</span><img src="foto/droids-on-roids-wroclaw-2017/04.jpg" loading="lazy" decoding="async" alt="Droids On Roids Wrocław">
     </div>
-    <div class="proj-num">Nr 020 / 2017 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2017</div>
     <h3 class="proj-title">Droids <em>On Roids</em></h3>
     <div class="proj-meta">
       Tech / IT · 650 m²
@@ -1209,7 +1222,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div class="proj-img">
       <span class="proj-tag">Nr 021</span><img src="foto/opera-software-wroclaw-2016/01.jpg" loading="lazy" decoding="async" alt="Opera Software Wrocław">
     </div>
-    <div class="proj-num">Nr 021 / 2016 / Wrocław</div>
+    <div class="proj-num">Wrocław, 2016</div>
     <h3 class="proj-title">Opera <em>Software</em></h3>
     <div class="proj-meta">
       Technology / Software · 4500 m²
@@ -1224,7 +1237,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <section class="buildings-section">
       <div style="max-width:1280px;margin:0 auto;">
         <div class="section-head-num">02. Biurowce</div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
+        <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
           W jakich biurowcach<br><em style="font-style:italic;color:var(--accent-text,#5E1A26);font-weight:300;">projektowali</em>
         </h2>
         <div class="buildings-list"><a class="building-card building-card-link has-thumb" href="https://www.officelist.pl/oferta/lumen" target="_blank" rel="noopener" title="Zobacz biurowiec Lumen (11. piętro) na officelist.pl"><span class="bld-thumb"><img src="https://cdn.officelist.pl/property_photo/IMG_9080.jpg?w=640&amp;h=366&amp;q=75&amp;cs=origin&amp;s=8a7d52404d332d064387150c7c274313" alt="Lumen (11. piętro)" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></span><span class="small">Warszawa</span>Lumen (11. piętro)<span class="bld-card-ext">officelist.pl ↗</span></a>
@@ -1265,7 +1278,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
               <a class="rs-card" href="pracownia-massive-design.html">
                 <div class="rs-ph"><img src="foto/takeda-warszawa-2026/01.jpg" alt="Massive Design" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
                 <h4>Massive Design</h4>
-                <div class="rs-meta">Warszawa · 29 biur w bazie · 2016-2026</div>
+                <div class="rs-meta">Warszawa · 30 biur w bazie · 2016-2026</div>
               </a>
             
               <a class="rs-card" href="pracownia-bit-creative.html">
@@ -1277,7 +1290,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
               <a class="rs-card" href="pracownia-fourth.html">
                 <div class="rs-ph"><img src="foto/lipton-teas-and-infusions-katowice-2026/01.jpg" alt="FOURTH" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('rs-noimg');this.remove()"></div>
                 <h4>FOURTH</h4>
-                <div class="rs-meta">Warszawa · 35 biur w bazie · 2016-2026</div>
+                <div class="rs-meta">Warszawa · 34 biura w bazie · 2016-2026</div>
               </a>
             
         </div>
@@ -1366,7 +1379,7 @@ function renderStudio(studio, allProjects) {
   // Hero visual
   const heroVisual = heroImage ?
     `<img src="${esc(heroImage)}" alt="${esc(studio.name)}">` :
-    `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--paper);font-family:'Cormorant Garamond',serif;font-size:80px;font-style:italic;font-weight:300;opacity:0.4;">${esc(studio.name)}</div>`;
+    `<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;color:var(--paper);font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:80px;font-style:italic;font-weight:300;opacity:0.4;">${esc(studio.name)}</div>`;
   const heroLabel = heroImage && heroP.company ? `Realizacja: ${esc(heroP.company)} · ${esc(heroP.city)} · ${heroP.year || ''}` : 'Pracownia projektowa';
 
   // Projects grid HTML
@@ -1441,7 +1454,7 @@ function renderStudio(studio, allProjects) {
     <section class="buildings-section">
       <div style="max-width:1280px;margin:0 auto;">
         <div class="section-head-num">02. Biurowce</div>
-        <h2 style="font-family:'Cormorant Garamond',serif;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
+        <h2 style="font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:42px;font-weight:400;letter-spacing:-0.02em;line-height:1;margin-top:14px;">
           W jakich biurowcach<br><em style="font-style:italic;color:var(--accent-text,#5E1A26);font-weight:300;">projektowali</em>
         </h2>
         <div class="buildings-list">${bldgsHtml}</div>
@@ -1898,7 +1911,7 @@ init();
 
   <script src="mobile-nav.js?v=20261027b" defer=""></script>
   <script src="search-index.js" defer=""></script>
-  <script src="search.js" defer=""></script>
+  <script src="search.js?v=20261207" defer=""></script>
 
 
 </body></html>
