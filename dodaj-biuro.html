@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Dodaj biuro - zgłoś realizację · Showroom Biur</title>
-<meta name="description" content="Zrealizowaliście biuro w Polsce? Zgłoście je do bazy Showroom Biur. Publikacja jest bezpłatna - potrzebujemy znanego najemcy i dobrych zdjęć.">
+<meta name="description" content="Zrealizowaliście biuro w Polsce? Zgłoście je do bazy Showroom Biur. Publikacja jest bezpłatna, potrzebujemy znanego najemcy i dobrych zdjęć.">
 <link rel="canonical" href="https://showroombiur.pl/dodaj-biuro.html">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website"><meta property="og:title" content="Dodaj biuro · Showroom Biur">
-<meta property="og:description" content="Zrealizowaliście biuro w Polsce? Zgłoście je do bazy Showroom Biur. Publikacja jest bezpłatna - potrzebujemy znanego najemcy i dobrych zdjęć."><meta property="og:url" content="https://showroombiur.pl/dodaj-biuro.html">
-<meta property="og:image" content="https://showroombiur.pl/og-default.jpg"><meta property="og:locale" content="pl_PL"><meta property="og:site_name" content="Showroom Biur">
+<meta property="og:description" content="Zrealizowaliście biuro w Polsce? Zgłoście je do bazy Showroom Biur. Publikacja jest bezpłatna, potrzebujemy znanego najemcy i dobrych zdjęć."><meta property="og:url" content="https://showroombiur.pl/dodaj-biuro.html">
+<meta property="og:image" content="https://showroombiur.pl/foto/dodaj/dolby-poland-wroclaw-2026-1200.jpg"><meta property="og:locale" content="pl_PL"><meta property="og:site_name" content="Showroom Biur">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -92,34 +92,106 @@ a{color:inherit;text-decoration:none} img{display:block;max-width:100%;height:au
 @media(max-width:900px){.head,.story,.contact,.intro{grid-template-columns:1fr;gap:24px}.stats{grid-template-columns:repeat(2,1fr)}.cards,.gal{grid-template-columns:1fr 1fr}.row{grid-template-columns:1fr}.footer-wrap{grid-template-columns:1fr}}
 @media(max-width:560px){.cards,.gal{grid-template-columns:1fr}}
 
-.lead-big{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-size:22px;line-height:1.5;color:var(--ink2);max-width:760px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:56px;padding:52px 0;border-bottom:1px solid var(--line)}
-.cols h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:30px;margin-bottom:18px}
-.list{list-style:none}.list li{padding:12px 0;border-top:1px solid var(--line);font-size:15px;color:var(--ink2)}
-.list li b{font-weight:500;color:var(--ink)}
-.steps{counter-reset:s;list-style:none}.steps li{counter-increment:s;padding:12px 0 12px 44px;border-top:1px solid var(--line);position:relative;font-size:15px;color:var(--ink2)}
-.steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:12px;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;color:var(--muted)}
-.formsec{display:grid;grid-template-columns:1fr 2fr;gap:56px;padding:52px 0;border-bottom:1px solid var(--line)}
-.formsec h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:30px;margin-bottom:14px}
-.formsec aside p{font-size:14px;color:var(--ink2);margin-bottom:12px}
-.sbf{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.db-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:64px;align-items:center;padding:40px 0 72px}
+.db-hero h1{font-family:'Bona Nova',Georgia,serif;font-weight:400;font-size:clamp(44px,5.6vw,80px);line-height:1.02;letter-spacing:-.01em;margin:0 0 26px}
+.db-hero .lead{font-family:'Brygada 1918',Georgia,serif;font-size:21px;line-height:1.55;color:var(--ink2);max-width:520px}
+.db-cta{display:flex;flex-wrap:wrap;align-items:center;gap:22px;margin-top:34px}
+.db-btn{display:inline-block;background:var(--accent);color:#F7F3EE;padding:16px 28px;font-size:15px;font-weight:500;border:1px solid var(--accent);transition:background .2s}
+.db-btn:hover{background:#7A2433}
+.db-link{font-size:15px;border-bottom:1px solid currentColor;padding-bottom:2px}
+.db-link:hover{color:var(--accent-text,#5E1A26)}
+.db-facts{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:30px;font-size:14px;color:var(--muted)}
+.db-facts span::before{content:'';display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:9px;vertical-align:2px}
+.db-ph{margin:0}
+.db-ph img{width:100%;aspect-ratio:5/6;max-height:68vh;object-fit:cover}
+.db-ph figcaption,.db-card figcaption{font-size:13px;color:var(--muted);margin-top:10px;line-height:1.45}
+
+.db-sec{padding:72px 0;border-top:1px solid var(--line)}
+.db-sec h2{font-family:'Bona Nova',Georgia,serif;font-weight:400;font-size:clamp(30px,3.4vw,44px);line-height:1.08;margin:0 0 14px}
+.db-sec .sub{font-family:'Brygada 1918',Georgia,serif;font-size:19px;line-height:1.5;color:var(--ink2);max-width:640px;margin:0 0 40px}
+
+.db-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:32px;list-style:none;counter-reset:k}
+.db-steps li{counter-increment:k;background:var(--paper);padding:30px 28px 32px;border-top:3px solid var(--accent)}
+.db-steps li::before{content:counter(k);display:block;font-family:'Bona Nova',Georgia,serif;font-size:44px;line-height:1;color:var(--accent-text,#5E1A26);margin-bottom:18px}
+.db-steps b{display:block;font-family:'Bona Nova',Georgia,serif;font-weight:400;font-size:23px;line-height:1.2;margin-bottom:8px}
+.db-steps span{font-size:15px;line-height:1.6;color:var(--ink2)}
+
+.db-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.db-card{display:block}
+.db-card .im{overflow:hidden;aspect-ratio:4/3;background:var(--bg2)}
+.db-card img{width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.db-card:hover img{transform:scale(1.03)}
+.db-card h3{font-family:'Bona Nova',Georgia,serif;font-weight:400;font-size:24px;line-height:1.2;margin:16px 0 4px}
+.db-card:hover h3{color:var(--accent-text,#5E1A26)}
+.db-card p{font-size:14px;color:var(--muted)}
+
+.db-need{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:64px;align-items:start}
+.db-check{list-style:none;columns:1}
+.db-check li{position:relative;padding:14px 0 14px 36px;border-bottom:1px solid var(--line);font-size:16px;line-height:1.5;color:var(--ink2)}
+.db-check li:first-child{border-top:1px solid var(--line)}
+.db-check li::before{content:'';position:absolute;left:4px;top:19px;width:14px;height:8px;border-left:2px solid var(--accent);border-bottom:2px solid var(--accent);transform:rotate(-45deg)}
+.db-check b{font-weight:600;color:var(--ink)}
+.db-note{font-size:14px;color:var(--muted);margin-top:18px}
+
+.db-form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:64px;align-items:start}
+.db-form aside{position:sticky;top:110px}
+.db-form aside p{font-size:15px;line-height:1.6;color:var(--ink2);margin-bottom:14px}
+.db-form aside a{border-bottom:1px solid currentColor}
+.sbf{background:var(--paper);padding:40px 40px 36px;border:1px solid var(--line)}
+.sbf fieldset{border:0;padding:0;margin:0 0 34px;display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
+.sbf legend{grid-column:1/-1;font-family:'Bona Nova',Georgia,serif;font-size:24px;line-height:1.2;padding:0;margin-bottom:16px}
+.sbf legend small{display:block;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:14px;color:var(--muted);margin-top:4px}
 .sbf .full{grid-column:1/-1}
-.sbf label{display:block;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--muted);margin-bottom:6px}
-.sbf input,.sbf select,.sbf textarea{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--line);background:var(--paper);color:var(--ink)}
-.sbf input:focus,.sbf select:focus,.sbf textarea:focus{outline:2px solid var(--ink);outline-offset:-1px}
-.sbf textarea{min-height:150px;resize:vertical}
-.sbf .check{display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink2)}
-.sbf .check input{width:auto;margin-top:3px}
-.sbf .hint{font-size:12px;color:var(--muted);margin-top:5px}
-.sbf button{justify-self:start;padding:15px 26px;background:var(--ink);color:var(--paper);border:0;font:inherit;font-size:14px;cursor:pointer}
-.sbf button:hover{background:var(--accent)}
-.sb-sent{grid-column:1/-1;border-left:3px solid var(--ink);background:var(--paper);padding:14px 18px;font-size:14px}
-.badge-row{display:flex;gap:28px;align-items:center;flex-wrap:wrap}
-.badge-row code{display:block;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:11px;background:var(--paper);border:1px solid var(--line);padding:12px;max-width:560px;white-space:pre-wrap;word-break:break-all;color:var(--ink2)}
-.faq{padding:52px 0 72px}.faq h2{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:30px;margin-bottom:12px}
-.faq details{border-top:1px solid var(--line);padding:16px 0}.faq summary{cursor:pointer;font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-size:19px}
-.faq details p{font-size:15px;color:var(--ink2);margin-top:10px;max-width:760px}
-@media(max-width:900px){.cols,.formsec{grid-template-columns:1fr;gap:28px}.sbf{grid-template-columns:1fr}}
+.sbf label{display:block;font-size:14px;font-weight:500;color:var(--ink);margin-bottom:7px}
+.sbf label .opt{font-weight:400;color:var(--muted)}
+.sbf input,.sbf select,.sbf textarea{width:100%;font:inherit;font-size:16px;padding:13px 14px;border:1px solid #CFC6BC;background:#fff;color:var(--ink);border-radius:2px;transition:border-color .15s, box-shadow .15s}
+.sbf input::placeholder,.sbf textarea::placeholder{color:#A39A92}
+.sbf input:focus,.sbf select:focus,.sbf textarea:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px rgba(94,26,38,.12)}
+.sbf textarea{min-height:170px;resize:vertical;line-height:1.55}
+.sbf .count{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin-top:6px}
+.sbf .count.ok b{color:#3F6B45}
+.sbf .opt-card{grid-column:1/-1;display:flex;gap:14px;align-items:flex-start;background:var(--bone);border:1px solid var(--line);padding:16px 18px;font-size:15px;line-height:1.5;color:var(--ink2);cursor:pointer}
+.sbf .opt-card input,.sbf .check input{width:18px;height:18px;margin-top:3px;flex:none;accent-color:var(--accent)}
+.sbf .opt-card b{color:var(--ink);font-weight:600}
+.sbf .check{grid-column:1/-1;display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.55;color:var(--ink2);font-weight:400}
+.sbf .check a{border-bottom:1px solid currentColor}
+.sbf .send{display:flex;flex-wrap:wrap;align-items:center;gap:18px;margin-top:6px}
+.sbf button{padding:17px 32px;background:var(--accent);color:#F7F3EE;border:0;font:inherit;font-size:16px;font-weight:500;cursor:pointer;transition:background .2s}
+.sbf button:hover{background:#7A2433}
+.sbf button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.sbf .send span{font-size:14px;color:var(--muted)}
+.sb-sent{margin-top:18px;border-left:3px solid var(--accent);background:var(--bone);padding:16px 20px;font-size:15px}
+
+.db-badge{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:48px;align-items:center;background:var(--paper);border:1px solid var(--line);padding:36px 40px}
+.db-badge h2{margin-bottom:8px}
+.db-badge p{font-size:15px;color:var(--ink2);max-width:520px}
+.db-badge details{margin-top:16px}
+.db-badge summary{cursor:pointer;font-size:14px;color:var(--accent-text,#5E1A26);display:inline-block;border-bottom:1px solid currentColor}
+.db-badge code{display:block;margin-top:12px;font-family:Inter,system-ui,sans-serif;font-size-adjust:none;font-size:12px;background:#fff;border:1px solid var(--line);padding:12px;white-space:pre-wrap;word-break:break-all;color:var(--ink2);max-width:560px}
+.db-badge .copy{margin-top:10px;font:inherit;font-size:13px;background:none;border:1px solid var(--line);padding:7px 14px;cursor:pointer}
+.db-badge .copy:hover{border-color:var(--accent);color:var(--accent-text,#5E1A26)}
+
+.db-faq{max-width:860px}
+.db-faq details{border-top:1px solid var(--line);padding:20px 0}
+.db-faq details:last-child{border-bottom:1px solid var(--line)}
+.db-faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font-family:'Bona Nova',Georgia,serif;font-size:22px;line-height:1.3}
+.db-faq summary::-webkit-details-marker{display:none}
+.db-faq summary::after{content:'+';font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:22px;color:var(--accent-text,#5E1A26);transition:transform .2s}
+.db-faq details[open] summary::after{transform:rotate(45deg)}
+.db-faq details p{font-size:16px;line-height:1.65;color:var(--ink2);margin-top:12px;max-width:720px}
+
+@media(max-width:980px){
+  .db-hero,.db-need,.db-form{grid-template-columns:1fr;gap:36px}
+  .db-ph{order:-1}.db-ph img{aspect-ratio:4/3}
+  .db-steps,.db-cards{grid-template-columns:1fr}
+  .db-form aside{position:static}
+  .db-badge{grid-template-columns:1fr}
+}
+@media(max-width:640px){
+  .sbf{padding:26px 20px}
+  .sbf fieldset{grid-template-columns:1fr}
+  .db-sec{padding:52px 0}
+}
 </style>
 <link rel="stylesheet" href="theme.css?v=20261207">
 <style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
@@ -164,117 +236,146 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
 </nav>
 <main id="main" class="wrap">
   <div class="crumbs"><a href="biurofilia.html">Biura</a> / Dodaj biuro</div>
-  <header class="head">
-    <div><h1>Dodaj swoje biuro</h1><div class="meta">Zgłoszenia przez cały rok · publikacja bezpłatna</div></div>
-    <p class="tag">Zrealizowaliście biuro w Polsce i chcecie je pokazać? Wyślijcie nam zdjęcia i kilka faktów. Każde zgłoszenie czyta redakcja.</p>
-  </header>
 
-  <section class="cols">
+  <section class="db-hero">
     <div>
-      <h2>Co dostajecie</h2>
-      <ul class="list">
-        <li><b>Stronę projektu w bazie</b> - z nazwą najemcy, pracowni, wykonawcy i fotografa, każdy z linkiem.</li>
-        <li><b>Miejsce w bazie i wyszukiwarce</b> - obok realizacji z lat 2012-2026, w filtrach miasta, branży i pracowni.</li>
-        <li><b>Post na LinkedIn</b> z oznaczeniem pracowni, najemcy i fotografa.</li>
-        <li><b>Odznakę „W bazie Showroom Biur”</b> do wstawienia na własną stronę.</li>
-        <li><b>Udział w Biurze Roku</b> - jeśli biuro oddano w 2026 roku, możecie od razu zgłosić je do konkursu (zgłoszenia do 10 stycznia 2027).</li>
-      </ul>
+      <h1>Pokażcie nam swoje biuro.</h1>
+      <p class="lead">Publikujemy polskie biura z nazwą najemcy, pracowni i fotografa. Wystarczy kilka faktów i link do zdjęć, resztą zajmie się redakcja. Zgłoszenie zajmuje około pięciu minut.</p>
+      <div class="db-cta">
+        <a class="db-btn" href="#formularz">Wypełnij zgłoszenie</a>
+        <a class="db-link" href="#przyklady">Zobacz opublikowane biura</a>
+      </div>
+      <div class="db-facts"><span>Publikacja bezpłatna</span><span>Odpowiedź w 7 dni roboczych</span><span>Podgląd przed publikacją</span></div>
     </div>
-    <div>
-      <h2>Czego potrzebujemy</h2>
-      <ul class="list">
-        <li><b>Znany najemca.</b> Nie publikujemy biur „dla firmy z branży IT”. Najemca musi zgodzić się na publikację.</li>
-        <li><b>Minimum 5 zdjęć</b> profesjonalnych, dłuższy bok min. 2000 px, bez znaków wodnych.</li>
-        <li><b>Imię i nazwisko fotografa</b> oraz zgoda na publikację zdjęć z podpisem autora.</li>
-        <li><b>Fakty:</b> miasto i budynek, rok oddania, pracownia. Metraż - jeśli możecie go podać.</li>
-        <li><b>Krótki opis</b> - 300 do 1500 znaków. Co było zadaniem, co się udało, z czego jesteście dumni.</li>
-      </ul>
+    <figure class="db-ph">
+      <a href="biuro-dolby-poland-wroclaw-2026.html"><img src="foto/dodaj/dolby-poland-wroclaw-2026-1200.jpg" alt="Biuro Dolby Poland, Wrocław" fetchpriority="high" decoding="async"></a>
+      <figcaption>Dolby Poland, Wrocław. Projekt: CUDO Studio. Fot. Migdał Studio</figcaption>
+    </figure>
+  </section>
+
+  <section class="db-sec">
+    <h2>Jak to działa</h2>
+    <p class="sub">Od zgłoszenia do publikacji mijają zwykle dwa tygodnie. Nic nie trafia na stronę bez Waszej akceptacji.</p>
+    <ol class="db-steps">
+      <li><b>Wysyłacie zgłoszenie</b><span>Kilka faktów o biurze, krótki opis i link do zdjęć z Google Drive, WeTransfer albo Dropboxa.</span></li>
+      <li><b>Czytamy i dopytujemy</b><span>Redakcja odpowiada w ciągu 7 dni roboczych. Jeśli czegoś brakuje, piszemy. Przed publikacją dostajecie podgląd strony.</span></li>
+      <li><b>Publikujemy</b><span>Biuro trafia do bazy i wyszukiwarki, a potem na nasze profile w mediach społecznościowych, z oznaczeniem pracowni, najemcy i fotografa.</span></li>
+    </ol>
+  </section>
+
+  <section class="db-sec" id="przyklady">
+    <h2>Tak wygląda biuro w bazie</h2>
+    <p class="sub">Każde biuro ma własną stronę z galerią, opisem i podpisanymi autorami. Kliknijcie, żeby zobaczyć.</p>
+    <div class="db-cards">
+<a class="db-card" href="biuro-lipton-teas-and-infusions-katowice-2026.html"><div class="im"><img src="foto/dodaj/lipton-teas-and-infusions-katowice-2026-900.jpg" alt="Biuro Lipton Teas &amp; Infusions, Katowice" loading="lazy" decoding="async"></div><h3>Lipton Teas &amp; Infusions</h3><p>Katowice, projekt FOURTH</p></a>
+<a class="db-card" href="biuro-allegro-fabryka-norblina-warszawa-2022.html"><div class="im"><img src="foto/dodaj/allegro-fabryka-norblina-warszawa-2022-900.jpg" alt="Biuro Allegro (Fabryka Norblina), Warszawa" loading="lazy" decoding="async"></div><h3>Allegro (Fabryka Norblina)</h3><p>Warszawa, projekt The Design Group</p></a>
+<a class="db-card" href="biuro-codelab-wroclaw-2024.html"><div class="im"><img src="foto/dodaj/codelab-wroclaw-2024-900.jpg" alt="Biuro Codelab, Wrocław" loading="lazy" decoding="async"></div><h3>Codelab</h3><p>Wrocław, projekt mode:lina</p></a>
     </div>
   </section>
 
-  <section class="cols">
+  <section class="db-sec db-need">
     <div>
-      <h2>Jak to działa</h2>
-      <ol class="steps">
-        <li>Wypełniacie formularz poniżej i wysyłacie link do zdjęć.</li>
-        <li>Redakcja sprawdza zgłoszenie w ciągu 7 dni roboczych.</li>
-        <li>Jeśli czegoś brakuje, dopytujemy mailem.</li>
-        <li>Przed publikacją wysyłamy Wam podgląd strony projektu.</li>
-        <li>Publikujemy i oznaczamy Was w poście na LinkedIn.</li>
-      </ol>
+      <h2>Co warto przygotować</h2>
+      <p class="sub" style="margin-bottom:0">Jeśli macie to pod ręką, zgłoszenie pójdzie szybko. Brakujące rzeczy możemy uzupełnić mailowo.</p>
     </div>
     <div>
-      <h2>Czego nie robimy</h2>
-      <ul class="list">
-        <li>Nie pobieramy opłat za publikację ani za wyróżnienie.</li>
-        <li>Nie publikujemy wizualizacji - tylko zrealizowane wnętrza.</li>
-        <li>Nie publikujemy zdjęć bez nazwiska autora.</li>
-        <li>Nie zmieniamy faktów bez Waszej akceptacji.</li>
+      <ul class="db-check">
+        <li><b>Nazwę najemcy</b> i jego zgodę na publikację. Nie publikujemy biur „dla firmy z branży IT”.</li>
+        <li><b>Co najmniej 5 zdjęć</b> profesjonalnych, dłuższy bok od 2000 px, bez znaków wodnych.</li>
+        <li><b>Imię i nazwisko fotografa</b> i zgodę na publikację zdjęć z podpisem.</li>
+        <li><b>Podstawowe fakty:</b> miasto, budynek, rok oddania i pracownię. Metraż, jeśli możecie go podać.</li>
+        <li><b>Kilka zdań opisu,</b> od 300 do 1500 znaków. Jakie było zadanie i co się udało.</li>
       </ul>
+      <p class="db-note">Pokazujemy tylko zrealizowane wnętrza, bez wizualizacji.</p>
     </div>
   </section>
 
-  <section class="formsec" id="formularz">
+  <section class="db-sec db-form" id="formularz">
     <aside>
-      <h2>Formularz</h2>
-      <p>Zdjęcia wyślijcie linkiem (Google Drive, WeTransfer, Dropbox) - plik nie musi być publiczny na stałe, wystarczy 14 dni.</p>
-      <p>Pytania: <a href="mailto:redakcja@showroombiur.pl" style="border-bottom:1px solid var(--ink)">redakcja@showroombiur.pl</a></p>
+      <h2>Zgłoszenie</h2>
+      <p>Po kliknięciu „Wyślij zgłoszenie” otworzy się Wasz program pocztowy z gotową wiadomością. Wystarczy ją wysłać.</p>
+      <p>Link do zdjęć powinien działać przez co najmniej 14 dni.</p>
+      <p>Wolicie napisać sami? <a href="mailto:redakcja@showroombiur.pl">redakcja@showroombiur.pl</a></p>
     </aside>
     <div data-sb-submit>
       <form class="sbf">
-        <div><label for="f-najemca">Najemca / firma w biurze *</label><input id="f-najemca" name="najemca" required placeholder="np. Allegro"></div>
-        <div><label for="f-miasto">Miasto, budynek *</label><input id="f-miasto" name="miasto" required placeholder="np. Warszawa, Varso Tower"></div>
-        <div><label for="f-rok">Rok oddania *</label><input id="f-rok" name="rok" required inputmode="numeric" placeholder="2025"></div>
-        <div><label for="f-m2">Powierzchnia (m²)</label><input id="f-m2" name="m2" inputmode="numeric" placeholder="opcjonalnie"></div>
-        <div><label for="f-pracownia">Pracownia projektowa *</label><input id="f-pracownia" name="pracownia" required></div>
-        <div><label for="f-wykonawca">Wykonawca / fit-out</label><input id="f-wykonawca" name="wykonawca" placeholder="opcjonalnie"></div>
-        <div><label for="f-fotograf">Fotograf *</label><input id="f-fotograf" name="fotograf" required placeholder="imię i nazwisko lub studio"></div>
-        <div><label for="f-zdjecia">Link do zdjęć *</label><input id="f-zdjecia" name="zdjecia" type="url" required placeholder="https://"></div>
-        <div class="full"><label for="f-opis">Opis projektu *</label><textarea id="f-opis" name="opis" required placeholder="Zadanie, rozwiązanie, materiały, meble, akustyka - co warto wiedzieć."></textarea><div class="hint">300-1500 znaków</div></div>
-        <div><label for="f-imie">Imię i nazwisko *</label><input id="f-imie" name="imie" required></div>
-        <div><label for="f-rola">Kim jesteś? *</label>
-          <select id="f-rola" name="rola" required>
-            <option value="">wybierz</option><option>Pracownia projektowa</option><option>Najemca</option>
-            <option>Fotograf</option><option>Wykonawca / fit-out</option><option>Producent / dostawca</option><option>Doradca najemcy</option><option>Inne</option>
-          </select></div>
-        <div class="full"><label for="f-email">E-mail *</label><input id="f-email" name="email" type="email" required></div>
-        <label class="check full"><input type="checkbox" name="konkurs"> Zgłaszam biuro także do konkursu Biuro Roku (biura oddane w 2026 roku, zgłoszenia do 10 stycznia 2027).</label>
-        <label class="check full"><input type="checkbox" name="zgoda" required> Oświadczam, że mam prawo przekazać zdjęcia do publikacji w Showroom Biur z podpisem autora, a najemca zgodził się na publikację. Zasady: <a href="polityka-prywatnosci.html" style="border-bottom:1px solid currentColor">polityka prywatności</a>. *</label>
-        <button type="submit">Wyślij zgłoszenie →</button>
-        <div class="sb-sent" hidden>Otworzyliśmy Twój program pocztowy z gotową wiadomością. Wyślij ją - odpowiemy w ciągu 7 dni roboczych.</div>
+        <fieldset>
+          <legend>Biuro</legend>
+          <div><label for="f-najemca">Najemca</label><input id="f-najemca" name="najemca" required placeholder="np. Allegro"></div>
+          <div><label for="f-miasto">Miasto i budynek</label><input id="f-miasto" name="miasto" required placeholder="np. Warszawa, Varso"></div>
+          <div><label for="f-rok">Rok oddania</label><input id="f-rok" name="rok" required inputmode="numeric" maxlength="4" placeholder="2026"></div>
+          <div><label for="f-m2">Powierzchnia w m² <span class="opt">(jeśli znacie)</span></label><input id="f-m2" name="m2" inputmode="numeric" placeholder="np. 2400"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Autorzy i zdjęcia</legend>
+          <div><label for="f-pracownia">Pracownia projektowa</label><input id="f-pracownia" name="pracownia" required></div>
+          <div><label for="f-wykonawca">Wykonawca <span class="opt">(jeśli znacie)</span></label><input id="f-wykonawca" name="wykonawca"></div>
+          <div><label for="f-fotograf">Fotograf</label><input id="f-fotograf" name="fotograf" required placeholder="imię i nazwisko lub studio"></div>
+          <div><label for="f-zdjecia">Link do zdjęć</label><input id="f-zdjecia" name="zdjecia" type="url" required placeholder="https://"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Opis<small>Jakie było zadanie, co się udało, jakie materiały i meble wybraliście.</small></legend>
+          <div class="full"><label for="f-opis" class="sr-only" style="position:absolute;left:-9999px">Opis projektu</label><textarea id="f-opis" name="opis" required placeholder="Kilka zdań o biurze..."></textarea>
+          <div class="count"><span>Od 300 do 1500 znaków</span><span><b id="f-opis-n">0</b> znaków</span></div></div>
+        </fieldset>
+        <fieldset>
+          <legend>Kontakt</legend>
+          <div><label for="f-imie">Imię i nazwisko</label><input id="f-imie" name="imie" required autocomplete="name"></div>
+          <div><label for="f-rola">Kim jesteście w projekcie?</label>
+            <select id="f-rola" name="rola" required>
+              <option value="">Wybierz</option><option>Pracownia projektowa</option><option>Najemca</option>
+              <option>Fotograf</option><option>Wykonawca</option><option>Producent lub dostawca</option><option>Doradca najemcy</option><option>Inne</option>
+            </select></div>
+          <div class="full"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" required autocomplete="email"></div>
+          <label class="opt-card"><input type="checkbox" name="konkurs"><span><b>Zgłaszam też do konkursu Biuro Roku.</b> Dla biur oddanych w 2026 roku, zgłoszenia do 10 stycznia 2027.</span></label>
+          <label class="check"><input type="checkbox" name="zgoda" required><span>Mam prawo przekazać zdjęcia do publikacji z podpisem autora, a najemca zgodził się na publikację. Więcej w <a href="polityka-prywatnosci.html">polityce prywatności</a>.</span></label>
+        </fieldset>
+        <div class="send"><button type="submit">Wyślij zgłoszenie</button><span>Wszystkie pola są wymagane, chyba że napisaliśmy inaczej.</span></div>
+        <div class="sb-sent" hidden>Otworzyliśmy Wasz program pocztowy z gotową wiadomością. Wyślijcie ją, a odpowiemy w ciągu 7 dni roboczych.</div>
       </form>
     </div>
   </section>
 
-  <section class="cols" id="odznaka">
-    <div>
-      <h2>Odznaka dla opublikowanych</h2>
-      <p class="lead-big" style="font-size:17px">Po publikacji możecie wstawić odznakę na stronę pracowni lub w portfolio. Prowadzi do strony Waszego projektu.</p>
-    </div>
-    <div class="badge-row">
+  <section class="db-sec" id="odznaka">
+    <div class="db-badge">
+      <div>
+        <h2>Odznaka dla opublikowanych</h2>
+        <p>Po publikacji możecie wstawić odznakę na stronę pracowni albo do portfolio. Prowadzi do strony Waszego biura.</p>
+        <details><summary>Pokaż kod do wklejenia</summary><code>&lt;a href=&quot;https://showroombiur.pl/biuro-TWOJ-PROJEKT.html&quot;&gt;&lt;img src=&quot;https://showroombiur.pl/odznaka-showroom-biur.svg&quot; width=&quot;220&quot; height=&quot;56&quot; alt=&quot;W bazie Showroom Biur&quot;&gt;&lt;/a&gt;</code><button type="button" class="copy">Kopiuj kod</button></details>
+      </div>
       <img src="odznaka-showroom-biur.svg" width="220" height="56" alt="W bazie Showroom Biur">
-      <code>&lt;a href=&quot;https://showroombiur.pl/projekt.html?id=TWOJ-PROJEKT&quot;&gt;&lt;img src=&quot;https://showroombiur.pl/odznaka-showroom-biur.svg&quot; width=&quot;220&quot; height=&quot;56&quot; alt=&quot;W bazie Showroom Biur&quot;&gt;&lt;/a&gt;</code>
     </div>
   </section>
 
-  <section class="faq">
+  <section class="db-sec db-faq">
     <h2>Pytania</h2>
-    <details><summary>Czy publikacja jest płatna?</summary><p>Nie. Nie sprzedajemy miejsc w bazie ani wyróżnień. O kolejności i doborze projektów decyduje redakcja.</p></details>
-    <details><summary>Kto może zgłosić biuro?</summary><p>Pracownia, najemca, fotograf, wykonawca, producent mebli lub doradca najemcy - każdy, kto brał udział w projekcie i ma zgodę na publikację zdjęć.</p></details>
-    <details><summary>Nasze biuro już jest w bazie. Możemy coś poprawić?</summary><p>Tak. Wyślijcie zgłoszenie z dopiskiem „korekta” - uzupełnimy dane, podmienimy zdjęcia albo dopiszemy brakujących autorów.</p></details>
-    <details><summary>A jeśli nie możemy ujawnić najemcy?</summary><p>Wtedy niestety nie opublikujemy projektu. Baza ma sens tylko wtedy, gdy wiadomo, czyje to biuro.</p></details>
-    <details><summary>Co z prawami do zdjęć?</summary><p>Prawa zostają przy fotografie. Publikujemy zdjęcia wyłącznie z podpisem autora i tylko w Showroom Biur oraz w postach promujących projekt. Na prośbę autora usuwamy je w ciągu 7 dni.</p></details>
+    <details><summary>Czy publikacja jest płatna?</summary><p>Nie. Nie sprzedajemy miejsc w bazie ani wyróżnień. O tym, które biura pokazujemy, decyduje redakcja.</p></details>
+    <details><summary>Kto może zgłosić biuro?</summary><p>Pracownia, najemca, fotograf, wykonawca, producent mebli albo doradca najemcy. Każdy, kto brał udział w projekcie i ma zgodę na publikację zdjęć.</p></details>
+    <details><summary>Nasze biuro już jest w bazie. Możemy coś poprawić?</summary><p>Tak. Wyślijcie zgłoszenie z dopiskiem „korekta”. Uzupełnimy dane, podmienimy zdjęcia albo dopiszemy brakujących autorów.</p></details>
+    <details><summary>A jeśli nie możemy podać nazwy najemcy?</summary><p>Wtedy niestety nie opublikujemy projektu. Baza ma sens tylko wtedy, gdy wiadomo, czyje to biuro.</p></details>
+    <details><summary>Co z prawami do zdjęć?</summary><p>Prawa zostają przy fotografie. Zdjęcia publikujemy zawsze z podpisem autora, w Showroom Biur i w postach o projekcie. Na prośbę autora usuwamy je w ciągu 7 dni.</p></details>
+    <details><summary>Czy zmieniacie nasze teksty?</summary><p>Redagujemy opis, żeby pasował do stylu magazynu, ale faktów nie zmieniamy bez Waszej zgody. Przed publikacją dostajecie podgląd.</p></details>
   </section>
 </main>
 <footer class="footer">
   <div class="footer-wrap">
     <span>© 2026 Showroom Biur · <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
-    <span>Zgłoszenia czyta redakcja. Publikacja w bazie jest bezpłatna. <a href="polityka-prywatnosci.html">Polityka prywatności</a></span>
+    <span>Publikacja w bazie jest bezpłatna.</span>
     <span><a href="biurofilia.html">← Biura</a></span>
   </div>
 </footer>
 <script src="site-config.js" defer></script>
 <script src="forms.js" defer></script>
+<script>
+(function(){
+  var t=document.getElementById('f-opis'), c=document.getElementById('f-opis-n'), box=c&&c.parentNode;
+  function upd(){ var n=t.value.trim().length; c.textContent=n; box.classList.toggle('ok', n>=300 && n<=1500); }
+  if(t&&c){ t.addEventListener('input',upd); upd(); }
+  var b=document.querySelector('.db-badge .copy');
+  if(b) b.addEventListener('click',function(){ var s=document.querySelector('.db-badge code').textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(function(){b.textContent='Skopiowano';setTimeout(function(){b.textContent='Kopiuj kod'},2000)},function(){}); });
+})();
+</script>
 <script src="mobile-nav.js?v=20261027b" defer></script>
 <script src="search-index.js" defer></script>
 <script src="search.js?v=20261207" defer></script>
