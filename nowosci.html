@@ -9,7 +9,7 @@
 <meta name="robots" content="index, follow">
 <meta property="og:title" content="Nowości w designie biur · Showroom Biur">
 <meta property="og:url" content="https://showroombiur.pl/nowosci.html">
-<meta property="og:image" content="https://showroombiur.pl/og-default.jpg">
+<meta property="og:image" content="https://cdn.neat.no/v3/content/web3-tests/img/port/webp-q-70/presenter-scenario-01--2x.webp">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
@@ -168,6 +168,24 @@ a{color:inherit;text-decoration:none} img{display:block;max-width:100%;height:au
 .nw-rynek li a:hover h3{color:var(--accent-text,#5E1A26)}
 @media(max-width:1000px){.nw-rynek ul{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.nw-rynek ul{grid-template-columns:1fr}}
+#rbList .rb-item{grid-template-columns:110px 1fr 400px;gap:32px}
+.nw-photo{display:block;align-self:start;position:relative;overflow:hidden;background:var(--line);margin:0}
+.nw-photo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform .6s}
+.nw-photo:hover img{transform:scale(1.03)}
+.nw-photo figcaption{position:absolute;left:0;bottom:0;background:rgba(15,15,14,.72);color:#fff;font-family:'Inter',sans-serif;font-size:11px;padding:5px 9px;max-width:100%}
+.nw-tile{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:4/3;padding:22px 24px;background:#5E1A26;color:#F3EFE6;align-self:start}
+.nw-tile .k{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;opacity:.75}
+.nw-tile .m{font-family:'Cormorant Garamond',serif;font-size:40px;line-height:1;letter-spacing:-.01em}
+.nw-tile .c{font-family:'Inter',sans-serif;font-size:12px;opacity:.75}
+.nw-tile.t-akustyka{background:#2F3B37}.nw-tile.t-av{background:#1F2A44}.nw-tile.t-projekty{background:#6B5A48}.nw-tile.t-targi{background:#2B2623}
+.nw-hero{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:48px;align-items:center;margin:44px 0 48px}
+.nw-hero .nw-photo img{aspect-ratio:3/2}
+.nw-hero h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(32px,3.4vw,48px);line-height:1.05;margin:8px 0 16px}
+.nw-hero p{font-size:17px;line-height:1.6;color:var(--ink2);margin:0 0 18px}
+.nw-hero .rb-date{margin-bottom:6px}
+@media(max-width:1100px){#rbList .rb-item{grid-template-columns:110px 1fr}#rbList .nw-photo,#rbList .nw-tile{grid-column:2;max-width:520px}}
+@media(max-width:900px){.nw-hero{grid-template-columns:1fr;gap:20px}}
+@media(max-width:700px){#rbList .rb-item{grid-template-columns:1fr}#rbList .nw-photo,#rbList .nw-tile{grid-column:1;max-width:none;order:-1;margin-bottom:10px}.nw-tile .m{font-size:32px}}
 </style>
 <link rel="stylesheet" href="theme.css?v=20261027b">
 <style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
@@ -217,6 +235,10 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <div><h1>Nowości</h1><div class="meta">Aktualizacja: 4 grudnia 2026</div></div>
     <p class="tag">Nowe krzesła i stoły, budki, panele, sprzęt do sal spotkań i biura, o których mówi się w Polsce i na świecie. Co tydzień wybieramy kilka rzeczy, które naszym zdaniem warto zobaczyć, i piszemy o nich krótko.</p>
   </header>
+  <section class="nw-hero" data-cat="AV i technologia">
+  <figure class="nw-photo"><a href="https://finance.yahoo.com/technology/articles/neat-unveils-first-kind-neat-144000050.html" target="_blank" rel="noopener nofollow"><img src="https://cdn.neat.no/v3/content/web3-tests/img/port/webp-q-70/presenter-scenario-01--2x.webp" alt="Neat Port ma uprościć sprzęt w dużych salach spotkań" loading="eager" decoding="async" style="object-position:center 60%" onerror="this.closest('figure').remove()"></a><figcaption>Neat Port pod pulpitem. Fot. Neat</figcaption></figure>
+  <div><div class="rb-date"><b>3 grudnia 2026</b></div><span class="nw-cat">AV i technologia</span><h2>Neat Port ma uprościć sprzęt w dużych salach spotkań</h2><p>Norweski Neat pokazał Port, małe urządzenie sieciowe, które łączy laptopy, ekrany i system wideokonferencji z mniejszą ilością kabli. Zasila się przez sieć, można je przykręcić pod stołem, za ekranem albo w szafce. Przez złącze USB-C uczestnicy udostępniają ekran i dołączają do spotkań, a treść da się rozesłać na kilka monitorów. Ten sam moduł obsłuży też ekrany z informacją i wskazówkami dojścia w biurze. Przedsprzedaż już ruszyła, urządzenie trafi do sklepów w pierwszym kwartale 2027 roku.</p><a class="rb-more" href="https://finance.yahoo.com/technology/articles/neat-unveils-first-kind-neat-144000050.html" target="_blank" rel="noopener nofollow">Źródło: Business Wire / Yahoo Finance <span>→</span></a></div>
+</section>
   <div class="rb-filters" id="rbFilters"><button class="rb-chip on" data-c="">Wszystko</button><button class="rb-chip" data-c="meble">Meble</button><button class="rb-chip" data-c="akustyka">Akustyka</button><button class="rb-chip" data-c="AV i technologia">AV i technologia</button><button class="rb-chip" data-c="projekty">Projekty</button><button class="rb-chip" data-c="targi i nagrody">Targi i nagrody</button></div>
   <div id="rbList">
 <div class="rb-month">Grudzień 2026</div>
@@ -228,15 +250,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <p>Pracownia AO Architects urządziła 301 m² dla studia, które produkuje zdjęcia i filmy w Rijadzie. Projekt prowadzili Ouda Alouda i Ahmad Frehat, a punktem wyjścia było zdanie, że zdjęcia się nie robi, tylko się je komponuje. Wnętrze ustawiono więc wokół kadrowania i widoków, z drewnem, szkłem i światłem jako głównymi materiałami. Biuro oddano w tym roku.</p>
     <div class="rb-meta"><span><b>Kto</b> AO Architects</span> <span><b>Kraj</b> Arabia Saudyjska</span> <span>Źródło: <a href="https://www.archdaily.com/1189540/bogsha-offices-ao-architects" target="_blank" rel="noopener nofollow">ArchDaily</a></span></div>
   </div>
-</article>
-<article class="rb-item" data-cat="AV i technologia">
-  <div class="rb-date"><b>3 grudnia</b>2026</div>
-  <div>
-    <span class="nw-cat">AV i technologia</span>
-    <h2>Neat Port ma uprościć sprzęt w dużych salach spotkań</h2>
-    <p>Norweski Neat pokazał Port, małe urządzenie sieciowe, które łączy laptopy, ekrany i system wideokonferencji z mniejszą ilością kabli. Zasila się przez sieć, można je przykręcić pod stołem, za ekranem albo w szafce. Przez złącze USB-C uczestnicy udostępniają ekran i dołączają do spotkań, a treść da się rozesłać na kilka monitorów. Ten sam moduł obsłuży też ekrany z informacją i wskazówkami dojścia w biurze. Przedsprzedaż już ruszyła, urządzenie trafi do sklepów w pierwszym kwartale 2027 roku.</p>
-    <div class="rb-meta"><span><b>Kto</b> Neat</span> <span><b>Kraj</b> Norwegia</span> <span>Źródło: <a href="https://finance.yahoo.com/technology/articles/neat-unveils-first-kind-neat-144000050.html" target="_blank" rel="noopener nofollow">Business Wire / Yahoo Finance</a></span></div>
-  </div>
+  <a class="nw-tile t-projekty" href="https://www.archdaily.com/1189540/bogsha-offices-ao-architects" target="_blank" rel="noopener nofollow" aria-hidden="true" tabindex="-1"><span class="k">projekty</span><span class="m">AO Architects</span><span class="c">Arabia Saudyjska</span></a>
 </article>
 <div class="rb-month">Listopad 2026</div>
 <article class="rb-item" data-cat="meble">
@@ -247,6 +261,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <p>Włoska Mara pokazała w Kolonii nową wersję krzesła Aera projektu Marcella Zilianiego. Aera Metal jest w całości z metalu, da się ją sztaplować i wystawić na zewnątrz, na taras czy balkon biura. Krzesło konferencyjne dostało też blat do pisania i wersję obrotową na kółkach, a stoły Otto Christophe’a Pilleta - wariant o stałej wysokości. Do 9 grudnia kolekcję można oglądać w mediolańskim showroomie Gabriel.</p>
     <div class="rb-meta"><span><b>Kto</b> Mara</span> <span><b>Kraj</b> Włochy</span> <span>Źródło: <a href="https://www.designboom.com/design/mara-furniture-ecosystem-office-orgatec-2026/" target="_blank" rel="noopener nofollow">designboom</a></span></div>
   </div>
+  <figure class="nw-photo"><a href="https://www.designboom.com/design/mara-furniture-ecosystem-office-orgatec-2026/" target="_blank" rel="noopener nofollow"><img src="https://cdn.adoratorio.app/mara/mara-aera-metal-02.jpg" alt="Mara przywiozła na Orgatec krzesło z samego metalu" loading="lazy" decoding="async" style="object-position:center 25%" onerror="this.closest('figure').remove()"></a><figcaption>Aera Metal. Fot. Mara</figcaption></figure>
 </article>
 <div class="rb-month">Październik 2026</div>
 <article class="rb-item" data-cat="targi i nagrody">
@@ -257,7 +272,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <p>Warszawska pracownia BIT Creative zdobyła Architecture MasterPrize 2026 w kategorii wnętrz biurowych. Nagrodzono biuro kancelarii Baker McKenzie, które zajmuje ponad 4000 m² na trzech najwyższych piętrach Varso Tower. Projektanci połączyli spokój japandi z rytmem Nowego Jorku: recepcja jest z brazylijskiego kamienia, a piętra łączą ażurowe schody z instalacją świetlną zaprojektowaną przez studio. Na ścianach wiszą prace m.in. Agaty Bogackiej i Romy Hałat.</p>
     <div class="rb-meta"><span><b>Kto</b> BIT Creative</span> <span><b>Kraj</b> Polska</span> <span><a class="nw-int" href="biuro-baker-mckenzie-warszawa-2025.html">Zobacz biuro w Showroom Biur →</a></span> <span>Źródło: <a href="https://www.officemanager.pl/miedzynarodowy-sukces-polskiej-pracowni-bit-creative-biuro-baker-mckenzie-nagrodzone-w-architecture-masterprize-2026/" target="_blank" rel="noopener nofollow">Modern Office Manager</a></span></div>
   </div>
-  <a class="rb-photo" href="biuro-baker-mckenzie-warszawa-2025.html"><img src="https://static.wixstatic.com/media/4c4e03_2d90985ab63942caa6c516414248bae2~mv2.jpg" alt="Biuro Baker McKenzie w Varso nagrodzone w Architecture MasterPrize" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></a>
+  <figure class="nw-photo"><a href="biuro-baker-mckenzie-warszawa-2025.html"><img src="https://static.wixstatic.com/media/4c4e03_2d90985ab63942caa6c516414248bae2~mv2.jpg" alt="Biuro Baker McKenzie w Varso nagrodzone w Architecture MasterPrize" loading="lazy" decoding="async" onerror="this.closest('figure').remove()"></a><figcaption>Biuro Baker McKenzie, proj. BIT Creative</figcaption></figure>
 </article>
 <article class="rb-item" data-cat="akustyka">
   <div class="rb-date"><b>8 października</b>2026</div>
@@ -267,6 +282,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <p>Na tegorocznym Orgatecu Nowy Styl i Kusch+Co pokazali 20 premier pod hasłem „Playing with silence”. Najważniejsza to Ace, pierwsze kabiny akustyczne w ofercie firmy: od budki dla jednej osoby po salkę XL, wszystkie w klasie akustycznej A. Obok pojawiły się panele Sileo na ściany i sufity, wersja Sileo Evo do stanowisk pracy oraz płyta meblowa Matek zrobiona z fusów kawy.</p>
     <div class="rb-meta"><span><b>Kto</b> Nowy Styl</span> <span><b>Kraj</b> Polska</span> <span><a class="nw-int" href="meble-nowy-styl.html">Profil marki →</a></span> <span>Źródło: <a href="https://www.officemanager.pl/nowy-styl-na-orgatec-2026-projektowanie-przestrzeni-z-mysla-o-ciszy/" target="_blank" rel="noopener nofollow">Modern Office Manager</a></span></div>
   </div>
+  <figure class="nw-photo"><a href="meble-nowy-styl.html"><img src="https://www.nowystyl.com/getmedia/3454cb74-8f9d-484d-9e05-dd03366dc71b/sqart-sileo-xenium-002-1-3563.jpg" alt="Nowy Styl wchodzi w budki akustyczne" loading="lazy" decoding="async" onerror="this.closest('figure').remove()"></a><figcaption>Panele Sileo. Fot. Nowy Styl</figcaption></figure>
 </article>
 <article class="rb-item" data-cat="akustyka">
   <div class="rb-date"><b>7 października</b>2026</div>
@@ -276,7 +292,7 @@ html body.tpl-a .hero-stat .lab{color:var(--muted)}
     <p>Polski producent kabin akustycznych Hushoffice poszerzył paletę kolorów, zarówno na zewnątrz kabin, jak i w tapicerce w środku. Nowe wykończenia są dostępne w linii Hushfree i we wcześniejszych modelach, więc budkę łatwiej dopasować do reszty wnętrza. Kolekcję firma pokazała na październikowym Orgatecu w Kolonii.</p>
     <div class="rb-meta"><span><b>Kto</b> Hushoffice</span> <span><b>Kraj</b> Polska</span> <span><a class="nw-int" href="akustyka-hushoffice.html">Profil marki →</a></span> <span>Źródło: <a href="https://hushoffice.prowly.com/473637-hushoffice-wprowadza-nowe-warianty-kolorystyczne-swoich-kabin-akustycznych" target="_blank" rel="noopener nofollow">Hushoffice</a></span></div>
   </div>
-  <a class="rb-photo" href="akustyka-hushoffice.html"><img src="https://hushoffice.com/wp-content/uploads/2021/08/fotomohito_mikomax_tmobile_012_4582-1920x1080.webp" alt="Hushoffice ma nowe kolory budek" loading="lazy" decoding="async" onerror="this.parentNode.remove()"></a>
+  <figure class="nw-photo"><a href="akustyka-hushoffice.html"><img src="https://hushoffice.com/wp-content/uploads/2021/08/fotomohito_mikomax_tmobile_012_4582-1920x1080.webp" alt="Hushoffice ma nowe kolory budek" loading="lazy" decoding="async" onerror="this.closest('figure').remove()"></a><figcaption>Fot. Hushoffice</figcaption></figure>
 </article>
   </div>
   <section class="nw-rynek"><div class="rb-sec-h"><div><h2>Z rynku biurowego</h2><p>Kto podpisał najem, kto się przeprowadza, kto zostaje.</p></div><a href="rynek-biurowy.html">Wszystkie informacje z rynku →</a></div><ul><li><a href="rynek-biurowy.html"><div class="d">26 listopada · Łódź</div><h3>Lux Med powiększa przychodnię w łódzkim Imagine</h3></a></li><li><a href="rynek-biurowy.html"><div class="d">26 listopada · Kraków</div><h3>Pustostany w Krakowie sięgają 17,7 proc.</h3></a></li><li><a href="rynek-biurowy.html"><div class="d">25 listopada · Kraków</div><h3>Arup wynajmuje prawie 1500 m² w krakowskim AFI V</h3></a></li><li><a href="rynek-biurowy.html"><div class="d">24 listopada · Warszawa</div><h3>Kancelaria LYNX przeniesie warszawskie biuro do Studio A</h3></a></li></ul></section>
