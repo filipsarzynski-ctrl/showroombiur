@@ -253,4 +253,13 @@ h1 em, h2 em, h3 em, h4 em, h5 em, .sb-film .tx em{ font-style:normal !important
   .sb-film{ max-width:var(--sb-max); margin-left:auto; margin-right:auto; box-shadow:0 0 0 100vmax #F3EFE6; clip-path:inset(0 -100vmax); }
 }
 .sb-film{ container-type:inline-size; }
+
+/* ---------- pasek pracowni pod otwarciem ---------- */
+.sb-pasek .marquee-track{ gap:0 !important; }
+.sb-pasek .marquee-track span{ gap:0 !important; padding-right:0; }
+.sb-pasek a{ color:inherit; text-decoration:none; white-space:nowrap; transition:color .2s; }
+.sb-pasek a:hover, .sb-pasek a:focus-visible{ color:#E8B4BD; outline:none; }
+.sb-pasek i{ font-style:normal; opacity:.45; padding:0 .55em; }
+.sb-pasek:hover .marquee-track, .sb-pasek:focus-within .marquee-track{ animation-play-state:paused !important; }
+@media (prefers-reduced-motion:reduce){ .sb-pasek .marquee-track{ animation:none !important; } .sb-pasek{ overflow-x:auto !important; } }
 /* ODSWIEZENIE-2026-12:END */
