@@ -1,12 +1,12 @@
 {
   "name": "Showroom Biur",
   "short_name": "Showroom Biur",
-  "description": "Pierwszy polski magazyn workplace designu. 272 realizacje · 80 pracowni · metodologia Marioli Bitner · katalog wyposażenia · Biuro Roku 2026.",
+  "description": "Magazyn o polskich biurach. 338 realizacji z nazwą najemcy, pracowni i fotografa.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0F0F0E",
-  "theme_color": "#D54E18",
+  "background_color": "#5E1A26",
+  "theme_color": "#5E1A26",
   "lang": "pl-PL",
   "categories": [
     "news",

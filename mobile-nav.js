@@ -104,7 +104,7 @@ document.addEventListener('error', function (e) {
     '.nav .nav-links .sb-soc-nav a{display:inline-flex!important;align-items:center;justify-content:center;width:30px!important;height:18px;padding:0!important;border:0!important;opacity:.9}' +
     '.nav .nav-links .sb-soc-nav a:hover{opacity:1}' +
     '@media(max-width:1360px){.sb-soc-nav{display:flex;gap:10px;margin:0;padding:14px 18px}.nav .nav-links .sb-soc-nav a{width:44px!important;height:44px}}' +
-    '.sb-soc-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;width:100%;margin-top:22px;padding-top:20px;border-top:1px solid rgba(128,128,128,.35);font-family:Inter,sans-serif;font-size:15px}' +
+    '.sb-soc-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;width:100%;margin-top:22px;padding-top:20px;border-top:1px solid rgba(128,128,128,.35);font-family:Inter,sans-serif;font-size-adjust:none;font-size:15px}' +
     '.sb-soc-foot a{display:inline-flex;align-items:center;gap:9px;padding:10px 16px;border:1px solid currentColor;color:inherit!important;text-decoration:none;font-size:15px;opacity:.92}' +
     '.sb-soc-foot a:hover{opacity:1}';
   document.head.appendChild(st);

@@ -83,9 +83,9 @@
   function set(v) { try { localStorage.setItem(KEY, v); } catch (e) {} }
 
   var CSS = '.sbz{position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:760px;margin:0 auto;background:#0F0F0E;color:#FBF8F2;'
-    + 'padding:20px 22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 40px rgba(0,0,0,.25);font-family:Inter,system-ui,sans-serif;font-size:14px;line-height:1.5}'
+    + 'padding:20px 22px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;box-shadow:0 10px 40px rgba(0,0,0,.25);font-family:Inter,system-ui,sans-serif;font-size-adjust:none;font-size:14px;line-height:1.5}'
     + '.sbz p{flex:1 1 360px;margin:0}.sbz a{color:#E8B4C0;text-decoration:underline;text-underline-offset:3px}'
-    + '.sbz .b{display:flex;gap:10px;flex-wrap:wrap}.sbz button{font-family:"JetBrains Mono",monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;'
+    + '.sbz .b{display:flex;gap:10px;flex-wrap:wrap}.sbz button{font-family:"Inter",system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;'
     + 'padding:12px 18px;border:1px solid #FBF8F2;cursor:pointer;background:transparent;color:#FBF8F2}.sbz button.t{background:#5E1A26;border-color:#5E1A26}'
     + '.sbz button:focus-visible{outline:2px solid #E8B4C0;outline-offset:2px}';
 

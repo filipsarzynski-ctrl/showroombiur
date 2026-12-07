@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex, follow" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bona+Nova:ital,wght@0,400;0,700;1,400&family=Brygada+1918:ital,wght@0,400..700;1,400..700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
 <style>
 :root{
@@ -22,7 +22,7 @@ html{background:var(--bg);}
 body{
   min-height:100vh;
   background:var(--bg); color:var(--ink);
-  font-family:'Inter',sans-serif;
+  font-family:'Inter',sans-serif;font-size-adjust:none;
   -webkit-font-smoothing:antialiased;
   display:flex; flex-direction:column;
   padding:32px 48px 60px;
@@ -30,7 +30,7 @@ body{
 }
 
 .brand{
-  font-family:'Cormorant Garamond',serif;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;
   font-size:22px; font-weight:500;
   color:var(--ink); margin-bottom:80px;
   letter-spacing:-0.01em;
@@ -45,27 +45,27 @@ body{
 
 .left{}
 .eyebrow{
-  font-family:'JetBrains Mono',monospace;
-  font-size:11px; letter-spacing:0.32em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); margin-bottom:30px;
 }
 h1{
-  font-family:'Cormorant Garamond',serif;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;
   
   font-size:clamp(120px, 16vw, 280px); line-height:0.82;
-  font-weight:500; letter-spacing:-0.05em;
+  font-weight:400; letter-spacing:-0.05em;
   color:var(--ink); margin-bottom:32px;
 }
 h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
 .tagline{
-  font-family:'Cormorant Garamond',serif; font-style:italic; font-weight:500;
+  font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4; font-style:italic; font-weight:400;
   font-size:clamp(22px, 2vw, 30px); line-height:1.4;
   color:var(--ink-soft); margin-bottom:36px;
   max-width:540px;
 }
 .tagline em{color:var(--accent-text,#5E1A26);}
 .body-text{
-  font-family:'Inter',sans-serif;
+  font-family:'Inter',sans-serif;font-size-adjust:none;
   font-size:15px; line-height:1.65;
   color:var(--ink-soft); max-width:480px; margin-bottom:36px;
 }
@@ -74,8 +74,8 @@ h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
   display:inline-flex; align-items:center; gap:12px;
   padding:14px 22px;
   background:var(--ink); color:var(--paper);
-  font-family:'JetBrains Mono',monospace;
-  font-size:11px; letter-spacing:0.18em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   font-weight:500;
   cursor:pointer; border:none;
   transition: transform 0.3s, background 0.3s;
@@ -105,17 +105,17 @@ h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
   box-shadow:0 12px 32px rgba(15,15,14,0.08);
 }
 .card .num{
-  font-family:'JetBrains Mono',monospace;
-  font-size:10px; letter-spacing:0.2em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--accent-text,#5E1A26); margin-bottom:14px;
 }
 .card h3{
-  font-family:'Cormorant Garamond',serif; font-weight:500; font-style:italic;
+  font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42; font-weight:500; font-style:italic;
   font-size:20px; line-height:1.1; letter-spacing:-0.01em;
   color:var(--ink); margin-bottom:8px;
 }
 .card p{
-  font-family:'Inter',sans-serif;
+  font-family:'Inter',sans-serif;font-size-adjust:none;
   font-size:12px; line-height:1.5; color:var(--muted);
   margin-top:auto;
 }
@@ -123,8 +123,8 @@ h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
 .foot{
   margin-top:auto; padding-top:60px;
   display:flex; justify-content:space-between; align-items:center;
-  font-family:'JetBrains Mono',monospace;
-  font-size:10px; letter-spacing:0.22em; text-transform:uppercase;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;
+  font-size:12px; letter-spacing:.01em; 
   color:var(--muted);
 }
 
@@ -143,9 +143,9 @@ h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
   <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.svg">
 <link rel="manifest" href="/site.webmanifest">
-<meta name="theme-color" content="#0F0F0E">
+<meta name="theme-color" content="#5E1A26">
 <link rel="alternate" type="application/rss+xml" title="Showroom Biur - RSS" href="/rss.xml">
-<link rel="stylesheet" href="theme.css?v=20261027b">
+<link rel="stylesheet" href="theme.css?v=20261207">
 <style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
 .search-hint,
 [data-dark="1"],
@@ -175,7 +175,7 @@ h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
     <a class="card" href="biurofilia.html">
       <div class="num">Nr 01 · Biura</div>
       <h3>338 polskich realizacji biurowych</h3>
-      <p>2012-2026 · 61 pracowni · 14 miast</p>
+      <p>2012-2026 · 62 pracowni · 18 miast</p>
     </a>
     <a class="card" href="workplace.html">
       <div class="num">Nr 02 · Workplace</div>
@@ -201,7 +201,7 @@ h1 em{font-style:italic; color:var(--accent-text,#5E1A26); font-weight:200;}
 </div>
 
 <script src="search-index.js" defer></script>
-<script src="search.js" defer></script>
+<script src="search.js?v=20261207" defer></script>
 <script src="statystyki.js?v=0112" defer></script>
 </body>
 </html>

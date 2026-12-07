@@ -59,7 +59,7 @@
 /* ---------- Karty projektów w archiwum: etykieta miasto · rok w bordo ---------- */
 .project .project-index{
   background:var(--wine); color:#F7F3EE; padding:6px 10px;
-  font-family:'JetBrains Mono',monospace; font-size:10px; letter-spacing:.12em;
+  font-family:'Inter',system-ui,sans-serif;font-size-adjust:none; font-size:10px; letter-spacing:.01em;
 }
 .project .project-tag{background:rgba(28,20,22,.55); color:#F7F3EE; padding:6px 10px; backdrop-filter:blur(4px);}
 .project .project-title{border-top:1px solid var(--wine); padding-top:12px; margin-top:12px;}
@@ -80,9 +80,9 @@
 
 /* ---------- Wstęga „Dodaj biuro” (dodawana przez apply_templates.py) ---------- */
 .sb-band{background:var(--wine); color:#F7F3EE; padding:40px 40px; display:grid; grid-template-columns:1fr auto; gap:40px; align-items:center;}
-.sb-band h4{font-family:'Cormorant Garamond',serif; font-weight:500; font-size:32px; line-height:1.1; margin:0;}
-.sb-band p{font-family:'Inter',sans-serif; font-size:14px; line-height:1.55; color:rgba(247,243,238,.8); margin:8px 0 0; max-width:560px;}
-.sb-band a{display:inline-block; border:1px solid rgba(247,243,238,.6); padding:13px 22px; font-family:'Inter',sans-serif; font-size:13px; font-weight:500; color:#F7F3EE; text-decoration:none; white-space:nowrap;}
+.sb-band h4{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4; font-weight:400; font-size:32px; line-height:1.1; margin:0;}
+.sb-band p{font-family:'Inter',sans-serif;font-size-adjust:none; font-size:14px; line-height:1.55; color:rgba(247,243,238,.8); margin:8px 0 0; max-width:560px;}
+.sb-band a{display:inline-block; border:1px solid rgba(247,243,238,.6); padding:13px 22px; font-family:'Inter',sans-serif;font-size-adjust:none; font-size:13px; font-weight:500; color:#F7F3EE; text-decoration:none; white-space:nowrap;}
 .sb-band a:hover{background:#F7F3EE; color:var(--wine);}
 @media (max-width:800px){.sb-band{grid-template-columns:1fr; padding:32px 20px;}}
 
@@ -121,7 +121,7 @@
 /* Cormorant tylko w tytułach. Drobny tekst i opisy w Inter — czytelniej. */
 .project-desc, .card p, .row p, .gal .cap, .faq-a, .tldr-box p, .tldr p, .aside, .data-source, .figure-caption,
 .hero-stat .lab, .stat .l, .facts dt, .note, .photo-cap, .src, .person span, .chip, .contact dl, .footer,
-.brief-body p, .featured-meta, .index-row, .studio-meta, .sp-meta-value{ font-family:'Inter',sans-serif !important; }
+.brief-body p, .featured-meta, .index-row, .studio-meta, .sp-meta-value{ font-family:'Inter',sans-serif !important;font-size-adjust:none; }
 .project-desc{ font-size:15px; line-height:1.6; color:var(--ink-soft); }
 .project-meta{ font-size:13px; color:var(--muted); }
 .project-meta strong{ color:var(--ink); font-weight:500; }
@@ -149,7 +149,7 @@
 .filter-toggle, .nav-back, .nav-cta{ border-radius:0 !important; }
 
 /* Nagłówki sekcji strony głównej: numer sekcji mniejszy, bez kursywy w kolorze */
-.section-head-num{ font-size:14px !important; font-style:normal !important; color:var(--muted) !important; font-family:'JetBrains Mono',monospace !important; letter-spacing:.14em; }
+.section-head-num{ font-size:14px !important; font-style:normal !important; color:var(--muted) !important; font-family:'Inter',system-ui,sans-serif;font-size-adjust:none; letter-spacing:.01em; }
 .section-head h2 em, .featured-title em, .studios h2 em, .manifesto em{ font-style:italic; color:inherit; }
 
 /* Odstępy między sekcjami: równy rytm */
@@ -179,3 +179,62 @@
   .nav .nav-links{display:flex !important;}
 }
 @media (max-width:560px){ .nav .nav-cta{display:none !important;} .nav .so-mobile-toggle{margin-left:auto !important;} }
+
+/* ODSWIEZENIE-2026-12:START (źródło: _tools/odswiezenie_2026_12.css) */
+/* ---------- kroje: logo i nagłówki ---------- */
+.nav-logo, .nav-brand, .footer-logo{ font-family:'Bona Nova',Georgia,serif !important; font-size-adjust:.4; font-weight:400 !important; letter-spacing:0 !important; }
+h1 em, h2 em, h3 em, h4 em, h5 em, .sb-film .tx em{ font-style:normal !important; color:inherit !important; font-weight:inherit !important; }
+.nav-logo em, .nav-brand em, .footer-logo em, .logo-em, .sb-film .end h2 em{ font-style:italic !important; }
+
+/* ---------- bez numerków, kodów i etykiet nad sekcjami ---------- */
+.chapter, .section-head-num, .bfi-eyebrow, .bfi-card-num, .bfb-eyebrow, .project-tag, .project-index, .studio-num, .sb-mf .k, .sb-ws .k{ display:none !important; }
+.proj-tag:not(:has(.dot)), .proj-tag .dot, .body-chapter, .ah-eyebrow, .hero-eyebrow:has(+ .hero-title){ display:none !important; }
+.hero-eyebrow{ letter-spacing:.01em !important; text-transform:none !important; font-size:13px !important; }
+.proj-num{ font-size:13px !important; }
+.project-no{ font-size:13px !important; color:var(--muted) !important; }
+.section-head h2{ margin-top:0 !important; }
+
+/* ---------- nawigacja: zwykłe pismo, zawsze widoczna, z wyszukiwarką ---------- */
+/* pasek jest przyklejony do okna (wcześniej „will-change” na opakowaniu strony sprawiał, że odjeżdżał razem z treścią) */
+#smooth-wrap{ will-change:auto !important; display:flow-root; }
+.nav.hidden{ transform:none !important; }
+.nav .nav-logo, .nav .nav-brand{ margin-right:40px; flex:none; }
+.nav .nav-links a, .nav .nav-cta, .nav .nav-back{ font-size:14px !important; letter-spacing:0 !important; text-transform:none !important; font-weight:400 !important; }
+@media (min-width:1361px) and (max-width:1700px){ .nav .nav-links a, .nav .nav-cta, .nav .nav-back{ font-size:13.5px !important; } .nav .nav-links{ gap:20px !important; } }
+.so-search-trigger.in-nav{ position:static !important; background:transparent !important; box-shadow:none !important; color:#F7F3EE !important; padding:8px 4px !important; margin:0 18px 0 auto !important; font-size:14px !important; transform:none !important; }
+.so-search-trigger.in-nav kbd{ display:none !important; }
+.so-search-trigger.in-nav:hover{ text-decoration:underline; text-underline-offset:4px; }
+.so-search-trigger.in-nav + .nav-cta, .so-search-trigger.in-nav + .nav-back{ margin-left:0 !important; }
+.nav .so-search-trigger.in-nav + .so-mobile-toggle{ margin-left:0 !important; }
+@media (max-width:1360px){ .so-search-trigger.in-nav .so-trigger-label{ display:none; } .so-search-trigger.in-nav{ margin-right:10px !important; } }
+
+/* ---------- strona główna: zdjęcie na otwarcie ---------- */
+.sb-hero{ position:relative; margin-top:79px; height:calc(100vh - 79px); height:calc(100svh - 79px); min-height:480px; max-height:920px; background:#1C1416; overflow:hidden; }
+.sb-hero-ph{ position:absolute; inset:0; display:block; }
+.sb-hero-ph img{ width:100%; height:100%; object-fit:cover; object-position:center 60%; display:block; }
+.sb-hero::after{ content:''; position:absolute; left:0; right:0; bottom:0; height:62%; background:linear-gradient(to top, rgba(20,15,17,.82), rgba(20,15,17,.38) 55%, rgba(20,15,17,0)); pointer-events:none; }
+.sb-hero-tx{ position:absolute; z-index:2; left:48px; right:48px; bottom:44px; color:#FCFAF7; pointer-events:none; max-width:var(--sb-max); margin:0 auto; }
+.sb-hero-tx h1{ font-family:'Bona Nova',Georgia,serif; font-size-adjust:.4; font-weight:400; font-size:clamp(40px,6.4vw,104px); line-height:1.02; letter-spacing:-.01em; max-width:12.5em; margin:0; text-wrap:balance; }
+.sb-hero-cr{ font-family:'Inter',system-ui,sans-serif; font-size-adjust:none; font-size:13px; line-height:1.5; margin:22px 0 0; color:rgba(252,250,247,.86); }
+.sb-intro{ max-width:var(--sb-max); margin:0 auto; padding:56px 48px 60px; display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:60px; align-items:end; }
+.sb-intro .hero-lead{ font-family:'Brygada 1918',Georgia,serif; font-size-adjust:.42; font-weight:400; font-size:clamp(20px,2.1vw,28px); line-height:1.4; max-width:760px; margin:0; }
+.sb-intro-n{ font-family:'Inter',system-ui,sans-serif; font-size-adjust:none; font-size:15px; line-height:1.6; color:var(--ink-soft); margin:0; justify-self:end; text-align:right; }
+.sb-intro-n strong{ font-weight:600; color:var(--ink); }
+@media (max-width:800px){
+  .sb-hero{ margin-top:70px; height:72vh; height:72svh; }
+  .sb-hero-tx{ left:20px; right:20px; bottom:26px; }
+  .sb-intro{ grid-template-columns:1fr; gap:22px; padding:36px 20px 40px; }
+  .sb-intro-n{ justify-self:start; text-align:left; }
+}
+
+/* ---------- 24 biura i „Pokaż więcej”, indeks zwinięty ---------- */
+.project.page-hidden{ display:none !important; }
+.sb-wiecej{ display:flex; flex-direction:column; align-items:center; gap:12px; padding:56px 20px 8px; font-family:'Inter',system-ui,sans-serif; font-size-adjust:none; }
+.sb-wiecej[hidden]{ display:none; }
+.sb-wiecej button{ font:inherit; font-size:15px; font-weight:500; background:var(--wine); color:#F7F3EE; border:1px solid var(--wine); padding:15px 30px; cursor:pointer; }
+.sb-wiecej button:hover{ background:var(--wine-2); }
+.sb-wiecej button:focus-visible{ outline:2px solid var(--ink); outline-offset:3px; }
+.sb-wiecej span{ font-size:13px; color:var(--muted); }
+.index-wrap:not(.all) .index-row:nth-of-type(n+21){ display:none !important; }
+.index-wrap .sb-wiecej{ padding-top:32px; }
+/* ODSWIEZENIE-2026-12:END */

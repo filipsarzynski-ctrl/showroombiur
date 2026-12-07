@@ -26,7 +26,7 @@ document.addEventListener('DOMContentLoaded', function () {
       var s = document.createElement('span');
       s.className = 'sb-note-flag';
       s.textContent = 'Nota redakcji';
-      s.style.cssText = "display:inline-block;margin-left:10px;vertical-align:middle;font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.12em;text-transform:uppercase;border:1px solid currentColor;padding:3px 7px;opacity:.75";
+      s.style.cssText = "display:inline-block;margin-left:10px;vertical-align:middle;font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;border:1px solid currentColor;padding:3px 7px;opacity:.75";
       t.appendChild(s);
     });
   });

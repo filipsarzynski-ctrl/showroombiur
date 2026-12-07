@@ -61,7 +61,7 @@
     if (document.getElementById('sb-like-css')) return;
     var s = document.createElement('style'); s.id = 'sb-like-css';
     s.textContent =
-      '.sb-like{display:inline-flex;align-items:center;gap:8px;font-family:Inter,sans-serif;font-size:14px;line-height:1;padding:9px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;transition:background .2s,color .2s}' +
+      '.sb-like{display:inline-flex;align-items:center;gap:8px;font-family:Inter,sans-serif;font-size-adjust:none;font-size:14px;line-height:1;padding:9px 14px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;transition:background .2s,color .2s}' +
       '.sb-like svg{fill:none;stroke:currentColor;stroke-width:1.6;transition:transform .2s}' +
       '.sb-like.on svg{fill:#C2405A;stroke:#C2405A}' +
       '.sb-like:hover svg{transform:scale(1.12)}' +
@@ -74,7 +74,7 @@
       '.like-slot .sb-like svg{width:20px;height:20px}' +
       '.like-slot .sb-like:hover{background:#7A2433}' +
       '.like-slot .sb-like.on{background:#fff;color:#5E1A26}' +
-      '.like-hint{font-family:Inter,sans-serif;font-size:13px;color:var(--muted,#8B7E6A)}' +
+      '.like-hint{font-family:Inter,sans-serif;font-size-adjust:none;font-size:13px;color:var(--muted,#8B7E6A)}' +
       '.like-hint a{color:inherit;border-bottom:1px solid currentColor}' +
       '.like-ovl-slot{position:absolute;top:14px;right:14px;z-index:5}' +
       '.sb-like.ovl{background:rgba(255,255,255,.94);border:0;color:#5E1A26;padding:9px 13px;font-size:14px;font-weight:500;box-shadow:0 2px 10px rgba(0,0,0,.18);border-radius:999px}' +
@@ -87,9 +87,9 @@
       '.sb-like.float.show{opacity:1;transform:none;pointer-events:auto}' +
       '.sb-like.float.on{background:#fff;color:#5E1A26}' +
       '.sb-vote-band{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin:0 32px 28px;padding:20px 26px;background:#5E1A26;color:#F3EFE6}' +
-      '.sb-vote-band b{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:26px;display:block;line-height:1.1}' +
-      '.sb-vote-band span{font-family:Inter,sans-serif;font-size:14px;opacity:.85}' +
-      '.sb-vote-band a{font-family:Inter,sans-serif;font-size:13px;letter-spacing:.06em;color:#5E1A26;background:#F3EFE6;padding:11px 18px;white-space:nowrap}' +
+      '.sb-vote-band b{font-family:"Bona Nova",Georgia,serif;font-size-adjust:.4;font-weight:400;font-size:26px;display:block;line-height:1.1}' +
+      '.sb-vote-band span{font-family:Inter,sans-serif;font-size-adjust:none;font-size:14px;opacity:.85}' +
+      '.sb-vote-band a{font-family:Inter,sans-serif;font-size-adjust:none;font-size:13px;letter-spacing:.06em;color:#5E1A26;background:#F3EFE6;padding:11px 18px;white-space:nowrap}' +
       '.sb-vote-band .top{display:flex;gap:10px;align-items:center}' +
       '.sb-vote-band .top a{background:none;color:#F3EFE6;padding:0;letter-spacing:0;font-size:13px;opacity:.9;border-bottom:1px solid rgba(243,239,230,.4)}' +
       '@media(max-width:700px){.sb-like.float{left:12px;bottom:12px}.sb-vote-band{margin:0 16px 20px}}';
@@ -99,7 +99,7 @@
   function paint(btn, liked, n) {
     btn.classList.toggle('on', !!liked);
     btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
-    btn.querySelector('.n').textContent = n > 0 ? n : (btn.classList.contains('mini') ? '' : '0');
+    btn.querySelector('.n').textContent = n > 0 ? n : '';  // bez zera: samo serduszko
     btn.title = liked ? 'Kliknij, żeby cofnąć głos' : 'Podoba mi się to biuro';
     var lab = btn.querySelector('.lab'); if (lab) lab.textContent = liked ? 'Podoba Ci się' : 'Podoba mi się';
   }
