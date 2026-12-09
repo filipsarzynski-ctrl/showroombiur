@@ -336,11 +336,19 @@ img{display:block;max-width:100%;height:auto;}
 
 </style>
 <link rel="stylesheet" href="theme.css?v=20261207">
+<style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
+.cat-card.grand,
+.footer,
+.hero,
+.jury,
+.jury-photo,
+[data-dark="1"],
+.article-footer{--accent-text:#E8B4BD;--muted:#B9AAAD;--muted-soft:#D2C6C8}</style>
 <style id="biuro-roku-1711">
 .cat-grid-2{grid-template-columns:repeat(2,1fr);}
 .cat-grid-sub{margin-top:1px;border-top:none;}
 .votes{background:var(--bg-deep);}
-.vote-pct{font-family:'Bona Nova',Georgia,serif;font-size-adjust:.4;font-size:64px;line-height:1;font-style:italic;color:var(--accent-text,#5E1A26);margin-bottom:18px;}
+.vote-pct{font-family:'Cormorant Garamond',serif;font-size:64px;line-height:1;font-style:italic;color:var(--accent-text,#5E1A26);margin-bottom:18px;}
 .timeline-3{grid-template-columns:repeat(3,1fr);}
 .jury-grid-3{grid-template-columns:repeat(3,1fr);max-width:900px;}
 .jury .jury-photo{aspect-ratio:4/5;border-radius:0;}
@@ -352,20 +360,12 @@ img{display:block;max-width:100%;height:auto;}
 .ent-img{aspect-ratio:4/3;overflow:hidden;background:var(--bg-deep);}
 .ent-img img{width:100%;height:100%;object-fit:cover;}
 .ent-body{padding:18px 20px 22px;}
-.ent-name{font-family:'Brygada 1918',Georgia,serif;font-size-adjust:.42;font-size:24px;font-weight:500;line-height:1.15;}
+.ent-name{font-family:'Cormorant Garamond',serif;font-size:24px;font-weight:500;line-height:1.15;}
 .ent-studio{font-size:14px;color:var(--ink-soft);margin-top:4px;}
-.ent-meta{font-family:'Inter',system-ui,sans-serif;font-size-adjust:none;font-size:12px;letter-spacing:.01em;color:var(--muted);margin-top:10px;}
+.ent-meta{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:10px;}
 @media (max-width:1000px){.cat-grid-2,.timeline-3{grid-template-columns:1fr;}.jury-grid-3{grid-template-columns:repeat(2,1fr);}.ent-grid{grid-template-columns:repeat(2,1fr);}}
 @media (max-width:600px){.jury-grid-3,.ent-grid{grid-template-columns:1fr;}.entries{padding:80px 20px;}}
 </style>
-<style id="tpl-dark">/* jasny akcent na ciemnym tle - generated */
-.cat-card.grand,
-.footer,
-.hero,
-.jury,
-.jury-photo,
-[data-dark="1"],
-.article-footer{--accent-text:#E8B4BD;--muted:#B9AAAD;--muted-soft:#D2C6C8}</style>
 </head>
 <body>
 <a href="#main" class="skip-link">Pomiń do treści</a>
@@ -408,7 +408,7 @@ img{display:block;max-width:100%;height:auto;}
 <section class="why">
   <div class="why-wrap">
     <div>
-      <div class="why-num">O konkursie</div>
+      <div class="why-num">01. O konkursie</div>
       <h2>Dobre biuro ma <em>dwóch autorów</em>.</h2>
     </div>
     <div>
@@ -424,7 +424,7 @@ img{display:block;max-width:100%;height:auto;}
   <div class="cat-wrap">
     <div class="cat-head">
       <div>
-        <div class="why-num">Nagrody</div>
+        <div class="why-num">02. Nagrody</div>
         <h2 class="cat-h">Dwie <em>nagrody</em>, trzy wyróżnienia.</h2>
       </div>
       <div class="cat-right">Projekt Roku i Biuro Roku wyłaniamy wspólnie z jury, pracowniami i czytelnikami. Wyróżnienia za charakter marki i drugą szansę przyznaje jury, nagrodę czytelników wyłącznie czytelnicy.</div>
@@ -472,7 +472,7 @@ img{display:block;max-width:100%;height:auto;}
   <div class="cat-wrap">
     <div class="cat-head">
       <div>
-        <div class="why-num">Głosowanie</div>
+        <div class="why-num">03. Głosowanie</div>
         <h2 class="cat-h">Trzy <em>głosy</em>.</h2>
       </div>
       <div class="cat-right">Z każdej grupy bierzemy miejsce w rankingu, a nie liczbę głosów. Pierwsze miejsce u czytelników waży tyle samo, czy biuro zebrało 50 głosów, czy 5000. Dzięki temu firma, która poprosi o głosy wszystkich pracowników, nie przesądzi wyniku sama.</div>
@@ -501,7 +501,7 @@ img{display:block;max-width:100%;height:auto;}
 <section class="process">
   <div class="process-wrap">
     <div class="process-head">
-      <div class="why-num">Kalendarz</div>
+      <div class="why-num">04. Kalendarz</div>
       <h2 class="process-h">Trzy <em>daty</em>.</h2>
       <p class="process-sub">Cały konkurs mieści się w styczniu.</p>
     </div>
@@ -533,7 +533,7 @@ img{display:block;max-width:100%;height:auto;}
   <div class="jury-wrap">
     <div class="jury-head">
       <div>
-        <div class="jury-eyebrow">Jury</div>
+        <div class="jury-eyebrow">05. Jury</div>
         <h2 class="jury-h">Trzy <em>osoby</em>.</h2>
       </div>
       <div class="jury-right">Jury redakcji Showroom Biur. Jego ocena to 40% wyniku, resztę dokładają pracownie i czytelnicy.</div>
@@ -567,10 +567,10 @@ img{display:block;max-width:100%;height:auto;}
   <div class="cat-wrap">
     <div class="cat-head">
       <div>
-        <div class="why-num">Biura w konkursie</div>
+        <div class="why-num">06. Biura w konkursie</div>
         <h2 class="cat-h">Biura <em>2026</em>.</h2>
       </div>
-      <div class="cat-right">Na razie 13 biur od 7 pracowni. Lista rośnie z każdym zgłoszeniem do 10 stycznia. Głosowanie ruszy 5 stycznia.</div>
+      <div class="cat-right">Na razie 14 biur od 8 pracowni. Lista rośnie z każdym zgłoszeniem do 10 stycznia. Głosowanie ruszy 5 stycznia.</div>
     </div>
     <div class="ent-grid">
       <a class="ent-card" href="biuro-appfire-warszawa-2026.html">
@@ -653,6 +653,14 @@ img{display:block;max-width:100%;height:auto;}
           <div class="ent-meta">Warszawa · 1 600 m²</div>
         </div>
       </a>
+      <a class="ent-card" href="biuro-spoton-poland-krakow-2026.html">
+        <div class="ent-img"><img src="foto/spoton-poland-krakow-2026/01.jpg" alt="SpotOn Poland, biuro zaprojektowane przez Fruit Orchard" loading="lazy"></div>
+        <div class="ent-body">
+          <h3 class="ent-name">SpotOn Poland</h3>
+          <div class="ent-studio">Fruit Orchard</div>
+          <div class="ent-meta">Kraków · 2 000 m²</div>
+        </div>
+      </a>
       <a class="ent-card" href="biuro-takeda-warszawa-2026.html">
         <div class="ent-img"><img src="foto/takeda-warszawa-2026/01.jpg" alt="Takeda, biuro zaprojektowane przez Massive Design" loading="lazy"></div>
         <div class="ent-body">
@@ -698,7 +706,7 @@ img{display:block;max-width:100%;height:auto;}
 <section class="faq-section">
   <div class="faq-wrap">
     <div class="faq-head">
-      <div class="why-num">Pytania</div>
+      <div class="why-num">07. Pytania</div>
       <h2 class="faq-h">Najczęstsze <em>pytania</em>.</h2>
     </div>
     <div class="faq-item">
