@@ -1,5 +1,5 @@
 /* Showroom Biur - strona główna na telefonie (22.11.2026).
-   351 biur w jednej kolumnie dawało stronę długą na ponad 200 ekranów. Na wąskim ekranie pokazujemy 12 biur
+   350 biur w jednej kolumnie dawało stronę długą na ponad 200 ekranów. Na wąskim ekranie pokazujemy 12 biur
    i przycisk „Pokaż kolejne”, a indeks zwijamy do 15 pozycji. Filtry i sortowanie działają jak wcześniej. */
 (function () {
   'use strict';
